@@ -1,0 +1,137 @@
+{
+ "job": {
+  "kind": "untrained",
+  "split": "ancestry",
+  "encoder": "conv6",
+  "size": 56,
+  "seed": 4,
+  "suites": [
+   "core",
+   "omniglot"
+  ],
+  "groups": [
+   "baselines"
+  ],
+  "id": "untrained-conv6-56px-s4"
+ },
+ "parameters": 187200,
+ "evaluation": {
+  "core": {
+   "protonet/5w1s": {
+    "acc": 41.08,
+    "ci95": 0.63,
+    "episodes": 1000
+   },
+   "protonet/5w5s": {
+    "acc": 52.48,
+    "ci95": 0.61,
+    "episodes": 1000
+   },
+   "protonet/20w1s": {
+    "acc": 22.35,
+    "ci95": 0.24,
+    "episodes": 1000
+   },
+   "protonet/20w5s": {
+    "acc": 32.69,
+    "ci95": 0.28,
+    "episodes": 1000
+   },
+   "simpleshot/5w1s": {
+    "acc": 41.87,
+    "ci95": 0.61,
+    "episodes": 1000
+   },
+   "simpleshot/5w5s": {
+    "acc": 56.39,
+    "ci95": 0.6,
+    "episodes": 1000
+   },
+   "simpleshot/20w1s": {
+    "acc": 23.44,
+    "ci95": 0.24,
+    "episodes": 1000
+   },
+   "simpleshot/20w5s": {
+    "acc": 36.0,
+    "ci95": 0.26,
+    "episodes": 1000
+   },
+   "laplacianshot/5w1s": {
+    "acc": 40.03,
+    "ci95": 0.68,
+    "episodes": 1000
+   },
+   "laplacianshot/5w5s": {
+    "acc": 51.99,
+    "ci95": 0.65,
+    "episodes": 1000
+   },
+   "laplacianshot/20w1s": {
+    "acc": 22.82,
+    "ci95": 0.26,
+    "episodes": 1000
+   },
+   "laplacianshot/20w5s": {
+    "acc": 34.16,
+    "ci95": 0.27,
+    "episodes": 1000
+   }
+  },
+  "omniglot": {
+   "protonet/5w1s": {
+    "acc": 60.3,
+    "ci95": 0.72,
+    "episodes": 1000
+   },
+   "protonet/5w5s": {
+    "acc": 80.83,
+    "ci95": 0.56,
+    "episodes": 1000
+   },
+   "protonet/20w1s": {
+    "acc": 38.42,
+    "ci95": 0.39,
+    "episodes": 1000
+   },
+   "protonet/20w5s": {
+    "acc": 62.02,
+    "ci95": 0.37,
+    "episodes": 1000
+   },
+   "laplacianshot/5w1s": {
+    "acc": 64.13,
+    "ci95": 0.83,
+    "episodes": 1000
+   },
+   "laplacianshot/5w5s": {
+    "acc": 80.33,
+    "ci95": 0.62,
+    "episodes": 1000
+   },
+   "laplacianshot/20w1s": {
+    "acc": 39.66,
+    "ci95": 0.41,
+    "episodes": 1000
+   },
+   "laplacianshot/20w5s": {
+    "acc": 61.35,
+    "ci95": 0.39,
+    "episodes": 1000
+   }
+  }
+ },
+ "environment": {
+  "who": "part_03",
+  "host": "69f5fe2391a3",
+  "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+  "python": "3.13.16",
+  "torch": "2.11.0+cu130",
+  "easyfsl": "1.5.0",
+  "device": "Tesla T4",
+  "lipi": "1.0.0",
+  "git_commit": "76c8d83",
+  "started": "2026-11-15 15:33:45",
+  "finished": "2026-11-15 15:35:14"
+ }
+}

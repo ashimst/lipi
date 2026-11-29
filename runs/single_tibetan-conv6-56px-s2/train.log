@@ -1,0 +1,18 @@
+[2026-11-15 09:10:44] === single_tibetan-conv6-56px-s2 on cuda (run by part_02) ===
+[2026-11-15 09:10:45] training on 42 classes, validating on 10
+[2026-11-15 09:10:47] epoch   1  loss 0.4258  val 91.28  (best 91.28 at 1)
+[2026-11-15 09:10:58] epoch   5  loss 0.0865  val 95.76  (best 95.80 at 4)
+[2026-11-15 09:11:11] epoch  10  loss 0.0525  val 96.98  (best 96.98 at 10)
+[2026-11-15 09:11:23] epoch  15  loss 0.0285  val 97.68  (best 97.68 at 15)
+[2026-11-15 09:11:36] epoch  20  loss 0.0204  val 96.32  (best 97.80 at 16)
+[2026-11-15 09:11:49] epoch  25  loss 0.0220  val 98.10  (best 98.10 at 25)
+[2026-11-15 09:12:01] epoch  30  loss 0.0173  val 97.72  (best 98.16 at 26)
+[2026-11-15 09:12:14] epoch  35  loss 0.0130  val 97.90  (best 98.30 at 33)
+[2026-11-15 09:12:27] epoch  40  loss 0.0205  val 97.26  (best 98.30 at 33)
+[2026-11-15 09:12:40] epoch  45  loss 0.0062  val 97.96  (best 98.72 at 44)
+[2026-11-15 09:12:52] epoch  50  loss 0.0085  val 98.06  (best 98.72 at 44)
+[2026-11-15 09:13:05] epoch  55  loss 0.0048  val 98.20  (best 98.72 at 44)
+[2026-11-15 09:13:18] epoch  60  loss 0.0051  val 98.46  (best 98.72 at 44)
+[2026-11-15 09:13:28] no improvement for 20 epochs, stopping at epoch 64
+[2026-11-15 09:13:56] scripts 5w5s: brahmi 96.13, lichhavi 96.04, bhujimol 97.09, nandinagari 97.02, maithili 95.9, tibetan 99.6, kirat 94.27
+[2026-11-15 09:13:56] done: /kaggle/working/lipi/runs/single_tibetan-conv6-56px-s2/result.json

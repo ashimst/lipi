@@ -1,0 +1,3 @@
+[2026-11-15 15:14:18] === within-kirat-s1 on cuda (run by part_04) ===
+[2026-11-15 15:14:33] supervised: 97.18% on 390 held-out images, 39 classes
+[2026-11-15 15:14:33] done: /kaggle/working/lipi/runs/within-kirat-s1/result.json

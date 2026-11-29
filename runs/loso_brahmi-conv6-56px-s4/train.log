@@ -1,0 +1,17 @@
+[2026-11-15 09:25:33] === loso_brahmi-conv6-56px-s4 on cuda (run by part_02) ===
+[2026-11-15 09:25:39] training on 232 classes, validating on 52
+[2026-11-15 09:25:42] epoch   1  loss 0.3687  val 86.92  (best 86.92 at 1)
+[2026-11-15 09:25:53] epoch   5  loss 0.0751  val 91.56  (best 91.74 at 3)
+[2026-11-15 09:26:07] epoch  10  loss 0.0367  val 93.80  (best 93.86 at 9)
+[2026-11-15 09:26:21] epoch  15  loss 0.0433  val 94.76  (best 94.94 at 13)
+[2026-11-15 09:26:35] epoch  20  loss 0.0257  val 95.38  (best 95.38 at 20)
+[2026-11-15 09:26:48] epoch  25  loss 0.0269  val 95.98  (best 95.98 at 25)
+[2026-11-15 09:27:02] epoch  30  loss 0.0221  val 96.18  (best 96.18 at 30)
+[2026-11-15 09:27:16] epoch  35  loss 0.0200  val 95.88  (best 96.18 at 30)
+[2026-11-15 09:27:29] epoch  40  loss 0.0212  val 96.20  (best 96.64 at 39)
+[2026-11-15 09:27:43] epoch  45  loss 0.0184  val 96.32  (best 96.64 at 39)
+[2026-11-15 09:27:57] epoch  50  loss 0.0125  val 95.54  (best 96.64 at 39)
+[2026-11-15 09:28:10] epoch  55  loss 0.0101  val 96.30  (best 96.64 at 39)
+[2026-11-15 09:28:21] no improvement for 20 epochs, stopping at epoch 59
+[2026-11-15 09:28:55] scripts 5w5s: brahmi 97.42, lichhavi 98.34, bhujimol 99.25, nandinagari 98.97, maithili 98.87, tibetan 96.26, kirat 98.38
+[2026-11-15 09:28:55] done: /kaggle/working/lipi/runs/loso_brahmi-conv6-56px-s4/result.json

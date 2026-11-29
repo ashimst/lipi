@@ -1,0 +1,4 @@
+[2026-11-15 18:23:22] === untrained-conv6-56px-s0 on cuda (run by part_07) ===
+[2026-11-15 18:24:54] core: protonet/5w5s 64.41, simpleshot/5w5s 66.59, laplacianshot/5w5s 64.95
+[2026-11-15 18:25:49] omniglot protonet 5w5s: 82.82
+[2026-11-15 18:25:49] done: C:\Projects\lipi-dataset\runs\untrained-conv6-56px-s0\result.json

@@ -1,0 +1,3 @@
+[2026-11-15 16:02:15] === within-tibetan-s3 on cuda (run by part_05) ===
+[2026-11-15 16:02:37] supervised: 97.12% on 520 held-out images, 52 classes
+[2026-11-15 16:02:37] done: C:\Projects\lipi-dataset\runs\within-tibetan-s3\result.json

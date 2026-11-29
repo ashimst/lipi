@@ -1,0 +1,23 @@
+[2026-11-15 08:26:50] === ancestry-conv6-56px-s0 on cuda (run by part_02) ===
+[2026-11-15 08:26:53] training on 81 classes, validating on 51
+[2026-11-15 08:26:57] epoch   1  loss 0.3845  val 88.34  (best 88.34 at 1)
+[2026-11-15 08:27:08] epoch   5  loss 0.0770  val 94.30  (best 94.30 at 5)
+[2026-11-15 08:27:22] epoch  10  loss 0.0431  val 93.52  (best 94.96 at 8)
+[2026-11-15 08:27:36] epoch  15  loss 0.0266  val 95.38  (best 95.92 at 13)
+[2026-11-15 08:27:50] epoch  20  loss 0.0218  val 95.52  (best 95.92 at 13)
+[2026-11-15 08:28:04] epoch  25  loss 0.0256  val 95.04  (best 96.52 at 24)
+[2026-11-15 08:28:18] epoch  30  loss 0.0194  val 96.48  (best 96.52 at 24)
+[2026-11-15 08:28:32] epoch  35  loss 0.0130  val 96.56  (best 96.76 at 34)
+[2026-11-15 08:28:45] epoch  40  loss 0.0141  val 96.18  (best 96.76 at 34)
+[2026-11-15 08:28:59] epoch  45  loss 0.0101  val 96.16  (best 96.76 at 34)
+[2026-11-15 08:29:13] epoch  50  loss 0.0117  val 96.06  (best 96.76 at 34)
+[2026-11-15 08:29:24] no improvement for 20 epochs, stopping at epoch 54
+[2026-11-15 08:30:18] core: protonet/5w5s 96.76, simpleshot/5w5s 96.47, laplacianshot/5w5s 97.13
+[2026-11-15 08:32:56] scripts 5w5s: brahmi 99.68, lichhavi 99.53, bhujimol 96.52, nandinagari 96.86, maithili 93.3, tibetan 93.44, kirat 94.2
+[2026-11-15 08:33:39] omniglot protonet 5w5s: 98.06
+[2026-11-15 08:34:20] degradation erosion at 1.0: 89.9
+[2026-11-15 08:35:15] degradation ink_bleed at 1.0: 96.14
+[2026-11-15 08:36:05] degradation noise at 1.0: 96.03
+[2026-11-15 08:36:48] degradation illumination at 1.0: 95.65
+[2026-11-15 08:38:42] degradation combined at 1.0: 82.9
+[2026-11-15 08:38:42] done: /kaggle/working/lipi/runs/ancestry-conv6-56px-s0/result.json

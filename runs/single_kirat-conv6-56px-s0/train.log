@@ -1,0 +1,16 @@
+[2026-11-15 08:32:40] === single_kirat-conv6-56px-s0 on cuda (run by part_01) ===
+[2026-11-15 08:32:41] training on 31 classes, validating on 8
+[2026-11-15 08:32:44] epoch   1  loss 0.4414  val 86.74  (best 86.74 at 1)
+[2026-11-15 08:32:55] epoch   5  loss 0.0519  val 91.16  (best 91.16 at 5)
+[2026-11-15 08:33:09] epoch  10  loss 0.0277  val 92.62  (best 92.62 at 10)
+[2026-11-15 08:33:22] epoch  15  loss 0.0172  val 92.74  (best 93.00 at 13)
+[2026-11-15 08:33:36] epoch  20  loss 0.0074  val 92.76  (best 93.62 at 19)
+[2026-11-15 08:33:50] epoch  25  loss 0.0061  val 93.94  (best 94.18 at 22)
+[2026-11-15 08:34:04] epoch  30  loss 0.0041  val 94.54  (best 94.54 at 30)
+[2026-11-15 08:34:17] epoch  35  loss 0.0034  val 94.10  (best 94.54 at 30)
+[2026-11-15 08:34:31] epoch  40  loss 0.0020  val 92.96  (best 94.54 at 30)
+[2026-11-15 08:34:45] epoch  45  loss 0.0030  val 93.22  (best 94.54 at 30)
+[2026-11-15 08:34:59] epoch  50  loss 0.0013  val 94.24  (best 94.54 at 30)
+[2026-11-15 08:34:59] no improvement for 20 epochs, stopping at epoch 50
+[2026-11-15 08:35:27] scripts 5w5s: brahmi 95.69, lichhavi 96.17, bhujimol 97.72, nandinagari 97.02, maithili 95.61, tibetan 92.94, kirat 99.5
+[2026-11-15 08:35:27] done: /kaggle/working/lipi/runs/single_kirat-conv6-56px-s0/result.json

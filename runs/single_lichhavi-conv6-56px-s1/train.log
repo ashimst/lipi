@@ -1,0 +1,12 @@
+[2026-11-15 21:53:28] === single_lichhavi-conv6-56px-s1 on cuda (run by part_12) ===
+[2026-11-15 21:53:30] training on 30 classes, validating on 8
+[2026-11-15 21:53:33] epoch   1  loss 0.4086  val 96.74  (best 96.74 at 1)
+[2026-11-15 21:53:46] epoch   5  loss 0.0543  val 99.06  (best 99.06 at 5)
+[2026-11-15 21:54:01] epoch  10  loss 0.0222  val 99.14  (best 99.70 at 8)
+[2026-11-15 21:54:18] epoch  15  loss 0.0145  val 99.56  (best 99.78 at 13)
+[2026-11-15 21:54:35] epoch  20  loss 0.0121  val 99.30  (best 99.78 at 13)
+[2026-11-15 21:54:53] epoch  25  loss 0.0046  val 99.74  (best 99.78 at 13)
+[2026-11-15 21:55:11] epoch  30  loss 0.0054  val 99.68  (best 99.78 at 13)
+[2026-11-15 21:55:21] no improvement for 20 epochs, stopping at epoch 33
+[2026-11-15 21:56:12] scripts 5w5s: brahmi 96.53, lichhavi 99.58, bhujimol 96.43, nandinagari 96.04, maithili 92.06, tibetan 90.82, kirat 92.49
+[2026-11-15 21:56:12] done: C:\Projects\lipi-dataset\runs\single_lichhavi-conv6-56px-s1\result.json

@@ -1,0 +1,17 @@
+[2026-11-15 18:29:04] === single_maithili-conv6-56px-s0 on cuda (run by part_07) ===
+[2026-11-15 18:29:06] training on 42 classes, validating on 10
+[2026-11-15 18:29:09] epoch   1  loss 0.4834  val 93.86  (best 93.86 at 1)
+[2026-11-15 18:29:20] epoch   5  loss 0.0799  val 97.36  (best 97.36 at 5)
+[2026-11-15 18:29:34] epoch  10  loss 0.0306  val 97.02  (best 97.90 at 6)
+[2026-11-15 18:29:49] epoch  15  loss 0.0301  val 98.50  (best 98.62 at 11)
+[2026-11-15 18:30:03] epoch  20  loss 0.0164  val 98.98  (best 98.98 at 20)
+[2026-11-15 18:30:18] epoch  25  loss 0.0159  val 98.96  (best 99.26 at 21)
+[2026-11-15 18:30:33] epoch  30  loss 0.0131  val 99.22  (best 99.26 at 21)
+[2026-11-15 18:30:47] epoch  35  loss 0.0056  val 98.98  (best 99.26 at 21)
+[2026-11-15 18:31:02] epoch  40  loss 0.0061  val 99.04  (best 99.36 at 38)
+[2026-11-15 18:31:17] epoch  45  loss 0.0121  val 99.28  (best 99.36 at 38)
+[2026-11-15 18:31:32] epoch  50  loss 0.0049  val 99.20  (best 99.36 at 38)
+[2026-11-15 18:31:46] epoch  55  loss 0.0031  val 99.14  (best 99.36 at 38)
+[2026-11-15 18:31:55] no improvement for 20 epochs, stopping at epoch 58
+[2026-11-15 18:32:37] scripts 5w5s: brahmi 95.57, lichhavi 95.57, bhujimol 97.98, nandinagari 97.99, maithili 99.72, tibetan 94.85, kirat 95.29
+[2026-11-15 18:32:37] done: C:\Projects\lipi-dataset\runs\single_maithili-conv6-56px-s0\result.json

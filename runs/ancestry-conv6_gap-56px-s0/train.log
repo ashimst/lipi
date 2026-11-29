@@ -1,0 +1,17 @@
+[2026-11-15 08:38:42] === ancestry-conv6_gap-56px-s0 on cuda (run by part_02) ===
+[2026-11-15 08:38:45] training on 81 classes, validating on 51
+[2026-11-15 08:38:48] epoch   1  loss 0.7645  val 60.40  (best 60.40 at 1)
+[2026-11-15 08:38:59] epoch   5  loss 0.1574  val 88.14  (best 88.14 at 5)
+[2026-11-15 08:39:13] epoch  10  loss 0.0849  val 90.40  (best 91.80 at 9)
+[2026-11-15 08:39:27] epoch  15  loss 0.0416  val 92.98  (best 93.56 at 11)
+[2026-11-15 08:39:40] epoch  20  loss 0.0310  val 93.44  (best 93.56 at 11)
+[2026-11-15 08:39:54] epoch  25  loss 0.0303  val 93.74  (best 93.92 at 24)
+[2026-11-15 08:40:08] epoch  30  loss 0.0305  val 93.92  (best 94.86 at 28)
+[2026-11-15 08:40:22] epoch  35  loss 0.0200  val 95.66  (best 95.66 at 35)
+[2026-11-15 08:40:36] epoch  40  loss 0.0192  val 94.22  (best 95.66 at 35)
+[2026-11-15 08:40:50] epoch  45  loss 0.0137  val 94.50  (best 95.66 at 35)
+[2026-11-15 08:41:04] epoch  50  loss 0.0185  val 94.02  (best 95.66 at 35)
+[2026-11-15 08:41:17] epoch  55  loss 0.0123  val 94.60  (best 95.66 at 35)
+[2026-11-15 08:41:17] no improvement for 20 epochs, stopping at epoch 55
+[2026-11-15 08:42:11] core: protonet/5w5s 93.54, simpleshot/5w5s 92.98, laplacianshot/5w5s 93.34
+[2026-11-15 08:42:11] done: /kaggle/working/lipi/runs/ancestry-conv6_gap-56px-s0/result.json

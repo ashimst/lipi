@@ -1,0 +1,137 @@
+{
+ "job": {
+  "kind": "untrained",
+  "split": "ancestry",
+  "encoder": "conv6",
+  "size": 56,
+  "seed": 0,
+  "suites": [
+   "core",
+   "omniglot"
+  ],
+  "groups": [
+   "baselines"
+  ],
+  "id": "untrained-conv6-56px-s0"
+ },
+ "parameters": 187200,
+ "evaluation": {
+  "core": {
+   "protonet/5w1s": {
+    "acc": 46.02,
+    "ci95": 0.66,
+    "episodes": 1000
+   },
+   "protonet/5w5s": {
+    "acc": 64.41,
+    "ci95": 0.6,
+    "episodes": 1000
+   },
+   "protonet/20w1s": {
+    "acc": 27.89,
+    "ci95": 0.28,
+    "episodes": 1000
+   },
+   "protonet/20w5s": {
+    "acc": 43.81,
+    "ci95": 0.3,
+    "episodes": 1000
+   },
+   "simpleshot/5w1s": {
+    "acc": 47.89,
+    "ci95": 0.65,
+    "episodes": 1000
+   },
+   "simpleshot/5w5s": {
+    "acc": 66.59,
+    "ci95": 0.62,
+    "episodes": 1000
+   },
+   "simpleshot/20w1s": {
+    "acc": 29.24,
+    "ci95": 0.29,
+    "episodes": 1000
+   },
+   "simpleshot/20w5s": {
+    "acc": 45.91,
+    "ci95": 0.3,
+    "episodes": 1000
+   },
+   "laplacianshot/5w1s": {
+    "acc": 48.08,
+    "ci95": 0.76,
+    "episodes": 1000
+   },
+   "laplacianshot/5w5s": {
+    "acc": 64.95,
+    "ci95": 0.69,
+    "episodes": 1000
+   },
+   "laplacianshot/20w1s": {
+    "acc": 29.12,
+    "ci95": 0.31,
+    "episodes": 1000
+   },
+   "laplacianshot/20w5s": {
+    "acc": 44.1,
+    "ci95": 0.31,
+    "episodes": 1000
+   }
+  },
+  "omniglot": {
+   "protonet/5w1s": {
+    "acc": 63.27,
+    "ci95": 0.73,
+    "episodes": 1000
+   },
+   "protonet/5w5s": {
+    "acc": 82.82,
+    "ci95": 0.51,
+    "episodes": 1000
+   },
+   "protonet/20w1s": {
+    "acc": 42.3,
+    "ci95": 0.4,
+    "episodes": 1000
+   },
+   "protonet/20w5s": {
+    "acc": 65.98,
+    "ci95": 0.37,
+    "episodes": 1000
+   },
+   "laplacianshot/5w1s": {
+    "acc": 66.44,
+    "ci95": 0.86,
+    "episodes": 1000
+   },
+   "laplacianshot/5w5s": {
+    "acc": 82.06,
+    "ci95": 0.57,
+    "episodes": 1000
+   },
+   "laplacianshot/20w1s": {
+    "acc": 43.0,
+    "ci95": 0.43,
+    "episodes": 1000
+   },
+   "laplacianshot/20w5s": {
+    "acc": 64.05,
+    "ci95": 0.38,
+    "episodes": 1000
+   }
+  }
+ },
+ "environment": {
+  "who": "part_07",
+  "host": "DESKTOP-8091MTN",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "python": "3.12.8",
+  "torch": "2.13.0+cu126",
+  "easyfsl": "1.5.0",
+  "device": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "lipi": "1.0.0",
+  "git_commit": "76c8d83",
+  "started": "2026-11-15 18:23:22",
+  "finished": "2026-11-15 18:25:49"
+ }
+}

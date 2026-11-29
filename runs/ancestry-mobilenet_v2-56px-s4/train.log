@@ -1,0 +1,32 @@
+[2026-11-15 22:28:28] === ancestry-mobilenet_v2-56px-s4 on cuda (run by part_12) ===
+[2026-11-15 22:28:32] training on 81 classes, validating on 51
+[2026-11-15 22:28:46] epoch   1  loss 1.0905  val 58.18  (best 58.18 at 1)
+[2026-11-15 22:29:15] epoch   5  loss 0.2666  val 75.48  (best 75.62 at 4)
+[2026-11-15 22:29:51] epoch  10  loss 0.1530  val 81.50  (best 81.50 at 10)
+[2026-11-15 22:30:28] epoch  15  loss 0.0685  val 83.68  (best 84.72 at 14)
+[2026-11-15 22:31:05] epoch  20  loss 0.0539  val 85.06  (best 85.34 at 18)
+[2026-11-15 22:31:42] epoch  25  loss 0.0482  val 83.68  (best 86.48 at 21)
+[2026-11-15 22:32:19] epoch  30  loss 0.0421  val 85.14  (best 86.80 at 29)
+[2026-11-15 22:32:56] epoch  35  loss 0.0355  val 86.60  (best 88.52 at 34)
+[2026-11-15 22:33:33] epoch  40  loss 0.0346  val 86.80  (best 88.52 at 34)
+[2026-11-15 22:34:09] epoch  45  loss 0.0272  val 87.06  (best 88.52 at 34)
+[2026-11-15 22:34:46] epoch  50  loss 0.0217  val 89.26  (best 89.26 at 50)
+[2026-11-15 22:35:23] epoch  55  loss 0.0146  val 88.94  (best 89.26 at 50)
+[2026-11-15 22:35:59] epoch  60  loss 0.0161  val 89.84  (best 89.84 at 60)
+[2026-11-15 22:36:36] epoch  65  loss 0.0099  val 89.30  (best 90.02 at 61)
+[2026-11-15 22:37:12] epoch  70  loss 0.0093  val 89.28  (best 90.18 at 69)
+[2026-11-15 22:37:49] epoch  75  loss 0.0126  val 89.46  (best 90.18 at 69)
+[2026-11-15 22:38:26] epoch  80  loss 0.0097  val 89.02  (best 90.34 at 78)
+[2026-11-15 22:39:03] epoch  85  loss 0.0084  val 89.22  (best 90.34 at 78)
+[2026-11-15 22:39:40] epoch  90  loss 0.0156  val 88.88  (best 90.34 at 78)
+[2026-11-15 22:40:16] epoch  95  loss 0.0110  val 89.82  (best 90.34 at 78)
+[2026-11-15 22:40:38] no improvement for 20 epochs, stopping at epoch 98
+[2026-11-15 22:42:15] core: protonet/5w5s 89.56, simpleshot/5w5s 88.97, laplacianshot/5w5s 89.36
+[2026-11-15 22:42:55] scripts 5w5s: brahmi 99.83, lichhavi 99.83, bhujimol 88.2, nandinagari 90.19, maithili 85.83, tibetan 87.43, kirat 87.16
+[2026-11-15 22:44:00] omniglot protonet 5w5s: 92.46
+[2026-11-15 22:44:46] degradation erosion at 1.0: 76.47
+[2026-11-15 22:45:35] degradation ink_bleed at 1.0: 88.97
+[2026-11-15 22:46:28] degradation noise at 1.0: 88.84
+[2026-11-15 22:47:13] degradation illumination at 1.0: 83.86
+[2026-11-15 22:48:30] degradation combined at 1.0: 64.57
+[2026-11-15 22:48:30] done: C:\Projects\lipi-dataset\runs\ancestry-mobilenet_v2-56px-s4\result.json

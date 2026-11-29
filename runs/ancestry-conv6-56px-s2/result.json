@@ -1,0 +1,1491 @@
+{
+ "job": {
+  "kind": "fewshot",
+  "split": "ancestry",
+  "encoder": "conv6",
+  "size": 56,
+  "seed": 2,
+  "suites": [
+   "core",
+   "grid",
+   "samplers",
+   "unbalanced",
+   "scripts",
+   "confusion",
+   "omniglot",
+   "degradation"
+  ],
+  "groups": [
+   "encoders",
+   "resolution"
+  ],
+  "id": "ancestry-conv6-56px-s2"
+ },
+ "parameters": 187200,
+ "training": {
+  "recipe": {
+   "n_way": 5,
+   "n_shot": 5,
+   "n_query": 10,
+   "episodes_per_epoch": 100,
+   "max_epochs": 100,
+   "lr": 0.01,
+   "momentum": 0.9,
+   "weight_decay": 0.0005,
+   "lr_drops": [
+    50,
+    75
+   ],
+   "patience": 20,
+   "val_episodes": 100
+  },
+  "epochs_run": 78,
+  "best_epoch": 58,
+  "best_val_acc": 97.4,
+  "train_minutes": 4.2,
+  "history": [
+   {
+    "epoch": 1,
+    "loss": 0.3963,
+    "val_acc": 86.84
+   },
+   {
+    "epoch": 2,
+    "loss": 0.1283,
+    "val_acc": 91.76
+   },
+   {
+    "epoch": 3,
+    "loss": 0.0901,
+    "val_acc": 92.84
+   },
+   {
+    "epoch": 4,
+    "loss": 0.1098,
+    "val_acc": 93.0
+   },
+   {
+    "epoch": 5,
+    "loss": 0.0605,
+    "val_acc": 93.68
+   },
+   {
+    "epoch": 6,
+    "loss": 0.0531,
+    "val_acc": 92.68
+   },
+   {
+    "epoch": 7,
+    "loss": 0.0695,
+    "val_acc": 94.28
+   },
+   {
+    "epoch": 8,
+    "loss": 0.0437,
+    "val_acc": 94.58
+   },
+   {
+    "epoch": 9,
+    "loss": 0.0511,
+    "val_acc": 94.92
+   },
+   {
+    "epoch": 10,
+    "loss": 0.0461,
+    "val_acc": 94.24
+   },
+   {
+    "epoch": 11,
+    "loss": 0.0336,
+    "val_acc": 95.3
+   },
+   {
+    "epoch": 12,
+    "loss": 0.0305,
+    "val_acc": 95.16
+   },
+   {
+    "epoch": 13,
+    "loss": 0.0222,
+    "val_acc": 95.38
+   },
+   {
+    "epoch": 14,
+    "loss": 0.0235,
+    "val_acc": 95.18
+   },
+   {
+    "epoch": 15,
+    "loss": 0.02,
+    "val_acc": 95.26
+   },
+   {
+    "epoch": 16,
+    "loss": 0.0182,
+    "val_acc": 95.4
+   },
+   {
+    "epoch": 17,
+    "loss": 0.0197,
+    "val_acc": 95.24
+   },
+   {
+    "epoch": 18,
+    "loss": 0.0191,
+    "val_acc": 95.34
+   },
+   {
+    "epoch": 19,
+    "loss": 0.0252,
+    "val_acc": 95.12
+   },
+   {
+    "epoch": 20,
+    "loss": 0.03,
+    "val_acc": 95.74
+   },
+   {
+    "epoch": 21,
+    "loss": 0.0274,
+    "val_acc": 95.28
+   },
+   {
+    "epoch": 22,
+    "loss": 0.0183,
+    "val_acc": 95.76
+   },
+   {
+    "epoch": 23,
+    "loss": 0.0222,
+    "val_acc": 95.8
+   },
+   {
+    "epoch": 24,
+    "loss": 0.0249,
+    "val_acc": 95.98
+   },
+   {
+    "epoch": 25,
+    "loss": 0.0193,
+    "val_acc": 96.06
+   },
+   {
+    "epoch": 26,
+    "loss": 0.0151,
+    "val_acc": 96.32
+   },
+   {
+    "epoch": 27,
+    "loss": 0.0152,
+    "val_acc": 96.4
+   },
+   {
+    "epoch": 28,
+    "loss": 0.0137,
+    "val_acc": 96.18
+   },
+   {
+    "epoch": 29,
+    "loss": 0.0234,
+    "val_acc": 95.92
+   },
+   {
+    "epoch": 30,
+    "loss": 0.0229,
+    "val_acc": 95.74
+   },
+   {
+    "epoch": 31,
+    "loss": 0.0206,
+    "val_acc": 96.02
+   },
+   {
+    "epoch": 32,
+    "loss": 0.0161,
+    "val_acc": 95.68
+   },
+   {
+    "epoch": 33,
+    "loss": 0.019,
+    "val_acc": 96.1
+   },
+   {
+    "epoch": 34,
+    "loss": 0.0243,
+    "val_acc": 96.22
+   },
+   {
+    "epoch": 35,
+    "loss": 0.0178,
+    "val_acc": 96.46
+   },
+   {
+    "epoch": 36,
+    "loss": 0.0117,
+    "val_acc": 95.84
+   },
+   {
+    "epoch": 37,
+    "loss": 0.0208,
+    "val_acc": 96.08
+   },
+   {
+    "epoch": 38,
+    "loss": 0.0187,
+    "val_acc": 96.38
+   },
+   {
+    "epoch": 39,
+    "loss": 0.0141,
+    "val_acc": 95.96
+   },
+   {
+    "epoch": 40,
+    "loss": 0.0092,
+    "val_acc": 96.78
+   },
+   {
+    "epoch": 41,
+    "loss": 0.0134,
+    "val_acc": 96.28
+   },
+   {
+    "epoch": 42,
+    "loss": 0.0117,
+    "val_acc": 96.14
+   },
+   {
+    "epoch": 43,
+    "loss": 0.0141,
+    "val_acc": 96.76
+   },
+   {
+    "epoch": 44,
+    "loss": 0.0103,
+    "val_acc": 97.04
+   },
+   {
+    "epoch": 45,
+    "loss": 0.0131,
+    "val_acc": 96.4
+   },
+   {
+    "epoch": 46,
+    "loss": 0.0188,
+    "val_acc": 95.5
+   },
+   {
+    "epoch": 47,
+    "loss": 0.0181,
+    "val_acc": 95.74
+   },
+   {
+    "epoch": 48,
+    "loss": 0.0147,
+    "val_acc": 96.64
+   },
+   {
+    "epoch": 49,
+    "loss": 0.0089,
+    "val_acc": 96.86
+   },
+   {
+    "epoch": 50,
+    "loss": 0.0114,
+    "val_acc": 96.44
+   },
+   {
+    "epoch": 51,
+    "loss": 0.0095,
+    "val_acc": 96.8
+   },
+   {
+    "epoch": 52,
+    "loss": 0.011,
+    "val_acc": 97.2
+   },
+   {
+    "epoch": 53,
+    "loss": 0.0078,
+    "val_acc": 97.22
+   },
+   {
+    "epoch": 54,
+    "loss": 0.0087,
+    "val_acc": 97.22
+   },
+   {
+    "epoch": 55,
+    "loss": 0.0089,
+    "val_acc": 97.14
+   },
+   {
+    "epoch": 56,
+    "loss": 0.0087,
+    "val_acc": 97.06
+   },
+   {
+    "epoch": 57,
+    "loss": 0.0056,
+    "val_acc": 97.1
+   },
+   {
+    "epoch": 58,
+    "loss": 0.0088,
+    "val_acc": 97.4
+   },
+   {
+    "epoch": 59,
+    "loss": 0.0061,
+    "val_acc": 97.22
+   },
+   {
+    "epoch": 60,
+    "loss": 0.0102,
+    "val_acc": 97.24
+   },
+   {
+    "epoch": 61,
+    "loss": 0.0091,
+    "val_acc": 97.2
+   },
+   {
+    "epoch": 62,
+    "loss": 0.0058,
+    "val_acc": 97.04
+   },
+   {
+    "epoch": 63,
+    "loss": 0.0078,
+    "val_acc": 97.16
+   },
+   {
+    "epoch": 64,
+    "loss": 0.0099,
+    "val_acc": 97.08
+   },
+   {
+    "epoch": 65,
+    "loss": 0.008,
+    "val_acc": 97.08
+   },
+   {
+    "epoch": 66,
+    "loss": 0.0062,
+    "val_acc": 97.06
+   },
+   {
+    "epoch": 67,
+    "loss": 0.0056,
+    "val_acc": 97.04
+   },
+   {
+    "epoch": 68,
+    "loss": 0.0082,
+    "val_acc": 96.96
+   },
+   {
+    "epoch": 69,
+    "loss": 0.0105,
+    "val_acc": 97.06
+   },
+   {
+    "epoch": 70,
+    "loss": 0.0079,
+    "val_acc": 96.92
+   },
+   {
+    "epoch": 71,
+    "loss": 0.0061,
+    "val_acc": 97.02
+   },
+   {
+    "epoch": 72,
+    "loss": 0.0059,
+    "val_acc": 97.02
+   },
+   {
+    "epoch": 73,
+    "loss": 0.0067,
+    "val_acc": 97.08
+   },
+   {
+    "epoch": 74,
+    "loss": 0.0072,
+    "val_acc": 97.1
+   },
+   {
+    "epoch": 75,
+    "loss": 0.0044,
+    "val_acc": 97.04
+   },
+   {
+    "epoch": 76,
+    "loss": 0.0091,
+    "val_acc": 96.84
+   },
+   {
+    "epoch": 77,
+    "loss": 0.0053,
+    "val_acc": 97.2
+   },
+   {
+    "epoch": 78,
+    "loss": 0.0082,
+    "val_acc": 97.12
+   }
+  ]
+ },
+ "evaluation": {
+  "core": {
+   "protonet/5w1s": {
+    "acc": 87.59,
+    "ci95": 0.54,
+    "episodes": 1000
+   },
+   "protonet/5w5s": {
+    "acc": 97.42,
+    "ci95": 0.21,
+    "episodes": 1000
+   },
+   "protonet/20w1s": {
+    "acc": 72.73,
+    "ci95": 0.34,
+    "episodes": 1000
+   },
+   "protonet/20w5s": {
+    "acc": 91.7,
+    "ci95": 0.2,
+    "episodes": 1000
+   },
+   "simpleshot/5w1s": {
+    "acc": 88.24,
+    "ci95": 0.5,
+    "episodes": 1000
+   },
+   "simpleshot/5w5s": {
+    "acc": 97.32,
+    "ci95": 0.21,
+    "episodes": 1000
+   },
+   "simpleshot/20w1s": {
+    "acc": 73.17,
+    "ci95": 0.34,
+    "episodes": 1000
+   },
+   "simpleshot/20w5s": {
+    "acc": 91.43,
+    "ci95": 0.2,
+    "episodes": 1000
+   },
+   "laplacianshot/5w1s": {
+    "acc": 93.86,
+    "ci95": 0.45,
+    "episodes": 1000
+   },
+   "laplacianshot/5w5s": {
+    "acc": 97.75,
+    "ci95": 0.22,
+    "episodes": 1000
+   },
+   "laplacianshot/20w1s": {
+    "acc": 79.82,
+    "ci95": 0.37,
+    "episodes": 1000
+   },
+   "laplacianshot/20w5s": {
+    "acc": 92.4,
+    "ci95": 0.21,
+    "episodes": 1000
+   }
+  },
+  "grid": {
+   "5w1s": {
+    "acc": 87.81,
+    "ci95": 0.52,
+    "episodes": 1000
+   },
+   "5w5s": {
+    "acc": 97.23,
+    "ci95": 0.23,
+    "episodes": 1000
+   },
+   "5w10s": {
+    "acc": 98.43,
+    "ci95": 0.16,
+    "episodes": 1000
+   },
+   "10w1s": {
+    "acc": 80.82,
+    "ci95": 0.43,
+    "episodes": 1000
+   },
+   "10w5s": {
+    "acc": 94.99,
+    "ci95": 0.22,
+    "episodes": 1000
+   },
+   "10w10s": {
+    "acc": 96.84,
+    "ci95": 0.17,
+    "episodes": 1000
+   },
+   "15w1s": {
+    "acc": 76.4,
+    "ci95": 0.39,
+    "episodes": 1000
+   },
+   "15w5s": {
+    "acc": 93.51,
+    "ci95": 0.19,
+    "episodes": 1000
+   },
+   "15w10s": {
+    "acc": 95.43,
+    "ci95": 0.17,
+    "episodes": 1000
+   },
+   "20w1s": {
+    "acc": 73.34,
+    "ci95": 0.34,
+    "episodes": 1000
+   },
+   "20w5s": {
+    "acc": 91.93,
+    "ci95": 0.19,
+    "episodes": 1000
+   },
+   "20w10s": {
+    "acc": 94.42,
+    "ci95": 0.16,
+    "episodes": 1000
+   }
+  },
+  "samplers": {
+   "standard/protonet/5w1s": {
+    "acc": 87.76,
+    "ci95": 0.52,
+    "episodes": 1000
+   },
+   "standard/protonet/5w5s": {
+    "acc": 97.28,
+    "ci95": 0.24,
+    "episodes": 1000
+   },
+   "standard/protonet/20w1s": {
+    "acc": 73.2,
+    "ci95": 0.34,
+    "episodes": 1000
+   },
+   "standard/protonet/20w5s": {
+    "acc": 92.13,
+    "ci95": 0.2,
+    "episodes": 1000
+   },
+   "standard/simpleshot/5w1s": {
+    "acc": 88.08,
+    "ci95": 0.51,
+    "episodes": 1000
+   },
+   "standard/simpleshot/5w5s": {
+    "acc": 97.25,
+    "ci95": 0.24,
+    "episodes": 1000
+   },
+   "standard/simpleshot/20w1s": {
+    "acc": 73.8,
+    "ci95": 0.34,
+    "episodes": 1000
+   },
+   "standard/simpleshot/20w5s": {
+    "acc": 91.8,
+    "ci95": 0.2,
+    "episodes": 1000
+   },
+   "standard/laplacianshot/5w1s": {
+    "acc": 93.2,
+    "ci95": 0.47,
+    "episodes": 1000
+   },
+   "standard/laplacianshot/5w5s": {
+    "acc": 97.53,
+    "ci95": 0.24,
+    "episodes": 1000
+   },
+   "standard/laplacianshot/20w1s": {
+    "acc": 79.65,
+    "ci95": 0.36,
+    "episodes": 1000
+   },
+   "standard/laplacianshot/20w5s": {
+    "acc": 92.67,
+    "ci95": 0.21,
+    "episodes": 1000
+   },
+   "originals/protonet/5w1s": {
+    "acc": 87.92,
+    "ci95": 0.54,
+    "episodes": 1000
+   },
+   "originals/protonet/5w5s": {
+    "acc": 97.47,
+    "ci95": 0.23,
+    "episodes": 1000
+   },
+   "originals/protonet/20w1s": {
+    "acc": 73.73,
+    "ci95": 0.35,
+    "episodes": 1000
+   },
+   "originals/protonet/20w5s": {
+    "acc": 92.31,
+    "ci95": 0.19,
+    "episodes": 1000
+   },
+   "originals/simpleshot/5w1s": {
+    "acc": 88.3,
+    "ci95": 0.52,
+    "episodes": 1000
+   },
+   "originals/simpleshot/5w5s": {
+    "acc": 97.28,
+    "ci95": 0.23,
+    "episodes": 1000
+   },
+   "originals/simpleshot/20w1s": {
+    "acc": 74.31,
+    "ci95": 0.34,
+    "episodes": 1000
+   },
+   "originals/simpleshot/20w5s": {
+    "acc": 91.91,
+    "ci95": 0.2,
+    "episodes": 1000
+   },
+   "originals/laplacianshot/5w1s": {
+    "acc": 93.7,
+    "ci95": 0.47,
+    "episodes": 1000
+   },
+   "originals/laplacianshot/5w5s": {
+    "acc": 97.73,
+    "ci95": 0.23,
+    "episodes": 1000
+   },
+   "originals/laplacianshot/20w1s": {
+    "acc": 80.47,
+    "ci95": 0.36,
+    "episodes": 1000
+   },
+   "originals/laplacianshot/20w5s": {
+    "acc": 92.85,
+    "ci95": 0.2,
+    "episodes": 1000
+   }
+  },
+  "unbalanced": {
+   "protonet/5w1s": {
+    "acc": 87.73,
+    "ci95": 0.58,
+    "episodes": 1000
+   },
+   "protonet/5w5s": {
+    "acc": 97.3,
+    "ci95": 0.25,
+    "episodes": 1000
+   },
+   "simpleshot/5w1s": {
+    "acc": 88.14,
+    "ci95": 0.58,
+    "episodes": 1000
+   },
+   "simpleshot/5w5s": {
+    "acc": 97.14,
+    "ci95": 0.24,
+    "episodes": 1000
+   },
+   "laplacianshot/5w1s": {
+    "acc": 92.07,
+    "ci95": 0.57,
+    "episodes": 1000
+   },
+   "laplacianshot/5w5s": {
+    "acc": 97.17,
+    "ci95": 0.26,
+    "episodes": 1000
+   }
+  },
+  "scripts": {
+   "brahmi/5w1s": {
+    "acc": 98.48,
+    "ci95": 0.18,
+    "episodes": 1000
+   },
+   "brahmi/5w5s": {
+    "acc": 99.84,
+    "ci95": 0.04,
+    "episodes": 1000
+   },
+   "lichhavi/5w1s": {
+    "acc": 98.14,
+    "ci95": 0.24,
+    "episodes": 1000
+   },
+   "lichhavi/5w5s": {
+    "acc": 99.79,
+    "ci95": 0.05,
+    "episodes": 1000
+   },
+   "bhujimol/5w1s": {
+    "acc": 89.1,
+    "ci95": 0.51,
+    "episodes": 1000
+   },
+   "bhujimol/5w5s": {
+    "acc": 97.82,
+    "ci95": 0.2,
+    "episodes": 1000
+   },
+   "nandinagari/5w1s": {
+    "acc": 89.8,
+    "ci95": 0.51,
+    "episodes": 1000
+   },
+   "nandinagari/5w5s": {
+    "acc": 97.47,
+    "ci95": 0.22,
+    "episodes": 1000
+   },
+   "maithili/5w1s": {
+    "acc": 80.98,
+    "ci95": 0.63,
+    "episodes": 1000
+   },
+   "maithili/5w5s": {
+    "acc": 94.62,
+    "ci95": 0.32,
+    "episodes": 1000
+   },
+   "tibetan/5w1s": {
+    "acc": 83.33,
+    "ci95": 0.63,
+    "episodes": 1000
+   },
+   "tibetan/5w5s": {
+    "acc": 94.93,
+    "ci95": 0.34,
+    "episodes": 1000
+   },
+   "kirat/5w1s": {
+    "acc": 81.88,
+    "ci95": 0.65,
+    "episodes": 1000
+   },
+   "kirat/5w5s": {
+    "acc": 94.48,
+    "ci95": 0.34,
+    "episodes": 1000
+   }
+  },
+  "confusion": {
+   "bhujimol": {
+    "queries": 50000,
+    "errors": 1127,
+    "error_rate": 2.25,
+    "confusions": [
+     {
+      "true": "r",
+      "pred": "rr",
+      "count": 45
+     },
+     {
+      "true": "rr",
+      "pred": "r",
+      "count": 38
+     },
+     {
+      "true": "lrr",
+      "pred": "lr",
+      "count": 34
+     },
+     {
+      "true": "ba",
+      "pred": "va",
+      "count": 33
+     },
+     {
+      "true": "lr",
+      "pred": "lrr",
+      "count": 30
+     },
+     {
+      "true": "va",
+      "pred": "ba",
+      "count": 19
+     },
+     {
+      "true": "ra",
+      "pred": "naaaaa",
+      "count": 16
+     },
+     {
+      "true": "ya",
+      "pred": "pa",
+      "count": 14
+     },
+     {
+      "true": "dha",
+      "pred": "ta",
+      "count": 14
+     },
+     {
+      "true": "am",
+      "pred": "a",
+      "count": 13
+     },
+     {
+      "true": "dhaa",
+      "pred": "thaa",
+      "count": 12
+     },
+     {
+      "true": "sa",
+      "pred": "naaa",
+      "count": 12
+     },
+     {
+      "true": "a",
+      "pred": "am",
+      "count": 12
+     },
+     {
+      "true": "pha",
+      "pred": "dha",
+      "count": 11
+     },
+     {
+      "true": "ma",
+      "pred": "jha",
+      "count": 11
+     }
+    ],
+    "hardest": [
+     {
+      "class": "r",
+      "error_rate": 9.57,
+      "queries": 920
+     },
+     {
+      "class": "am",
+      "error_rate": 9.37,
+      "queries": 790
+     },
+     {
+      "class": "o",
+      "error_rate": 6.75,
+      "queries": 1140
+     },
+     {
+      "class": "rr",
+      "error_rate": 5.33,
+      "queries": 1220
+     },
+     {
+      "class": "lr",
+      "error_rate": 4.94,
+      "queries": 890
+     },
+     {
+      "class": "va",
+      "error_rate": 4.9,
+      "queries": 1040
+     },
+     {
+      "class": "ba",
+      "error_rate": 4.44,
+      "queries": 990
+     },
+     {
+      "class": "lrr",
+      "error_rate": 4.35,
+      "queries": 920
+     },
+     {
+      "class": "ca",
+      "error_rate": 3.73,
+      "queries": 830
+     },
+     {
+      "class": "la",
+      "error_rate": 3.69,
+      "queries": 1030
+     }
+    ]
+   },
+   "kirat": {
+    "queries": 50000,
+    "errors": 2646,
+    "error_rate": 5.29,
+    "confusions": [
+     {
+      "true": "aa",
+      "pred": "ma",
+      "count": 53
+     },
+     {
+      "true": "a",
+      "pred": "aa",
+      "count": 49
+     },
+     {
+      "true": "aa",
+      "pred": "a",
+      "count": 42
+     },
+     {
+      "true": "ii",
+      "pred": "am",
+      "count": 40
+     },
+     {
+      "true": "o",
+      "pred": "ai",
+      "count": 31
+     },
+     {
+      "true": "ah",
+      "pred": "ma",
+      "count": 30
+     },
+     {
+      "true": "ai",
+      "pred": "o",
+      "count": 30
+     },
+     {
+      "true": "gha",
+      "pred": "va",
+      "count": 29
+     },
+     {
+      "true": "a",
+      "pred": "uu",
+      "count": 29
+     },
+     {
+      "true": "daa",
+      "pred": "ba",
+      "count": 28
+     },
+     {
+      "true": "aa",
+      "pred": "ah",
+      "count": 28
+     },
+     {
+      "true": "am",
+      "pred": "ii",
+      "count": 26
+     },
+     {
+      "true": "dhaa",
+      "pred": "ga",
+      "count": 24
+     },
+     {
+      "true": "a",
+      "pred": "ma",
+      "count": 24
+     },
+     {
+      "true": "ka",
+      "pred": "naaaa",
+      "count": 24
+     }
+    ],
+    "hardest": [
+     {
+      "class": "aa",
+      "error_rate": 17.52,
+      "queries": 1290
+     },
+     {
+      "class": "a",
+      "error_rate": 13.14,
+      "queries": 1400
+     },
+     {
+      "class": "am",
+      "error_rate": 12.88,
+      "queries": 1320
+     },
+     {
+      "class": "ai",
+      "error_rate": 12.08,
+      "queries": 1250
+     },
+     {
+      "class": "o",
+      "error_rate": 10.6,
+      "queries": 1170
+     },
+     {
+      "class": "daa",
+      "error_rate": 10.55,
+      "queries": 1460
+     },
+     {
+      "class": "uu",
+      "error_rate": 10.25,
+      "queries": 1190
+     },
+     {
+      "class": "ha",
+      "error_rate": 10.08,
+      "queries": 1240
+     },
+     {
+      "class": "ba",
+      "error_rate": 9.49,
+      "queries": 1170
+     },
+     {
+      "class": "kha",
+      "error_rate": 8.9,
+      "queries": 1270
+     }
+    ]
+   },
+   "maithili": {
+    "queries": 50000,
+    "errors": 2821,
+    "error_rate": 5.64,
+    "confusions": [
+     {
+      "true": "la",
+      "pred": "naaaa",
+      "count": 35
+     },
+     {
+      "true": "naaaa",
+      "pred": "la",
+      "count": 34
+     },
+     {
+      "true": "lrr",
+      "pred": "lr",
+      "count": 33
+     },
+     {
+      "true": "cha",
+      "pred": "gja",
+      "count": 30
+     },
+     {
+      "true": "am",
+      "pred": "a",
+      "count": 28
+     },
+     {
+      "true": "taa",
+      "pred": "bha",
+      "count": 25
+     },
+     {
+      "true": "la",
+      "pred": "saaa",
+      "count": 24
+     },
+     {
+      "true": "ha",
+      "pred": "pha",
+      "count": 23
+     },
+     {
+      "true": "bha",
+      "pred": "da",
+      "count": 22
+     },
+     {
+      "true": "pha",
+      "pred": "ha",
+      "count": 20
+     },
+     {
+      "true": "gja",
+      "pred": "cha",
+      "count": 19
+     },
+     {
+      "true": "ba",
+      "pred": "va",
+      "count": 19
+     },
+     {
+      "true": "rr",
+      "pred": "r",
+      "count": 18
+     },
+     {
+      "true": "ha",
+      "pred": "ra",
+      "count": 17
+     },
+     {
+      "true": "taa",
+      "pred": "da",
+      "count": 16
+     }
+    ],
+    "hardest": [
+     {
+      "class": "taa",
+      "error_rate": 15.35,
+      "queries": 860
+     },
+     {
+      "class": "ba",
+      "error_rate": 13.96,
+      "queries": 1010
+     },
+     {
+      "class": "tra",
+      "error_rate": 13.94,
+      "queries": 990
+     },
+     {
+      "class": "lrr",
+      "error_rate": 13.1,
+      "queries": 1000
+     },
+     {
+      "class": "ha",
+      "error_rate": 11.93,
+      "queries": 1090
+     },
+     {
+      "class": "ja",
+      "error_rate": 11.27,
+      "queries": 790
+     },
+     {
+      "class": "pha",
+      "error_rate": 11.0,
+      "queries": 1100
+     },
+     {
+      "class": "lr",
+      "error_rate": 10.88,
+      "queries": 1020
+     },
+     {
+      "class": "bha",
+      "error_rate": 9.64,
+      "queries": 1110
+     },
+     {
+      "class": "dhaa",
+      "error_rate": 8.74,
+      "queries": 870
+     }
+    ]
+   },
+   "tibetan": {
+    "queries": 50000,
+    "errors": 2754,
+    "error_rate": 5.51,
+    "confusions": [
+     {
+      "true": "ai",
+      "pred": "e",
+      "count": 47
+     },
+     {
+      "true": "pha",
+      "pred": "pa",
+      "count": 44
+     },
+     {
+      "true": "pa",
+      "pred": "pha",
+      "count": 41
+     },
+     {
+      "true": "ka",
+      "pred": "ga",
+      "count": 35
+     },
+     {
+      "true": "e",
+      "pred": "ai",
+      "count": 32
+     },
+     {
+      "true": "au",
+      "pred": "o",
+      "count": 32
+     },
+     {
+      "true": "i",
+      "pred": "a",
+      "count": 30
+     },
+     {
+      "true": "i",
+      "pred": "e",
+      "count": 28
+     },
+     {
+      "true": "a",
+      "pred": "ai",
+      "count": 28
+     },
+     {
+      "true": "a",
+      "pred": "i",
+      "count": 27
+     },
+     {
+      "true": "o",
+      "pred": "ai",
+      "count": 26
+     },
+     {
+      "true": "e",
+      "pred": "i",
+      "count": 25
+     },
+     {
+      "true": "naaaa",
+      "pred": "ta",
+      "count": 25
+     },
+     {
+      "true": "a",
+      "pred": "e",
+      "count": 25
+     },
+     {
+      "true": "a",
+      "pred": "am",
+      "count": 25
+     }
+    ],
+    "hardest": [
+     {
+      "class": "a",
+      "error_rate": 18.45,
+      "queries": 1030
+     },
+     {
+      "class": "i",
+      "error_rate": 14.73,
+      "queries": 930
+     },
+     {
+      "class": "au",
+      "error_rate": 12.65,
+      "queries": 830
+     },
+     {
+      "class": "ai",
+      "error_rate": 12.6,
+      "queries": 960
+     },
+     {
+      "class": "e",
+      "error_rate": 11.74,
+      "queries": 1090
+     },
+     {
+      "class": "o",
+      "error_rate": 10.74,
+      "queries": 1080
+     },
+     {
+      "class": "pha",
+      "error_rate": 10.35,
+      "queries": 1130
+     },
+     {
+      "class": "daa",
+      "error_rate": 10.25,
+      "queries": 800
+     },
+     {
+      "class": "naaaa",
+      "error_rate": 9.43,
+      "queries": 1060
+     },
+     {
+      "class": "aa",
+      "error_rate": 9.0,
+      "queries": 800
+     }
+    ]
+   }
+  },
+  "omniglot": {
+   "protonet/5w1s": {
+    "acc": 92.56,
+    "ci95": 0.42,
+    "episodes": 1000
+   },
+   "protonet/5w5s": {
+    "acc": 98.43,
+    "ci95": 0.13,
+    "episodes": 1000
+   },
+   "protonet/20w1s": {
+    "acc": 81.55,
+    "ci95": 0.34,
+    "episodes": 1000
+   },
+   "protonet/20w5s": {
+    "acc": 95.06,
+    "ci95": 0.15,
+    "episodes": 1000
+   },
+   "laplacianshot/5w1s": {
+    "acc": 97.49,
+    "ci95": 0.28,
+    "episodes": 1000
+   },
+   "laplacianshot/5w5s": {
+    "acc": 98.74,
+    "ci95": 0.13,
+    "episodes": 1000
+   },
+   "laplacianshot/20w1s": {
+    "acc": 87.21,
+    "ci95": 0.33,
+    "episodes": 1000
+   },
+   "laplacianshot/20w5s": {
+    "acc": 95.54,
+    "ci95": 0.15,
+    "episodes": 1000
+   }
+  },
+  "degradation": {
+   "clean": {
+    "acc": 97.44,
+    "ci95": 0.23,
+    "episodes": 1000
+   },
+   "erosion/0.25": {
+    "acc": 97.32,
+    "ci95": 0.22,
+    "episodes": 1000
+   },
+   "erosion/0.5": {
+    "acc": 96.93,
+    "ci95": 0.23,
+    "episodes": 1000
+   },
+   "erosion/0.75": {
+    "acc": 95.87,
+    "ci95": 0.26,
+    "episodes": 1000
+   },
+   "erosion/1.0": {
+    "acc": 92.16,
+    "ci95": 0.36,
+    "episodes": 1000
+   },
+   "ink_bleed/0.25": {
+    "acc": 97.45,
+    "ci95": 0.22,
+    "episodes": 1000
+   },
+   "ink_bleed/0.5": {
+    "acc": 97.39,
+    "ci95": 0.23,
+    "episodes": 1000
+   },
+   "ink_bleed/0.75": {
+    "acc": 97.31,
+    "ci95": 0.23,
+    "episodes": 1000
+   },
+   "ink_bleed/1.0": {
+    "acc": 96.98,
+    "ci95": 0.24,
+    "episodes": 1000
+   },
+   "noise/0.25": {
+    "acc": 97.42,
+    "ci95": 0.22,
+    "episodes": 1000
+   },
+   "noise/0.5": {
+    "acc": 97.41,
+    "ci95": 0.23,
+    "episodes": 1000
+   },
+   "noise/0.75": {
+    "acc": 97.38,
+    "ci95": 0.23,
+    "episodes": 1000
+   },
+   "noise/1.0": {
+    "acc": 97.14,
+    "ci95": 0.23,
+    "episodes": 1000
+   },
+   "illumination/0.25": {
+    "acc": 97.1,
+    "ci95": 0.24,
+    "episodes": 1000
+   },
+   "illumination/0.5": {
+    "acc": 96.75,
+    "ci95": 0.26,
+    "episodes": 1000
+   },
+   "illumination/0.75": {
+    "acc": 96.75,
+    "ci95": 0.25,
+    "episodes": 1000
+   },
+   "illumination/1.0": {
+    "acc": 96.58,
+    "ci95": 0.25,
+    "episodes": 1000
+   },
+   "combined/0.25": {
+    "acc": 97.13,
+    "ci95": 0.24,
+    "episodes": 1000
+   },
+   "combined/0.5": {
+    "acc": 96.46,
+    "ci95": 0.26,
+    "episodes": 1000
+   },
+   "combined/0.75": {
+    "acc": 94.6,
+    "ci95": 0.3,
+    "episodes": 1000
+   },
+   "combined/1.0": {
+    "acc": 84.2,
+    "ci95": 0.55,
+    "episodes": 1000
+   }
+  }
+ },
+ "environment": {
+  "who": "part_06",
+  "host": "DESKTOP-8091MTN",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "python": "3.12.8",
+  "torch": "2.13.0+cu126",
+  "easyfsl": "1.5.0",
+  "device": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "lipi": "1.0.0",
+  "git_commit": "76c8d83",
+  "started": "2026-11-15 17:16:05",
+  "finished": "2026-11-15 17:32:16"
+ }
+}

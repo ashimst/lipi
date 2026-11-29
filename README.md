@@ -61,7 +61,7 @@ Interrupted work loses at most the job that was running; start the same command 
 ### One protocol for everything
 
 - **Training** (`lipi/train.py`): episodic ProtoNet, 5-way 5-shot with 10 queries per class,
-  80 episodes per epoch, up to 100 epochs, SGD with step decay, early stopping on 100
+  100 episodes per epoch, up to 100 epochs, SGD with step decay, early stopping on 100
   fixed validation episodes. The same recipe for every model.
 - **Evaluation** (`lipi/episodes.py`): 1,000 episodes per setting. Support and query images
   always come from different glyph pairs, so a glyph and its augmented copy never meet

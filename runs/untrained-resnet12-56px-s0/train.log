@@ -1,0 +1,4 @@
+[2026-11-15 09:40:44] === untrained-resnet12-56px-s0 on cuda (run by part_08) ===
+[2026-11-15 09:41:45] core: protonet/5w5s 33.74, simpleshot/5w5s 37.35, laplacianshot/5w5s 35.22
+[2026-11-15 09:42:25] omniglot protonet 5w5s: 59.02
+[2026-11-15 09:42:25] done: /kaggle/working/lipi/runs/untrained-resnet12-56px-s0/result.json

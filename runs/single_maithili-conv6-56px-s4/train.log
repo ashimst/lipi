@@ -1,0 +1,14 @@
+[2026-11-15 15:38:39] === single_maithili-conv6-56px-s4 on cuda (run by part_03) ===
+[2026-11-15 15:38:41] training on 42 classes, validating on 10
+[2026-11-15 15:38:43] epoch   1  loss 0.4993  val 95.60  (best 95.60 at 1)
+[2026-11-15 15:38:54] epoch   5  loss 0.0655  val 98.10  (best 98.10 at 5)
+[2026-11-15 15:39:07] epoch  10  loss 0.0346  val 98.76  (best 98.90 at 9)
+[2026-11-15 15:39:20] epoch  15  loss 0.0175  val 98.46  (best 98.90 at 9)
+[2026-11-15 15:39:33] epoch  20  loss 0.0101  val 98.72  (best 99.02 at 17)
+[2026-11-15 15:39:46] epoch  25  loss 0.0144  val 99.06  (best 99.52 at 22)
+[2026-11-15 15:39:59] epoch  30  loss 0.0086  val 99.18  (best 99.52 at 22)
+[2026-11-15 15:40:12] epoch  35  loss 0.0090  val 99.06  (best 99.52 at 22)
+[2026-11-15 15:40:25] epoch  40  loss 0.0068  val 99.46  (best 99.52 at 22)
+[2026-11-15 15:40:30] no improvement for 20 epochs, stopping at epoch 42
+[2026-11-15 15:40:58] scripts 5w5s: brahmi 95.52, lichhavi 95.83, bhujimol 97.46, nandinagari 97.94, maithili 99.58, tibetan 94.54, kirat 95.52
+[2026-11-15 15:40:58] done: /kaggle/working/lipi/runs/single_maithili-conv6-56px-s4/result.json

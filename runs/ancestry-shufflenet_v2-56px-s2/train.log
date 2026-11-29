@@ -1,0 +1,30 @@
+[2026-11-15 19:12:34] === ancestry-shufflenet_v2-56px-s2 on cuda (run by part_07) ===
+[2026-11-15 19:12:39] training on 81 classes, validating on 51
+[2026-11-15 19:12:51] epoch   1  loss 1.0708  val 54.68  (best 54.68 at 1)
+[2026-11-15 19:13:22] epoch   5  loss 0.2843  val 67.18  (best 67.18 at 5)
+[2026-11-15 19:14:01] epoch  10  loss 0.1657  val 71.88  (best 71.88 at 10)
+[2026-11-15 19:14:39] epoch  15  loss 0.0931  val 73.10  (best 73.20 at 11)
+[2026-11-15 19:15:17] epoch  20  loss 0.0789  val 75.88  (best 76.12 at 16)
+[2026-11-15 19:15:56] epoch  25  loss 0.0644  val 77.38  (best 79.38 at 24)
+[2026-11-15 19:16:35] epoch  30  loss 0.0619  val 78.78  (best 80.42 at 29)
+[2026-11-15 19:17:13] epoch  35  loss 0.0483  val 78.44  (best 80.42 at 29)
+[2026-11-15 19:17:51] epoch  40  loss 0.0437  val 79.88  (best 80.68 at 37)
+[2026-11-15 19:18:29] epoch  45  loss 0.0330  val 78.54  (best 80.68 at 37)
+[2026-11-15 19:19:07] epoch  50  loss 0.0416  val 80.52  (best 80.68 at 37)
+[2026-11-15 19:19:46] epoch  55  loss 0.0265  val 82.40  (best 82.40 at 55)
+[2026-11-15 19:20:24] epoch  60  loss 0.0235  val 82.84  (best 82.84 at 60)
+[2026-11-15 19:21:02] epoch  65  loss 0.0230  val 83.20  (best 83.20 at 65)
+[2026-11-15 19:21:40] epoch  70  loss 0.0132  val 82.38  (best 83.56 at 67)
+[2026-11-15 19:22:19] epoch  75  loss 0.0160  val 82.90  (best 83.56 at 67)
+[2026-11-15 19:22:57] epoch  80  loss 0.0189  val 83.14  (best 83.56 at 67)
+[2026-11-15 19:23:35] epoch  85  loss 0.0174  val 82.56  (best 83.56 at 67)
+[2026-11-15 19:23:50] no improvement for 20 epochs, stopping at epoch 87
+[2026-11-15 19:25:25] core: protonet/5w5s 85.4, simpleshot/5w5s 85.1, laplacianshot/5w5s 85.21
+[2026-11-15 19:26:04] scripts 5w5s: brahmi 99.61, lichhavi 99.6, bhujimol 82.83, nandinagari 83.55, maithili 79.12, tibetan 83.98, kirat 82.27
+[2026-11-15 19:27:07] omniglot protonet 5w5s: 88.64
+[2026-11-15 19:27:52] degradation erosion at 1.0: 73.34
+[2026-11-15 19:28:39] degradation ink_bleed at 1.0: 84.69
+[2026-11-15 19:29:32] degradation noise at 1.0: 84.8
+[2026-11-15 19:30:18] degradation illumination at 1.0: 78.16
+[2026-11-15 19:31:37] degradation combined at 1.0: 45.94
+[2026-11-15 19:31:38] done: C:\Projects\lipi-dataset\runs\ancestry-shufflenet_v2-56px-s2\result.json

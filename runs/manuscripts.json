@@ -1,0 +1,2588 @@
+{
+ "bare": {
+  "bhujimol": {
+   "s0": {
+    "classes": 31,
+    "crops": 274,
+    "n_way": 5,
+    "1shot": {
+     "original_queries": {
+      "acc": 37.51,
+      "ci95": 0.76,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 92.04,
+      "ci95": 0.55,
+      "episodes": 1000
+     }
+    },
+    "5shot": {
+     "original_queries": {
+      "acc": 39.98,
+      "ci95": 0.74,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 98.5,
+      "ci95": 0.16,
+      "episodes": 1000
+     }
+    }
+   },
+   "s1": {
+    "classes": 31,
+    "crops": 274,
+    "n_way": 5,
+    "1shot": {
+     "original_queries": {
+      "acc": 37.47,
+      "ci95": 0.74,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 89.77,
+      "ci95": 0.61,
+      "episodes": 1000
+     }
+    },
+    "5shot": {
+     "original_queries": {
+      "acc": 39.82,
+      "ci95": 0.71,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 98.03,
+      "ci95": 0.2,
+      "episodes": 1000
+     }
+    }
+   },
+   "s2": {
+    "classes": 31,
+    "crops": 274,
+    "n_way": 5,
+    "1shot": {
+     "original_queries": {
+      "acc": 36.84,
+      "ci95": 0.75,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 91.69,
+      "ci95": 0.53,
+      "episodes": 1000
+     }
+    },
+    "5shot": {
+     "original_queries": {
+      "acc": 39.03,
+      "ci95": 0.72,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 98.41,
+      "ci95": 0.17,
+      "episodes": 1000
+     }
+    }
+   },
+   "s3": {
+    "classes": 31,
+    "crops": 274,
+    "n_way": 5,
+    "1shot": {
+     "original_queries": {
+      "acc": 38.86,
+      "ci95": 0.76,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 92.13,
+      "ci95": 0.52,
+      "episodes": 1000
+     }
+    },
+    "5shot": {
+     "original_queries": {
+      "acc": 40.8,
+      "ci95": 0.71,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 98.57,
+      "ci95": 0.16,
+      "episodes": 1000
+     }
+    }
+   },
+   "s4": {
+    "classes": 31,
+    "crops": 274,
+    "n_way": 5,
+    "1shot": {
+     "original_queries": {
+      "acc": 36.73,
+      "ci95": 0.73,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 92.02,
+      "ci95": 0.52,
+      "episodes": 1000
+     }
+    },
+    "5shot": {
+     "original_queries": {
+      "acc": 37.54,
+      "ci95": 0.7,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 98.64,
+      "ci95": 0.15,
+      "episodes": 1000
+     }
+    }
+   }
+  },
+  "brahmi": {
+   "s0": {
+    "classes": 16,
+    "crops": 73,
+    "n_way": 5,
+    "1shot": {
+     "original_queries": {
+      "acc": 28.43,
+      "ci95": 0.61,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 92.24,
+      "ci95": 0.51,
+      "episodes": 1000
+     }
+    },
+    "5shot": {
+     "original_queries": {
+      "acc": 29.35,
+      "ci95": 0.67,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 98.73,
+      "ci95": 0.16,
+      "episodes": 1000
+     }
+    }
+   },
+   "s1": {
+    "classes": 16,
+    "crops": 73,
+    "n_way": 5,
+    "1shot": {
+     "original_queries": {
+      "acc": 29.44,
+      "ci95": 0.63,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 91.47,
+      "ci95": 0.52,
+      "episodes": 1000
+     }
+    },
+    "5shot": {
+     "original_queries": {
+      "acc": 30.82,
+      "ci95": 0.69,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 98.74,
+      "ci95": 0.17,
+      "episodes": 1000
+     }
+    }
+   },
+   "s2": {
+    "classes": 16,
+    "crops": 73,
+    "n_way": 5,
+    "1shot": {
+     "original_queries": {
+      "acc": 28.06,
+      "ci95": 0.6,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 92.44,
+      "ci95": 0.48,
+      "episodes": 1000
+     }
+    },
+    "5shot": {
+     "original_queries": {
+      "acc": 29.54,
+      "ci95": 0.7,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 98.69,
+      "ci95": 0.17,
+      "episodes": 1000
+     }
+    }
+   },
+   "s3": {
+    "classes": 16,
+    "crops": 73,
+    "n_way": 5,
+    "1shot": {
+     "original_queries": {
+      "acc": 27.45,
+      "ci95": 0.61,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 91.38,
+      "ci95": 0.54,
+      "episodes": 1000
+     }
+    },
+    "5shot": {
+     "original_queries": {
+      "acc": 27.05,
+      "ci95": 0.6,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 98.17,
+      "ci95": 0.19,
+      "episodes": 1000
+     }
+    }
+   },
+   "s4": {
+    "classes": 16,
+    "crops": 73,
+    "n_way": 5,
+    "1shot": {
+     "original_queries": {
+      "acc": 29.99,
+      "ci95": 0.7,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 87.68,
+      "ci95": 0.59,
+      "episodes": 1000
+     }
+    },
+    "5shot": {
+     "original_queries": {
+      "acc": 30.65,
+      "ci95": 0.7,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 97.84,
+      "ci95": 0.22,
+      "episodes": 1000
+     }
+    }
+   }
+  },
+  "kirat": {
+   "s0": {
+    "classes": 18,
+    "crops": 125,
+    "n_way": 5,
+    "1shot": {
+     "original_queries": {
+      "acc": 48.6,
+      "ci95": 0.79,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 93.23,
+      "ci95": 0.46,
+      "episodes": 1000
+     }
+    },
+    "5shot": {
+     "original_queries": {
+      "acc": 52.25,
+      "ci95": 0.78,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 98.16,
+      "ci95": 0.28,
+      "episodes": 1000
+     }
+    }
+   },
+   "s1": {
+    "classes": 18,
+    "crops": 125,
+    "n_way": 5,
+    "1shot": {
+     "original_queries": {
+      "acc": 46.84,
+      "ci95": 0.8,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 93.33,
+      "ci95": 0.49,
+      "episodes": 1000
+     }
+    },
+    "5shot": {
+     "original_queries": {
+      "acc": 50.59,
+      "ci95": 0.75,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 98.39,
+      "ci95": 0.25,
+      "episodes": 1000
+     }
+    }
+   },
+   "s2": {
+    "classes": 18,
+    "crops": 125,
+    "n_way": 5,
+    "1shot": {
+     "original_queries": {
+      "acc": 47.96,
+      "ci95": 0.82,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 92.79,
+      "ci95": 0.5,
+      "episodes": 1000
+     }
+    },
+    "5shot": {
+     "original_queries": {
+      "acc": 52.73,
+      "ci95": 0.72,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 98.64,
+      "ci95": 0.23,
+      "episodes": 1000
+     }
+    }
+   },
+   "s3": {
+    "classes": 18,
+    "crops": 125,
+    "n_way": 5,
+    "1shot": {
+     "original_queries": {
+      "acc": 47.14,
+      "ci95": 0.82,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 94.72,
+      "ci95": 0.44,
+      "episodes": 1000
+     }
+    },
+    "5shot": {
+     "original_queries": {
+      "acc": 50.97,
+      "ci95": 0.79,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 98.36,
+      "ci95": 0.28,
+      "episodes": 1000
+     }
+    }
+   },
+   "s4": {
+    "classes": 18,
+    "crops": 125,
+    "n_way": 5,
+    "1shot": {
+     "original_queries": {
+      "acc": 47.8,
+      "ci95": 0.82,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 94.15,
+      "ci95": 0.46,
+      "episodes": 1000
+     }
+    },
+    "5shot": {
+     "original_queries": {
+      "acc": 51.2,
+      "ci95": 0.78,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 98.71,
+      "ci95": 0.21,
+      "episodes": 1000
+     }
+    }
+   }
+  },
+  "lichhavi": {
+   "s0": {
+    "classes": 16,
+    "crops": 96,
+    "n_way": 5,
+    "1shot": {
+     "original_queries": {
+      "acc": 29.32,
+      "ci95": 0.8,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 92.64,
+      "ci95": 0.48,
+      "episodes": 1000
+     }
+    },
+    "5shot": {
+     "original_queries": {
+      "acc": 30.42,
+      "ci95": 0.8,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 98.87,
+      "ci95": 0.16,
+      "episodes": 1000
+     }
+    }
+   },
+   "s1": {
+    "classes": 16,
+    "crops": 96,
+    "n_way": 5,
+    "1shot": {
+     "original_queries": {
+      "acc": 24.03,
+      "ci95": 0.74,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 93.15,
+      "ci95": 0.47,
+      "episodes": 1000
+     }
+    },
+    "5shot": {
+     "original_queries": {
+      "acc": 25.18,
+      "ci95": 0.77,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 99.13,
+      "ci95": 0.13,
+      "episodes": 1000
+     }
+    }
+   },
+   "s2": {
+    "classes": 16,
+    "crops": 96,
+    "n_way": 5,
+    "1shot": {
+     "original_queries": {
+      "acc": 26.58,
+      "ci95": 0.76,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 91.32,
+      "ci95": 0.56,
+      "episodes": 1000
+     }
+    },
+    "5shot": {
+     "original_queries": {
+      "acc": 27.78,
+      "ci95": 0.78,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 98.63,
+      "ci95": 0.18,
+      "episodes": 1000
+     }
+    }
+   },
+   "s3": {
+    "classes": 16,
+    "crops": 96,
+    "n_way": 5,
+    "1shot": {
+     "original_queries": {
+      "acc": 24.0,
+      "ci95": 0.74,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 90.96,
+      "ci95": 0.54,
+      "episodes": 1000
+     }
+    },
+    "5shot": {
+     "original_queries": {
+      "acc": 25.05,
+      "ci95": 0.77,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 98.75,
+      "ci95": 0.18,
+      "episodes": 1000
+     }
+    }
+   },
+   "s4": {
+    "classes": 16,
+    "crops": 96,
+    "n_way": 5,
+    "1shot": {
+     "original_queries": {
+      "acc": 24.34,
+      "ci95": 0.73,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 93.9,
+      "ci95": 0.45,
+      "episodes": 1000
+     }
+    },
+    "5shot": {
+     "original_queries": {
+      "acc": 25.56,
+      "ci95": 0.77,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 99.0,
+      "ci95": 0.15,
+      "episodes": 1000
+     }
+    }
+   }
+  },
+  "maithili": {
+   "s0": {
+    "classes": 17,
+    "crops": 79,
+    "n_way": 5,
+    "1shot": {
+     "original_queries": {
+      "acc": 28.0,
+      "ci95": 0.69,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 89.79,
+      "ci95": 0.61,
+      "episodes": 1000
+     }
+    },
+    "5shot": {
+     "original_queries": {
+      "acc": 27.28,
+      "ci95": 0.66,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 97.28,
+      "ci95": 0.32,
+      "episodes": 1000
+     }
+    }
+   },
+   "s1": {
+    "classes": 17,
+    "crops": 79,
+    "n_way": 5,
+    "1shot": {
+     "original_queries": {
+      "acc": 26.36,
+      "ci95": 0.67,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 89.01,
+      "ci95": 0.63,
+      "episodes": 1000
+     }
+    },
+    "5shot": {
+     "original_queries": {
+      "acc": 26.22,
+      "ci95": 0.66,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 97.25,
+      "ci95": 0.29,
+      "episodes": 1000
+     }
+    }
+   },
+   "s2": {
+    "classes": 17,
+    "crops": 79,
+    "n_way": 5,
+    "1shot": {
+     "original_queries": {
+      "acc": 27.51,
+      "ci95": 0.69,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 87.97,
+      "ci95": 0.68,
+      "episodes": 1000
+     }
+    },
+    "5shot": {
+     "original_queries": {
+      "acc": 27.97,
+      "ci95": 0.67,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 96.75,
+      "ci95": 0.34,
+      "episodes": 1000
+     }
+    }
+   },
+   "s3": {
+    "classes": 17,
+    "crops": 79,
+    "n_way": 5,
+    "1shot": {
+     "original_queries": {
+      "acc": 26.65,
+      "ci95": 0.71,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 88.34,
+      "ci95": 0.7,
+      "episodes": 1000
+     }
+    },
+    "5shot": {
+     "original_queries": {
+      "acc": 26.48,
+      "ci95": 0.7,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 96.3,
+      "ci95": 0.39,
+      "episodes": 1000
+     }
+    }
+   },
+   "s4": {
+    "classes": 17,
+    "crops": 79,
+    "n_way": 5,
+    "1shot": {
+     "original_queries": {
+      "acc": 25.95,
+      "ci95": 0.71,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 89.19,
+      "ci95": 0.66,
+      "episodes": 1000
+     }
+    },
+    "5shot": {
+     "original_queries": {
+      "acc": 25.85,
+      "ci95": 0.66,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 97.2,
+      "ci95": 0.34,
+      "episodes": 1000
+     }
+    }
+   }
+  },
+  "nandinagari": {
+   "s0": {
+    "classes": 13,
+    "crops": 56,
+    "n_way": 5,
+    "1shot": {
+     "original_queries": {
+      "acc": 36.92,
+      "ci95": 0.68,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 92.62,
+      "ci95": 0.5,
+      "episodes": 1000
+     }
+    },
+    "5shot": {
+     "original_queries": {
+      "acc": 38.56,
+      "ci95": 0.65,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 98.76,
+      "ci95": 0.19,
+      "episodes": 1000
+     }
+    }
+   },
+   "s1": {
+    "classes": 13,
+    "crops": 56,
+    "n_way": 5,
+    "1shot": {
+     "original_queries": {
+      "acc": 35.0,
+      "ci95": 0.67,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 93.33,
+      "ci95": 0.49,
+      "episodes": 1000
+     }
+    },
+    "5shot": {
+     "original_queries": {
+      "acc": 38.78,
+      "ci95": 0.63,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 99.06,
+      "ci95": 0.16,
+      "episodes": 1000
+     }
+    }
+   },
+   "s2": {
+    "classes": 13,
+    "crops": 56,
+    "n_way": 5,
+    "1shot": {
+     "original_queries": {
+      "acc": 35.06,
+      "ci95": 0.65,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 92.96,
+      "ci95": 0.48,
+      "episodes": 1000
+     }
+    },
+    "5shot": {
+     "original_queries": {
+      "acc": 38.84,
+      "ci95": 0.58,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 98.77,
+      "ci95": 0.2,
+      "episodes": 1000
+     }
+    }
+   },
+   "s3": {
+    "classes": 13,
+    "crops": 56,
+    "n_way": 5,
+    "1shot": {
+     "original_queries": {
+      "acc": 37.9,
+      "ci95": 0.68,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 92.52,
+      "ci95": 0.5,
+      "episodes": 1000
+     }
+    },
+    "5shot": {
+     "original_queries": {
+      "acc": 41.52,
+      "ci95": 0.6,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 98.84,
+      "ci95": 0.18,
+      "episodes": 1000
+     }
+    }
+   },
+   "s4": {
+    "classes": 13,
+    "crops": 56,
+    "n_way": 5,
+    "1shot": {
+     "original_queries": {
+      "acc": 31.07,
+      "ci95": 0.56,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 89.83,
+      "ci95": 0.59,
+      "episodes": 1000
+     }
+    },
+    "5shot": {
+     "original_queries": {
+      "acc": 32.97,
+      "ci95": 0.5,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 97.96,
+      "ci95": 0.26,
+      "episodes": 1000
+     }
+    }
+   }
+  },
+  "tibetan": {
+   "s0": {
+    "classes": 28,
+    "crops": 337,
+    "n_way": 5,
+    "1shot": {
+     "original_queries": {
+      "acc": 54.13,
+      "ci95": 0.92,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 84.29,
+      "ci95": 0.71,
+      "episodes": 1000
+     }
+    },
+    "5shot": {
+     "original_queries": {
+      "acc": 62.05,
+      "ci95": 0.87,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 95.64,
+      "ci95": 0.35,
+      "episodes": 1000
+     }
+    }
+   },
+   "s1": {
+    "classes": 28,
+    "crops": 337,
+    "n_way": 5,
+    "1shot": {
+     "original_queries": {
+      "acc": 53.0,
+      "ci95": 0.88,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 83.96,
+      "ci95": 0.7,
+      "episodes": 1000
+     }
+    },
+    "5shot": {
+     "original_queries": {
+      "acc": 62.83,
+      "ci95": 0.84,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 95.6,
+      "ci95": 0.37,
+      "episodes": 1000
+     }
+    }
+   },
+   "s2": {
+    "classes": 28,
+    "crops": 337,
+    "n_way": 5,
+    "1shot": {
+     "original_queries": {
+      "acc": 51.69,
+      "ci95": 0.87,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 82.84,
+      "ci95": 0.72,
+      "episodes": 1000
+     }
+    },
+    "5shot": {
+     "original_queries": {
+      "acc": 61.64,
+      "ci95": 0.82,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 95.16,
+      "ci95": 0.39,
+      "episodes": 1000
+     }
+    }
+   },
+   "s3": {
+    "classes": 28,
+    "crops": 337,
+    "n_way": 5,
+    "1shot": {
+     "original_queries": {
+      "acc": 51.95,
+      "ci95": 0.86,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 80.08,
+      "ci95": 0.74,
+      "episodes": 1000
+     }
+    },
+    "5shot": {
+     "original_queries": {
+      "acc": 61.36,
+      "ci95": 0.78,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 94.02,
+      "ci95": 0.42,
+      "episodes": 1000
+     }
+    }
+   },
+   "s4": {
+    "classes": 28,
+    "crops": 337,
+    "n_way": 5,
+    "1shot": {
+     "original_queries": {
+      "acc": 51.86,
+      "ci95": 0.88,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 82.18,
+      "ci95": 0.73,
+      "episodes": 1000
+     }
+    },
+    "5shot": {
+     "original_queries": {
+      "acc": 62.15,
+      "ci95": 0.83,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 95.07,
+      "ci95": 0.38,
+      "episodes": 1000
+     }
+    }
+   }
+  }
+ },
+ "binarized": {
+  "bhujimol": {
+   "s0": {
+    "classes": 31,
+    "crops": 274,
+    "n_way": 5,
+    "1shot": {
+     "original_queries": {
+      "acc": 33.65,
+      "ci95": 0.74,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 92.28,
+      "ci95": 0.52,
+      "episodes": 1000
+     }
+    },
+    "5shot": {
+     "original_queries": {
+      "acc": 33.98,
+      "ci95": 0.79,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 98.38,
+      "ci95": 0.17,
+      "episodes": 1000
+     }
+    }
+   },
+   "s1": {
+    "classes": 31,
+    "crops": 274,
+    "n_way": 5,
+    "1shot": {
+     "original_queries": {
+      "acc": 29.63,
+      "ci95": 0.8,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 89.64,
+      "ci95": 0.59,
+      "episodes": 1000
+     }
+    },
+    "5shot": {
+     "original_queries": {
+      "acc": 29.15,
+      "ci95": 0.78,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 98.05,
+      "ci95": 0.2,
+      "episodes": 1000
+     }
+    }
+   },
+   "s2": {
+    "classes": 31,
+    "crops": 274,
+    "n_way": 5,
+    "1shot": {
+     "original_queries": {
+      "acc": 34.49,
+      "ci95": 0.74,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 91.28,
+      "ci95": 0.54,
+      "episodes": 1000
+     }
+    },
+    "5shot": {
+     "original_queries": {
+      "acc": 34.36,
+      "ci95": 0.77,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 98.39,
+      "ci95": 0.17,
+      "episodes": 1000
+     }
+    }
+   },
+   "s3": {
+    "classes": 31,
+    "crops": 274,
+    "n_way": 5,
+    "1shot": {
+     "original_queries": {
+      "acc": 32.56,
+      "ci95": 0.75,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 91.89,
+      "ci95": 0.52,
+      "episodes": 1000
+     }
+    },
+    "5shot": {
+     "original_queries": {
+      "acc": 31.42,
+      "ci95": 0.79,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 98.47,
+      "ci95": 0.17,
+      "episodes": 1000
+     }
+    }
+   },
+   "s4": {
+    "classes": 31,
+    "crops": 274,
+    "n_way": 5,
+    "1shot": {
+     "original_queries": {
+      "acc": 35.51,
+      "ci95": 0.77,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 92.06,
+      "ci95": 0.5,
+      "episodes": 1000
+     }
+    },
+    "5shot": {
+     "original_queries": {
+      "acc": 35.99,
+      "ci95": 0.78,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 98.49,
+      "ci95": 0.17,
+      "episodes": 1000
+     }
+    }
+   }
+  },
+  "brahmi": {
+   "s0": {
+    "classes": 16,
+    "crops": 73,
+    "n_way": 5,
+    "1shot": {
+     "original_queries": {
+      "acc": 26.92,
+      "ci95": 0.6,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 92.17,
+      "ci95": 0.53,
+      "episodes": 1000
+     }
+    },
+    "5shot": {
+     "original_queries": {
+      "acc": 27.02,
+      "ci95": 0.6,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 98.71,
+      "ci95": 0.16,
+      "episodes": 1000
+     }
+    }
+   },
+   "s1": {
+    "classes": 16,
+    "crops": 73,
+    "n_way": 5,
+    "1shot": {
+     "original_queries": {
+      "acc": 27.32,
+      "ci95": 0.63,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 91.29,
+      "ci95": 0.56,
+      "episodes": 1000
+     }
+    },
+    "5shot": {
+     "original_queries": {
+      "acc": 29.38,
+      "ci95": 0.66,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 98.62,
+      "ci95": 0.18,
+      "episodes": 1000
+     }
+    }
+   },
+   "s2": {
+    "classes": 16,
+    "crops": 73,
+    "n_way": 5,
+    "1shot": {
+     "original_queries": {
+      "acc": 31.0,
+      "ci95": 0.65,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 92.57,
+      "ci95": 0.5,
+      "episodes": 1000
+     }
+    },
+    "5shot": {
+     "original_queries": {
+      "acc": 32.5,
+      "ci95": 0.71,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 98.52,
+      "ci95": 0.17,
+      "episodes": 1000
+     }
+    }
+   },
+   "s3": {
+    "classes": 16,
+    "crops": 73,
+    "n_way": 5,
+    "1shot": {
+     "original_queries": {
+      "acc": 25.0,
+      "ci95": 0.54,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 91.45,
+      "ci95": 0.54,
+      "episodes": 1000
+     }
+    },
+    "5shot": {
+     "original_queries": {
+      "acc": 24.43,
+      "ci95": 0.51,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 97.99,
+      "ci95": 0.2,
+      "episodes": 1000
+     }
+    }
+   },
+   "s4": {
+    "classes": 16,
+    "crops": 73,
+    "n_way": 5,
+    "1shot": {
+     "original_queries": {
+      "acc": 24.29,
+      "ci95": 0.58,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 87.58,
+      "ci95": 0.61,
+      "episodes": 1000
+     }
+    },
+    "5shot": {
+     "original_queries": {
+      "acc": 23.43,
+      "ci95": 0.58,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 97.8,
+      "ci95": 0.23,
+      "episodes": 1000
+     }
+    }
+   }
+  },
+  "kirat": {
+   "s0": {
+    "classes": 18,
+    "crops": 125,
+    "n_way": 5,
+    "1shot": {
+     "original_queries": {
+      "acc": 21.06,
+      "ci95": 0.49,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 93.32,
+      "ci95": 0.49,
+      "episodes": 1000
+     }
+    },
+    "5shot": {
+     "original_queries": {
+      "acc": 22.04,
+      "ci95": 0.47,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 98.46,
+      "ci95": 0.24,
+      "episodes": 1000
+     }
+    }
+   },
+   "s1": {
+    "classes": 18,
+    "crops": 125,
+    "n_way": 5,
+    "1shot": {
+     "original_queries": {
+      "acc": 22.03,
+      "ci95": 0.49,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 93.41,
+      "ci95": 0.5,
+      "episodes": 1000
+     }
+    },
+    "5shot": {
+     "original_queries": {
+      "acc": 23.33,
+      "ci95": 0.45,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 98.71,
+      "ci95": 0.21,
+      "episodes": 1000
+     }
+    }
+   },
+   "s2": {
+    "classes": 18,
+    "crops": 125,
+    "n_way": 5,
+    "1shot": {
+     "original_queries": {
+      "acc": 21.0,
+      "ci95": 0.47,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 92.58,
+      "ci95": 0.52,
+      "episodes": 1000
+     }
+    },
+    "5shot": {
+     "original_queries": {
+      "acc": 22.55,
+      "ci95": 0.45,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 98.84,
+      "ci95": 0.19,
+      "episodes": 1000
+     }
+    }
+   },
+   "s3": {
+    "classes": 18,
+    "crops": 125,
+    "n_way": 5,
+    "1shot": {
+     "original_queries": {
+      "acc": 19.67,
+      "ci95": 0.49,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 94.38,
+      "ci95": 0.48,
+      "episodes": 1000
+     }
+    },
+    "5shot": {
+     "original_queries": {
+      "acc": 20.02,
+      "ci95": 0.47,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 98.72,
+      "ci95": 0.23,
+      "episodes": 1000
+     }
+    }
+   },
+   "s4": {
+    "classes": 18,
+    "crops": 125,
+    "n_way": 5,
+    "1shot": {
+     "original_queries": {
+      "acc": 20.46,
+      "ci95": 0.49,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 94.1,
+      "ci95": 0.48,
+      "episodes": 1000
+     }
+    },
+    "5shot": {
+     "original_queries": {
+      "acc": 21.1,
+      "ci95": 0.47,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 98.93,
+      "ci95": 0.18,
+      "episodes": 1000
+     }
+    }
+   }
+  },
+  "lichhavi": {
+   "s0": {
+    "classes": 16,
+    "crops": 96,
+    "n_way": 5,
+    "1shot": {
+     "original_queries": {
+      "acc": 25.38,
+      "ci95": 0.69,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 92.25,
+      "ci95": 0.5,
+      "episodes": 1000
+     }
+    },
+    "5shot": {
+     "original_queries": {
+      "acc": 26.92,
+      "ci95": 0.69,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 98.82,
+      "ci95": 0.15,
+      "episodes": 1000
+     }
+    }
+   },
+   "s1": {
+    "classes": 16,
+    "crops": 96,
+    "n_way": 5,
+    "1shot": {
+     "original_queries": {
+      "acc": 21.92,
+      "ci95": 0.68,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 92.93,
+      "ci95": 0.48,
+      "episodes": 1000
+     }
+    },
+    "5shot": {
+     "original_queries": {
+      "acc": 23.64,
+      "ci95": 0.71,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 98.93,
+      "ci95": 0.15,
+      "episodes": 1000
+     }
+    }
+   },
+   "s2": {
+    "classes": 16,
+    "crops": 96,
+    "n_way": 5,
+    "1shot": {
+     "original_queries": {
+      "acc": 23.42,
+      "ci95": 0.69,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 91.12,
+      "ci95": 0.55,
+      "episodes": 1000
+     }
+    },
+    "5shot": {
+     "original_queries": {
+      "acc": 24.41,
+      "ci95": 0.67,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 98.52,
+      "ci95": 0.18,
+      "episodes": 1000
+     }
+    }
+   },
+   "s3": {
+    "classes": 16,
+    "crops": 96,
+    "n_way": 5,
+    "1shot": {
+     "original_queries": {
+      "acc": 22.64,
+      "ci95": 0.67,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 90.67,
+      "ci95": 0.55,
+      "episodes": 1000
+     }
+    },
+    "5shot": {
+     "original_queries": {
+      "acc": 25.0,
+      "ci95": 0.7,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 98.61,
+      "ci95": 0.18,
+      "episodes": 1000
+     }
+    }
+   },
+   "s4": {
+    "classes": 16,
+    "crops": 96,
+    "n_way": 5,
+    "1shot": {
+     "original_queries": {
+      "acc": 23.88,
+      "ci95": 0.68,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 93.76,
+      "ci95": 0.47,
+      "episodes": 1000
+     }
+    },
+    "5shot": {
+     "original_queries": {
+      "acc": 25.18,
+      "ci95": 0.7,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 98.93,
+      "ci95": 0.15,
+      "episodes": 1000
+     }
+    }
+   }
+  },
+  "maithili": {
+   "s0": {
+    "classes": 17,
+    "crops": 79,
+    "n_way": 5,
+    "1shot": {
+     "original_queries": {
+      "acc": 22.56,
+      "ci95": 0.59,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 88.45,
+      "ci95": 0.68,
+      "episodes": 1000
+     }
+    },
+    "5shot": {
+     "original_queries": {
+      "acc": 23.76,
+      "ci95": 0.55,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 97.26,
+      "ci95": 0.32,
+      "episodes": 1000
+     }
+    }
+   },
+   "s1": {
+    "classes": 17,
+    "crops": 79,
+    "n_way": 5,
+    "1shot": {
+     "original_queries": {
+      "acc": 19.46,
+      "ci95": 0.54,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 88.07,
+      "ci95": 0.68,
+      "episodes": 1000
+     }
+    },
+    "5shot": {
+     "original_queries": {
+      "acc": 20.57,
+      "ci95": 0.51,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 97.34,
+      "ci95": 0.3,
+      "episodes": 1000
+     }
+    }
+   },
+   "s2": {
+    "classes": 17,
+    "crops": 79,
+    "n_way": 5,
+    "1shot": {
+     "original_queries": {
+      "acc": 22.78,
+      "ci95": 0.58,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 87.1,
+      "ci95": 0.72,
+      "episodes": 1000
+     }
+    },
+    "5shot": {
+     "original_queries": {
+      "acc": 24.32,
+      "ci95": 0.58,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 96.52,
+      "ci95": 0.36,
+      "episodes": 1000
+     }
+    }
+   },
+   "s3": {
+    "classes": 17,
+    "crops": 79,
+    "n_way": 5,
+    "1shot": {
+     "original_queries": {
+      "acc": 21.39,
+      "ci95": 0.58,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 87.01,
+      "ci95": 0.75,
+      "episodes": 1000
+     }
+    },
+    "5shot": {
+     "original_queries": {
+      "acc": 22.84,
+      "ci95": 0.55,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 96.58,
+      "ci95": 0.37,
+      "episodes": 1000
+     }
+    }
+   },
+   "s4": {
+    "classes": 17,
+    "crops": 79,
+    "n_way": 5,
+    "1shot": {
+     "original_queries": {
+      "acc": 21.57,
+      "ci95": 0.57,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 87.99,
+      "ci95": 0.72,
+      "episodes": 1000
+     }
+    },
+    "5shot": {
+     "original_queries": {
+      "acc": 23.82,
+      "ci95": 0.54,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 96.95,
+      "ci95": 0.36,
+      "episodes": 1000
+     }
+    }
+   }
+  },
+  "nandinagari": {
+   "s0": {
+    "classes": 13,
+    "crops": 56,
+    "n_way": 5,
+    "1shot": {
+     "original_queries": {
+      "acc": 33.95,
+      "ci95": 0.63,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 92.2,
+      "ci95": 0.52,
+      "episodes": 1000
+     }
+    },
+    "5shot": {
+     "original_queries": {
+      "acc": 35.62,
+      "ci95": 0.59,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 98.56,
+      "ci95": 0.2,
+      "episodes": 1000
+     }
+    }
+   },
+   "s1": {
+    "classes": 13,
+    "crops": 56,
+    "n_way": 5,
+    "1shot": {
+     "original_queries": {
+      "acc": 34.17,
+      "ci95": 0.63,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 93.43,
+      "ci95": 0.49,
+      "episodes": 1000
+     }
+    },
+    "5shot": {
+     "original_queries": {
+      "acc": 35.19,
+      "ci95": 0.59,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 99.12,
+      "ci95": 0.15,
+      "episodes": 1000
+     }
+    }
+   },
+   "s2": {
+    "classes": 13,
+    "crops": 56,
+    "n_way": 5,
+    "1shot": {
+     "original_queries": {
+      "acc": 35.19,
+      "ci95": 0.62,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 93.18,
+      "ci95": 0.47,
+      "episodes": 1000
+     }
+    },
+    "5shot": {
+     "original_queries": {
+      "acc": 36.84,
+      "ci95": 0.57,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 98.85,
+      "ci95": 0.17,
+      "episodes": 1000
+     }
+    }
+   },
+   "s3": {
+    "classes": 13,
+    "crops": 56,
+    "n_way": 5,
+    "1shot": {
+     "original_queries": {
+      "acc": 34.78,
+      "ci95": 0.63,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 92.34,
+      "ci95": 0.51,
+      "episodes": 1000
+     }
+    },
+    "5shot": {
+     "original_queries": {
+      "acc": 36.34,
+      "ci95": 0.59,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 98.74,
+      "ci95": 0.2,
+      "episodes": 1000
+     }
+    }
+   },
+   "s4": {
+    "classes": 13,
+    "crops": 56,
+    "n_way": 5,
+    "1shot": {
+     "original_queries": {
+      "acc": 28.01,
+      "ci95": 0.56,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 89.92,
+      "ci95": 0.58,
+      "episodes": 1000
+     }
+    },
+    "5shot": {
+     "original_queries": {
+      "acc": 29.87,
+      "ci95": 0.51,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 97.83,
+      "ci95": 0.25,
+      "episodes": 1000
+     }
+    }
+   }
+  },
+  "tibetan": {
+   "s0": {
+    "classes": 28,
+    "crops": 337,
+    "n_way": 5,
+    "1shot": {
+     "original_queries": {
+      "acc": 44.49,
+      "ci95": 0.89,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 84.04,
+      "ci95": 0.72,
+      "episodes": 1000
+     }
+    },
+    "5shot": {
+     "original_queries": {
+      "acc": 47.53,
+      "ci95": 0.88,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 94.91,
+      "ci95": 0.4,
+      "episodes": 1000
+     }
+    }
+   },
+   "s1": {
+    "classes": 28,
+    "crops": 337,
+    "n_way": 5,
+    "1shot": {
+     "original_queries": {
+      "acc": 48.97,
+      "ci95": 0.93,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 83.7,
+      "ci95": 0.72,
+      "episodes": 1000
+     }
+    },
+    "5shot": {
+     "original_queries": {
+      "acc": 55.29,
+      "ci95": 0.9,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 95.28,
+      "ci95": 0.39,
+      "episodes": 1000
+     }
+    }
+   },
+   "s2": {
+    "classes": 28,
+    "crops": 337,
+    "n_way": 5,
+    "1shot": {
+     "original_queries": {
+      "acc": 47.09,
+      "ci95": 0.9,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 81.87,
+      "ci95": 0.75,
+      "episodes": 1000
+     }
+    },
+    "5shot": {
+     "original_queries": {
+      "acc": 52.84,
+      "ci95": 0.87,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 94.59,
+      "ci95": 0.41,
+      "episodes": 1000
+     }
+    }
+   },
+   "s3": {
+    "classes": 28,
+    "crops": 337,
+    "n_way": 5,
+    "1shot": {
+     "original_queries": {
+      "acc": 46.74,
+      "ci95": 0.86,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 79.92,
+      "ci95": 0.77,
+      "episodes": 1000
+     }
+    },
+    "5shot": {
+     "original_queries": {
+      "acc": 55.07,
+      "ci95": 0.81,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 93.52,
+      "ci95": 0.45,
+      "episodes": 1000
+     }
+    }
+   },
+   "s4": {
+    "classes": 28,
+    "crops": 337,
+    "n_way": 5,
+    "1shot": {
+     "original_queries": {
+      "acc": 42.86,
+      "ci95": 0.91,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 81.96,
+      "ci95": 0.77,
+      "episodes": 1000
+     }
+    },
+    "5shot": {
+     "original_queries": {
+      "acc": 48.22,
+      "ci95": 0.87,
+      "episodes": 1000
+     },
+     "handwritten_queries": {
+      "acc": 94.55,
+      "ci95": 0.42,
+      "episodes": 1000
+     }
+    }
+   }
+  }
+ },
+ "retrieval": {
+  "bare": {
+   "bhujimol": {
+    "s0": {
+     "crops": 282,
+     "classes": 52,
+     "top1": 3.9,
+     "top3": 13.83,
+     "top5": 24.82
+    },
+    "s1": {
+     "crops": 282,
+     "classes": 52,
+     "top1": 4.61,
+     "top3": 13.48,
+     "top5": 21.63
+    },
+    "s2": {
+     "crops": 282,
+     "classes": 52,
+     "top1": 2.48,
+     "top3": 10.99,
+     "top5": 20.21
+    },
+    "s3": {
+     "crops": 282,
+     "classes": 52,
+     "top1": 7.09,
+     "top3": 17.73,
+     "top5": 26.95
+    },
+    "s4": {
+     "crops": 282,
+     "classes": 52,
+     "top1": 2.84,
+     "top3": 13.12,
+     "top5": 18.79
+    }
+   },
+   "brahmi": {
+    "s0": {
+     "crops": 82,
+     "classes": 43,
+     "top1": 2.44,
+     "top3": 6.1,
+     "top5": 12.2
+    },
+    "s1": {
+     "crops": 82,
+     "classes": 43,
+     "top1": 1.22,
+     "top3": 1.22,
+     "top5": 10.98
+    },
+    "s2": {
+     "crops": 82,
+     "classes": 43,
+     "top1": 1.22,
+     "top3": 6.1,
+     "top5": 10.98
+    },
+    "s3": {
+     "crops": 82,
+     "classes": 43,
+     "top1": 1.22,
+     "top3": 7.32,
+     "top5": 7.32
+    },
+    "s4": {
+     "crops": 82,
+     "classes": 43,
+     "top1": 1.22,
+     "top3": 9.76,
+     "top5": 17.07
+    }
+   },
+   "kirat": {
+    "s0": {
+     "crops": 134,
+     "classes": 39,
+     "top1": 27.61,
+     "top3": 41.04,
+     "top5": 52.24
+    },
+    "s1": {
+     "crops": 134,
+     "classes": 39,
+     "top1": 23.88,
+     "top3": 44.78,
+     "top5": 52.24
+    },
+    "s2": {
+     "crops": 134,
+     "classes": 39,
+     "top1": 28.36,
+     "top3": 44.78,
+     "top5": 51.49
+    },
+    "s3": {
+     "crops": 134,
+     "classes": 39,
+     "top1": 26.12,
+     "top3": 44.78,
+     "top5": 53.73
+    },
+    "s4": {
+     "crops": 134,
+     "classes": 39,
+     "top1": 23.13,
+     "top3": 41.04,
+     "top5": 50.0
+    }
+   },
+   "lichhavi": {
+    "s0": {
+     "crops": 109,
+     "classes": 38,
+     "top1": 6.42,
+     "top3": 20.18,
+     "top5": 25.69
+    },
+    "s1": {
+     "crops": 109,
+     "classes": 38,
+     "top1": 7.34,
+     "top3": 20.18,
+     "top5": 24.77
+    },
+    "s2": {
+     "crops": 109,
+     "classes": 38,
+     "top1": 10.09,
+     "top3": 17.43,
+     "top5": 21.1
+    },
+    "s3": {
+     "crops": 109,
+     "classes": 38,
+     "top1": 8.26,
+     "top3": 14.68,
+     "top5": 22.94
+    },
+    "s4": {
+     "crops": 109,
+     "classes": 38,
+     "top1": 9.17,
+     "top3": 13.76,
+     "top5": 22.94
+    }
+   },
+   "maithili": {
+    "s0": {
+     "crops": 93,
+     "classes": 52,
+     "top1": 6.45,
+     "top3": 16.13,
+     "top5": 22.58
+    },
+    "s1": {
+     "crops": 93,
+     "classes": 52,
+     "top1": 4.3,
+     "top3": 15.05,
+     "top5": 22.58
+    },
+    "s2": {
+     "crops": 93,
+     "classes": 52,
+     "top1": 5.38,
+     "top3": 15.05,
+     "top5": 20.43
+    },
+    "s3": {
+     "crops": 93,
+     "classes": 52,
+     "top1": 4.3,
+     "top3": 15.05,
+     "top5": 20.43
+    },
+    "s4": {
+     "crops": 93,
+     "classes": 52,
+     "top1": 7.53,
+     "top3": 9.68,
+     "top5": 20.43
+    }
+   },
+   "nandinagari": {
+    "s0": {
+     "crops": 73,
+     "classes": 51,
+     "top1": 15.07,
+     "top3": 23.29,
+     "top5": 28.77
+    },
+    "s1": {
+     "crops": 73,
+     "classes": 51,
+     "top1": 12.33,
+     "top3": 20.55,
+     "top5": 24.66
+    },
+    "s2": {
+     "crops": 73,
+     "classes": 51,
+     "top1": 13.7,
+     "top3": 21.92,
+     "top5": 26.03
+    },
+    "s3": {
+     "crops": 73,
+     "classes": 51,
+     "top1": 17.81,
+     "top3": 24.66,
+     "top5": 28.77
+    },
+    "s4": {
+     "crops": 73,
+     "classes": 51,
+     "top1": 12.33,
+     "top3": 20.55,
+     "top5": 21.92
+    }
+   },
+   "tibetan": {
+    "s0": {
+     "crops": 349,
+     "classes": 52,
+     "top1": 34.67,
+     "top3": 54.44,
+     "top5": 61.32
+    },
+    "s1": {
+     "crops": 349,
+     "classes": 52,
+     "top1": 41.83,
+     "top3": 56.16,
+     "top5": 62.46
+    },
+    "s2": {
+     "crops": 349,
+     "classes": 52,
+     "top1": 28.94,
+     "top3": 47.28,
+     "top5": 56.45
+    },
+    "s3": {
+     "crops": 349,
+     "classes": 52,
+     "top1": 34.38,
+     "top3": 51.58,
+     "top5": 57.02
+    },
+    "s4": {
+     "crops": 349,
+     "classes": 52,
+     "top1": 32.95,
+     "top3": 53.58,
+     "top5": 59.6
+    }
+   }
+  },
+  "binarized": {
+   "bhujimol": {
+    "s0": {
+     "crops": 282,
+     "classes": 52,
+     "top1": 1.42,
+     "top3": 7.8,
+     "top5": 14.18
+    },
+    "s1": {
+     "crops": 282,
+     "classes": 52,
+     "top1": 0.71,
+     "top3": 3.19,
+     "top5": 8.51
+    },
+    "s2": {
+     "crops": 282,
+     "classes": 52,
+     "top1": 1.06,
+     "top3": 5.32,
+     "top5": 13.12
+    },
+    "s3": {
+     "crops": 282,
+     "classes": 52,
+     "top1": 4.61,
+     "top3": 9.57,
+     "top5": 14.89
+    },
+    "s4": {
+     "crops": 282,
+     "classes": 52,
+     "top1": 3.19,
+     "top3": 10.28,
+     "top5": 15.96
+    }
+   },
+   "brahmi": {
+    "s0": {
+     "crops": 82,
+     "classes": 43,
+     "top1": 4.88,
+     "top3": 10.98,
+     "top5": 12.2
+    },
+    "s1": {
+     "crops": 82,
+     "classes": 43,
+     "top1": 2.44,
+     "top3": 3.66,
+     "top5": 12.2
+    },
+    "s2": {
+     "crops": 82,
+     "classes": 43,
+     "top1": 1.22,
+     "top3": 3.66,
+     "top5": 9.76
+    },
+    "s3": {
+     "crops": 82,
+     "classes": 43,
+     "top1": 1.22,
+     "top3": 6.1,
+     "top5": 9.76
+    },
+    "s4": {
+     "crops": 82,
+     "classes": 43,
+     "top1": 0.0,
+     "top3": 6.1,
+     "top5": 12.2
+    }
+   },
+   "kirat": {
+    "s0": {
+     "crops": 134,
+     "classes": 39,
+     "top1": 0.75,
+     "top3": 3.73,
+     "top5": 8.96
+    },
+    "s1": {
+     "crops": 134,
+     "classes": 39,
+     "top1": 0.75,
+     "top3": 7.46,
+     "top5": 10.45
+    },
+    "s2": {
+     "crops": 134,
+     "classes": 39,
+     "top1": 1.49,
+     "top3": 4.48,
+     "top5": 8.21
+    },
+    "s3": {
+     "crops": 134,
+     "classes": 39,
+     "top1": 2.99,
+     "top3": 8.96,
+     "top5": 11.19
+    },
+    "s4": {
+     "crops": 134,
+     "classes": 39,
+     "top1": 1.49,
+     "top3": 3.73,
+     "top5": 6.72
+    }
+   },
+   "lichhavi": {
+    "s0": {
+     "crops": 109,
+     "classes": 38,
+     "top1": 7.34,
+     "top3": 18.35,
+     "top5": 22.02
+    },
+    "s1": {
+     "crops": 109,
+     "classes": 38,
+     "top1": 10.09,
+     "top3": 14.68,
+     "top5": 22.94
+    },
+    "s2": {
+     "crops": 109,
+     "classes": 38,
+     "top1": 7.34,
+     "top3": 14.68,
+     "top5": 19.27
+    },
+    "s3": {
+     "crops": 109,
+     "classes": 38,
+     "top1": 8.26,
+     "top3": 12.84,
+     "top5": 22.94
+    },
+    "s4": {
+     "crops": 109,
+     "classes": 38,
+     "top1": 6.42,
+     "top3": 16.51,
+     "top5": 25.69
+    }
+   },
+   "maithili": {
+    "s0": {
+     "crops": 93,
+     "classes": 52,
+     "top1": 4.3,
+     "top3": 9.68,
+     "top5": 11.83
+    },
+    "s1": {
+     "crops": 93,
+     "classes": 52,
+     "top1": 2.15,
+     "top3": 11.83,
+     "top5": 13.98
+    },
+    "s2": {
+     "crops": 93,
+     "classes": 52,
+     "top1": 4.3,
+     "top3": 10.75,
+     "top5": 20.43
+    },
+    "s3": {
+     "crops": 93,
+     "classes": 52,
+     "top1": 2.15,
+     "top3": 8.6,
+     "top5": 17.2
+    },
+    "s4": {
+     "crops": 93,
+     "classes": 52,
+     "top1": 3.23,
+     "top3": 11.83,
+     "top5": 16.13
+    }
+   },
+   "nandinagari": {
+    "s0": {
+     "crops": 73,
+     "classes": 51,
+     "top1": 15.07,
+     "top3": 23.29,
+     "top5": 23.29
+    },
+    "s1": {
+     "crops": 73,
+     "classes": 51,
+     "top1": 10.96,
+     "top3": 15.07,
+     "top5": 17.81
+    },
+    "s2": {
+     "crops": 73,
+     "classes": 51,
+     "top1": 12.33,
+     "top3": 20.55,
+     "top5": 21.92
+    },
+    "s3": {
+     "crops": 73,
+     "classes": 51,
+     "top1": 13.7,
+     "top3": 20.55,
+     "top5": 24.66
+    },
+    "s4": {
+     "crops": 73,
+     "classes": 51,
+     "top1": 5.48,
+     "top3": 13.7,
+     "top5": 16.44
+    }
+   },
+   "tibetan": {
+    "s0": {
+     "crops": 349,
+     "classes": 52,
+     "top1": 10.32,
+     "top3": 21.78,
+     "top5": 31.81
+    },
+    "s1": {
+     "crops": 349,
+     "classes": 52,
+     "top1": 15.47,
+     "top3": 35.24,
+     "top5": 47.85
+    },
+    "s2": {
+     "crops": 349,
+     "classes": 52,
+     "top1": 15.76,
+     "top3": 31.81,
+     "top5": 42.41
+    },
+    "s3": {
+     "crops": 349,
+     "classes": 52,
+     "top1": 13.18,
+     "top3": 29.8,
+     "top5": 39.83
+    },
+    "s4": {
+     "crops": 349,
+     "classes": 52,
+     "top1": 10.6,
+     "top3": 20.63,
+     "top5": 28.65
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,4 @@
+[2026-11-15 22:00:30] === untrained-resnet12-56px-s2 on cuda (run by part_12) ===
+[2026-11-15 22:02:14] core: protonet/5w5s 41.08, simpleshot/5w5s 41.74, laplacianshot/5w5s 38.87
+[2026-11-15 22:03:20] omniglot protonet 5w5s: 59.27
+[2026-11-15 22:03:20] done: C:\Projects\lipi-dataset\runs\untrained-resnet12-56px-s2\result.json

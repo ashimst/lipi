@@ -1,0 +1,35 @@
+{
+ "job": {
+  "kind": "supervised",
+  "split": "kirat",
+  "encoder": "conv6",
+  "size": 56,
+  "seed": 2,
+  "suites": [],
+  "groups": [
+   "within"
+  ],
+  "id": "within-kirat-s2"
+ },
+ "parameters": 187200,
+ "supervised": {
+  "acc": 96.92,
+  "classes": 39,
+  "train_images": 1560,
+  "test_images": 390,
+  "epochs": 30
+ },
+ "environment": {
+  "who": "part_06",
+  "host": "DESKTOP-8091MTN",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "python": "3.12.8",
+  "torch": "2.13.0+cu126",
+  "easyfsl": "1.5.0",
+  "device": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "lipi": "1.0.0",
+  "git_commit": "76c8d83",
+  "started": "2026-11-15 17:38:00",
+  "finished": "2026-11-15 17:38:17"
+ }
+}

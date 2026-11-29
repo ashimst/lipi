@@ -1,0 +1,12 @@
+[2026-11-16 00:16:40] === single_nandinagari-conv6-56px-s3 on cuda (run by part_10) ===
+[2026-11-16 00:16:42] training on 41 classes, validating on 10
+[2026-11-16 00:16:45] epoch   1  loss 0.3428  val 97.72  (best 97.72 at 1)
+[2026-11-16 00:16:56] epoch   5  loss 0.0784  val 98.76  (best 98.76 at 5)
+[2026-11-16 00:17:11] epoch  10  loss 0.0251  val 99.44  (best 99.44 at 8)
+[2026-11-16 00:17:26] epoch  15  loss 0.0175  val 99.36  (best 99.68 at 11)
+[2026-11-16 00:17:40] epoch  20  loss 0.0099  val 99.48  (best 99.68 at 11)
+[2026-11-16 00:17:55] epoch  25  loss 0.0166  val 99.60  (best 99.68 at 11)
+[2026-11-16 00:18:10] epoch  30  loss 0.0132  val 99.50  (best 99.68 at 11)
+[2026-11-16 00:18:13] no improvement for 20 epochs, stopping at epoch 31
+[2026-11-16 00:19:01] scripts 5w5s: brahmi 93.95, lichhavi 93.7, bhujimol 96.51, nandinagari 99.42, maithili 93.73, tibetan 91.61, kirat 92.01
+[2026-11-16 00:19:01] done: C:\Projects\lipi-dataset\runs\single_nandinagari-conv6-56px-s3\result.json

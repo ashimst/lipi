@@ -1,0 +1,35 @@
+{
+ "job": {
+  "kind": "supervised",
+  "split": "brahmi",
+  "encoder": "conv6",
+  "size": 56,
+  "seed": 4,
+  "suites": [],
+  "groups": [
+   "within"
+  ],
+  "id": "within-brahmi-s4"
+ },
+ "parameters": 187200,
+ "supervised": {
+  "acc": 98.14,
+  "classes": 43,
+  "train_images": 1720,
+  "test_images": 430,
+  "epochs": 30
+ },
+ "environment": {
+  "who": "part_04",
+  "host": "52565173e68a",
+  "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+  "python": "3.13.16",
+  "torch": "2.11.0+cu130",
+  "easyfsl": "1.5.0",
+  "device": "Tesla T4",
+  "lipi": "1.0.0",
+  "git_commit": "76c8d83",
+  "started": "2026-11-15 15:48:38",
+  "finished": "2026-11-15 15:48:55"
+ }
+}

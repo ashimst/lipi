@@ -1,0 +1,3 @@
+[2026-11-15 15:48:55] === within-maithili-s4 on cuda (run by part_04) ===
+[2026-11-15 15:49:15] supervised: 97.31% on 520 held-out images, 52 classes
+[2026-11-15 15:49:15] done: /kaggle/working/lipi/runs/within-maithili-s4/result.json

@@ -1,0 +1,24 @@
+[2026-11-15 08:35:27] === ancestry-conv6-112px-s1 on cuda (run by part_01) ===
+[2026-11-15 08:35:30] training on 81 classes, validating on 51
+[2026-11-15 08:35:37] epoch   1  loss 0.7024  val 81.04  (best 81.04 at 1)
+[2026-11-15 08:36:06] epoch   5  loss 0.2139  val 90.12  (best 90.12 at 5)
+[2026-11-15 08:36:40] epoch  10  loss 0.2030  val 90.24  (best 90.88 at 9)
+[2026-11-15 08:37:15] epoch  15  loss 0.1222  val 90.24  (best 91.28 at 11)
+[2026-11-15 08:37:49] epoch  20  loss 0.0975  val 91.02  (best 92.66 at 19)
+[2026-11-15 08:38:24] epoch  25  loss 0.0813  val 92.58  (best 93.18 at 24)
+[2026-11-15 08:38:58] epoch  30  loss 0.0844  val 92.58  (best 93.70 at 27)
+[2026-11-15 08:39:33] epoch  35  loss 0.0547  val 91.14  (best 93.70 at 27)
+[2026-11-15 08:40:07] epoch  40  loss 0.0609  val 92.30  (best 93.70 at 27)
+[2026-11-15 08:40:42] epoch  45  loss 0.0483  val 94.06  (best 94.76 at 41)
+[2026-11-15 08:41:16] epoch  50  loss 0.0479  val 94.10  (best 94.76 at 41)
+[2026-11-15 08:41:51] epoch  55  loss 0.0339  val 94.32  (best 94.76 at 41)
+[2026-11-15 08:42:25] epoch  60  loss 0.0312  val 94.80  (best 94.82 at 57)
+[2026-11-15 08:43:00] epoch  65  loss 0.0300  val 94.80  (best 94.82 at 57)
+[2026-11-15 08:43:35] epoch  70  loss 0.0320  val 95.06  (best 95.06 at 70)
+[2026-11-15 08:44:09] epoch  75  loss 0.0363  val 94.14  (best 95.06 at 70)
+[2026-11-15 08:44:44] epoch  80  loss 0.0318  val 94.38  (best 95.06 at 70)
+[2026-11-15 08:45:18] epoch  85  loss 0.0291  val 94.44  (best 95.06 at 70)
+[2026-11-15 08:45:53] epoch  90  loss 0.0335  val 94.32  (best 95.06 at 70)
+[2026-11-15 08:45:53] no improvement for 20 epochs, stopping at epoch 90
+[2026-11-15 08:46:53] core: protonet/5w5s 95.33, simpleshot/5w5s 95.66, laplacianshot/5w5s 96.31
+[2026-11-15 08:46:53] done: /kaggle/working/lipi/runs/ancestry-conv6-112px-s1/result.json

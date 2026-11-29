@@ -1,0 +1,35 @@
+{
+ "job": {
+  "kind": "supervised",
+  "split": "maithili",
+  "encoder": "conv6",
+  "size": 56,
+  "seed": 0,
+  "suites": [],
+  "groups": [
+   "within"
+  ],
+  "id": "within-maithili-s0"
+ },
+ "parameters": 187200,
+ "supervised": {
+  "acc": 96.35,
+  "classes": 52,
+  "train_images": 2080,
+  "test_images": 520,
+  "epochs": 30
+ },
+ "environment": {
+  "who": "part_08",
+  "host": "184ca1cf0132",
+  "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+  "python": "3.13.16",
+  "torch": "2.11.0+cu130",
+  "easyfsl": "1.5.0",
+  "device": "Tesla T4",
+  "lipi": "1.0.0",
+  "git_commit": "76c8d83",
+  "started": "2026-11-15 09:42:41",
+  "finished": "2026-11-15 09:43:01"
+ }
+}

@@ -1,0 +1,28 @@
+[2026-11-15 17:16:05] === ancestry-conv6-56px-s2 on cuda (run by part_06) ===
+[2026-11-15 17:16:09] training on 81 classes, validating on 51
+[2026-11-15 17:16:12] epoch   1  loss 0.3963  val 86.84  (best 86.84 at 1)
+[2026-11-15 17:16:25] epoch   5  loss 0.0605  val 93.68  (best 93.68 at 5)
+[2026-11-15 17:16:41] epoch  10  loss 0.0461  val 94.24  (best 94.92 at 9)
+[2026-11-15 17:16:57] epoch  15  loss 0.0200  val 95.26  (best 95.38 at 13)
+[2026-11-15 17:17:13] epoch  20  loss 0.0300  val 95.74  (best 95.74 at 20)
+[2026-11-15 17:17:29] epoch  25  loss 0.0193  val 96.06  (best 96.06 at 25)
+[2026-11-15 17:17:45] epoch  30  loss 0.0229  val 95.74  (best 96.40 at 27)
+[2026-11-15 17:18:02] epoch  35  loss 0.0178  val 96.46  (best 96.46 at 35)
+[2026-11-15 17:18:18] epoch  40  loss 0.0092  val 96.78  (best 96.78 at 40)
+[2026-11-15 17:18:34] epoch  45  loss 0.0131  val 96.40  (best 97.04 at 44)
+[2026-11-15 17:18:51] epoch  50  loss 0.0114  val 96.44  (best 97.04 at 44)
+[2026-11-15 17:19:07] epoch  55  loss 0.0089  val 97.14  (best 97.22 at 53)
+[2026-11-15 17:19:24] epoch  60  loss 0.0102  val 97.24  (best 97.40 at 58)
+[2026-11-15 17:19:40] epoch  65  loss 0.0080  val 97.08  (best 97.40 at 58)
+[2026-11-15 17:19:56] epoch  70  loss 0.0079  val 96.92  (best 97.40 at 58)
+[2026-11-15 17:20:13] epoch  75  loss 0.0044  val 97.04  (best 97.40 at 58)
+[2026-11-15 17:20:22] no improvement for 20 epochs, stopping at epoch 78
+[2026-11-15 17:22:01] core: protonet/5w5s 97.42, simpleshot/5w5s 97.32, laplacianshot/5w5s 97.75
+[2026-11-15 17:26:47] scripts 5w5s: brahmi 99.84, lichhavi 99.79, bhujimol 97.82, nandinagari 97.47, maithili 94.62, tibetan 94.93, kirat 94.48
+[2026-11-15 17:27:59] omniglot protonet 5w5s: 98.43
+[2026-11-15 17:28:43] degradation erosion at 1.0: 92.16
+[2026-11-15 17:29:28] degradation ink_bleed at 1.0: 96.98
+[2026-11-15 17:30:18] degradation noise at 1.0: 97.14
+[2026-11-15 17:31:01] degradation illumination at 1.0: 96.58
+[2026-11-15 17:32:16] degradation combined at 1.0: 84.2
+[2026-11-15 17:32:16] done: C:\Projects\lipi-dataset\runs\ancestry-conv6-56px-s2\result.json

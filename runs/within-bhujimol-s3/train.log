@@ -1,0 +1,3 @@
+[2026-11-15 10:46:21] === within-bhujimol-s3 on cuda (run by part_08) ===
+[2026-11-15 10:46:41] supervised: 97.50% on 520 held-out images, 52 classes
+[2026-11-15 10:46:41] done: /kaggle/working/lipi/runs/within-bhujimol-s3/result.json

@@ -1,0 +1,13 @@
+[2026-11-15 15:05:59] === single_bhujimol-conv6-56px-s1 on cuda (run by part_03) ===
+[2026-11-15 15:06:00] training on 42 classes, validating on 10
+[2026-11-15 15:06:03] epoch   1  loss 0.3084  val 98.04  (best 98.04 at 1)
+[2026-11-15 15:06:14] epoch   5  loss 0.0432  val 99.36  (best 99.36 at 5)
+[2026-11-15 15:06:27] epoch  10  loss 0.0214  val 99.74  (best 99.84 at 9)
+[2026-11-15 15:06:40] epoch  15  loss 0.0188  val 99.64  (best 99.84 at 9)
+[2026-11-15 15:06:53] epoch  20  loss 0.0147  val 99.68  (best 99.96 at 18)
+[2026-11-15 15:07:05] epoch  25  loss 0.0153  val 99.82  (best 99.96 at 18)
+[2026-11-15 15:07:19] epoch  30  loss 0.0089  val 99.90  (best 99.96 at 18)
+[2026-11-15 15:07:32] epoch  35  loss 0.0076  val 99.86  (best 99.96 at 18)
+[2026-11-15 15:07:39] no improvement for 20 epochs, stopping at epoch 38
+[2026-11-15 15:08:08] scripts 5w5s: brahmi 95.3, lichhavi 95.59, bhujimol 99.77, nandinagari 97.43, maithili 93.36, tibetan 93.1, kirat 93.14
+[2026-11-15 15:08:08] done: /kaggle/working/lipi/runs/single_bhujimol-conv6-56px-s1/result.json

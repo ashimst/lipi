@@ -1,0 +1,25 @@
+[2026-11-15 10:03:23] === ancestry-mobilenet_v2-56px-s2 on cuda (run by part_08) ===
+[2026-11-15 10:03:26] training on 81 classes, validating on 51
+[2026-11-15 10:03:34] epoch   1  loss 1.1676  val 50.40  (best 50.40 at 1)
+[2026-11-15 10:03:57] epoch   5  loss 0.2280  val 78.52  (best 78.52 at 5)
+[2026-11-15 10:04:25] epoch  10  loss 0.0916  val 84.90  (best 84.90 at 10)
+[2026-11-15 10:04:53] epoch  15  loss 0.0407  val 85.42  (best 85.42 at 15)
+[2026-11-15 10:05:21] epoch  20  loss 0.0536  val 83.50  (best 85.70 at 16)
+[2026-11-15 10:05:50] epoch  25  loss 0.0395  val 86.60  (best 86.60 at 25)
+[2026-11-15 10:06:18] epoch  30  loss 0.0417  val 86.96  (best 88.00 at 28)
+[2026-11-15 10:06:46] epoch  35  loss 0.0340  val 86.94  (best 88.00 at 28)
+[2026-11-15 10:07:14] epoch  40  loss 0.0216  val 86.36  (best 88.00 at 28)
+[2026-11-15 10:07:42] epoch  45  loss 0.0218  val 86.76  (best 88.10 at 41)
+[2026-11-15 10:08:10] epoch  50  loss 0.0223  val 85.72  (best 88.10 at 41)
+[2026-11-15 10:08:39] epoch  55  loss 0.0133  val 86.24  (best 88.10 at 41)
+[2026-11-15 10:09:07] epoch  60  loss 0.0182  val 86.80  (best 88.10 at 41)
+[2026-11-15 10:09:12] no improvement for 20 epochs, stopping at epoch 61
+[2026-11-15 10:10:06] core: protonet/5w5s 88.18, simpleshot/5w5s 87.96, laplacianshot/5w5s 88.55
+[2026-11-15 10:10:33] scripts 5w5s: brahmi 99.66, lichhavi 99.5, bhujimol 87.84, nandinagari 88.56, maithili 83.6, tibetan 86.81, kirat 85.37
+[2026-11-15 10:11:11] omniglot protonet 5w5s: 92.17
+[2026-11-15 10:11:53] degradation erosion at 1.0: 77.18
+[2026-11-15 10:12:50] degradation ink_bleed at 1.0: 88.19
+[2026-11-15 10:13:42] degradation noise at 1.0: 87.76
+[2026-11-15 10:14:26] degradation illumination at 1.0: 83.59
+[2026-11-15 10:16:23] degradation combined at 1.0: 65.11
+[2026-11-15 10:16:23] done: /kaggle/working/lipi/runs/ancestry-mobilenet_v2-56px-s2/result.json

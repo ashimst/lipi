@@ -1,0 +1,14 @@
+[2026-11-15 15:31:01] === loso_tibetan-conv6-56px-s3 on cuda (run by part_03) ===
+[2026-11-15 15:31:07] training on 224 classes, validating on 51
+[2026-11-15 15:31:10] epoch   1  loss 0.3548  val 91.82  (best 91.82 at 1)
+[2026-11-15 15:31:21] epoch   5  loss 0.0983  val 95.64  (best 95.64 at 5)
+[2026-11-15 15:31:35] epoch  10  loss 0.0496  val 97.06  (best 97.06 at 10)
+[2026-11-15 15:31:49] epoch  15  loss 0.0369  val 97.24  (best 97.34 at 13)
+[2026-11-15 15:32:03] epoch  20  loss 0.0305  val 97.48  (best 97.50 at 19)
+[2026-11-15 15:32:17] epoch  25  loss 0.0232  val 97.74  (best 98.26 at 24)
+[2026-11-15 15:32:30] epoch  30  loss 0.0220  val 98.14  (best 98.26 at 24)
+[2026-11-15 15:32:44] epoch  35  loss 0.0170  val 98.14  (best 98.26 at 24)
+[2026-11-15 15:32:58] epoch  40  loss 0.0202  val 97.90  (best 98.26 at 24)
+[2026-11-15 15:33:09] no improvement for 20 epochs, stopping at epoch 44
+[2026-11-15 15:33:45] scripts 5w5s: brahmi 97.84, lichhavi 98.15, bhujimol 98.76, nandinagari 98.12, maithili 98.27, tibetan 94.8, kirat 97.91
+[2026-11-15 15:33:45] done: /kaggle/working/lipi/runs/loso_tibetan-conv6-56px-s3/result.json

@@ -1,0 +1,3 @@
+[2026-11-15 15:48:46] === within-tibetan-s0 on cuda (run by part_11) ===
+[2026-11-15 15:49:05] supervised: 96.54% on 520 held-out images, 52 classes
+[2026-11-15 15:49:05] done: /kaggle/working/lipi/runs/within-tibetan-s0/result.json

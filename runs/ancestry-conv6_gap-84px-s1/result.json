@@ -1,0 +1,403 @@
+{
+ "job": {
+  "kind": "fewshot",
+  "split": "ancestry",
+  "encoder": "conv6_gap",
+  "size": 84,
+  "seed": 1,
+  "suites": [
+   "core"
+  ],
+  "groups": [
+   "resolution"
+  ],
+  "id": "ancestry-conv6_gap-84px-s1"
+ },
+ "parameters": 187200,
+ "training": {
+  "recipe": {
+   "n_way": 5,
+   "n_shot": 5,
+   "n_query": 10,
+   "episodes_per_epoch": 100,
+   "max_epochs": 100,
+   "lr": 0.01,
+   "momentum": 0.9,
+   "weight_decay": 0.0005,
+   "lr_drops": [
+    50,
+    75
+   ],
+   "patience": 20,
+   "val_episodes": 100
+  },
+  "epochs_run": 57,
+  "best_epoch": 37,
+  "best_val_acc": 92.72,
+  "train_minutes": 5.4,
+  "history": [
+   {
+    "epoch": 1,
+    "loss": 0.931,
+    "val_acc": 55.64
+   },
+   {
+    "epoch": 2,
+    "loss": 0.7843,
+    "val_acc": 72.5
+   },
+   {
+    "epoch": 3,
+    "loss": 0.5539,
+    "val_acc": 77.72
+   },
+   {
+    "epoch": 4,
+    "loss": 0.4386,
+    "val_acc": 80.36
+   },
+   {
+    "epoch": 5,
+    "loss": 0.3192,
+    "val_acc": 83.92
+   },
+   {
+    "epoch": 6,
+    "loss": 0.3033,
+    "val_acc": 82.46
+   },
+   {
+    "epoch": 7,
+    "loss": 0.2474,
+    "val_acc": 83.38
+   },
+   {
+    "epoch": 8,
+    "loss": 0.2144,
+    "val_acc": 87.56
+   },
+   {
+    "epoch": 9,
+    "loss": 0.1954,
+    "val_acc": 85.26
+   },
+   {
+    "epoch": 10,
+    "loss": 0.1837,
+    "val_acc": 87.26
+   },
+   {
+    "epoch": 11,
+    "loss": 0.1656,
+    "val_acc": 88.88
+   },
+   {
+    "epoch": 12,
+    "loss": 0.1529,
+    "val_acc": 88.02
+   },
+   {
+    "epoch": 13,
+    "loss": 0.1244,
+    "val_acc": 89.04
+   },
+   {
+    "epoch": 14,
+    "loss": 0.1252,
+    "val_acc": 86.72
+   },
+   {
+    "epoch": 15,
+    "loss": 0.1121,
+    "val_acc": 87.76
+   },
+   {
+    "epoch": 16,
+    "loss": 0.1059,
+    "val_acc": 89.72
+   },
+   {
+    "epoch": 17,
+    "loss": 0.0968,
+    "val_acc": 89.64
+   },
+   {
+    "epoch": 18,
+    "loss": 0.0917,
+    "val_acc": 88.26
+   },
+   {
+    "epoch": 19,
+    "loss": 0.0857,
+    "val_acc": 90.32
+   },
+   {
+    "epoch": 20,
+    "loss": 0.0884,
+    "val_acc": 90.82
+   },
+   {
+    "epoch": 21,
+    "loss": 0.082,
+    "val_acc": 88.84
+   },
+   {
+    "epoch": 22,
+    "loss": 0.0713,
+    "val_acc": 90.54
+   },
+   {
+    "epoch": 23,
+    "loss": 0.0784,
+    "val_acc": 89.86
+   },
+   {
+    "epoch": 24,
+    "loss": 0.071,
+    "val_acc": 90.3
+   },
+   {
+    "epoch": 25,
+    "loss": 0.0754,
+    "val_acc": 89.62
+   },
+   {
+    "epoch": 26,
+    "loss": 0.0624,
+    "val_acc": 90.48
+   },
+   {
+    "epoch": 27,
+    "loss": 0.0655,
+    "val_acc": 90.2
+   },
+   {
+    "epoch": 28,
+    "loss": 0.0855,
+    "val_acc": 91.48
+   },
+   {
+    "epoch": 29,
+    "loss": 0.0741,
+    "val_acc": 89.42
+   },
+   {
+    "epoch": 30,
+    "loss": 0.0648,
+    "val_acc": 89.84
+   },
+   {
+    "epoch": 31,
+    "loss": 0.0657,
+    "val_acc": 88.8
+   },
+   {
+    "epoch": 32,
+    "loss": 0.0505,
+    "val_acc": 91.46
+   },
+   {
+    "epoch": 33,
+    "loss": 0.0677,
+    "val_acc": 90.42
+   },
+   {
+    "epoch": 34,
+    "loss": 0.0505,
+    "val_acc": 90.28
+   },
+   {
+    "epoch": 35,
+    "loss": 0.0501,
+    "val_acc": 89.22
+   },
+   {
+    "epoch": 36,
+    "loss": 0.0479,
+    "val_acc": 90.58
+   },
+   {
+    "epoch": 37,
+    "loss": 0.0544,
+    "val_acc": 92.72
+   },
+   {
+    "epoch": 38,
+    "loss": 0.0444,
+    "val_acc": 91.04
+   },
+   {
+    "epoch": 39,
+    "loss": 0.0518,
+    "val_acc": 91.38
+   },
+   {
+    "epoch": 40,
+    "loss": 0.0481,
+    "val_acc": 91.24
+   },
+   {
+    "epoch": 41,
+    "loss": 0.0459,
+    "val_acc": 92.4
+   },
+   {
+    "epoch": 42,
+    "loss": 0.0495,
+    "val_acc": 91.22
+   },
+   {
+    "epoch": 43,
+    "loss": 0.0455,
+    "val_acc": 91.32
+   },
+   {
+    "epoch": 44,
+    "loss": 0.0435,
+    "val_acc": 91.9
+   },
+   {
+    "epoch": 45,
+    "loss": 0.0368,
+    "val_acc": 91.5
+   },
+   {
+    "epoch": 46,
+    "loss": 0.04,
+    "val_acc": 91.38
+   },
+   {
+    "epoch": 47,
+    "loss": 0.0365,
+    "val_acc": 90.54
+   },
+   {
+    "epoch": 48,
+    "loss": 0.0437,
+    "val_acc": 92.12
+   },
+   {
+    "epoch": 49,
+    "loss": 0.0368,
+    "val_acc": 89.88
+   },
+   {
+    "epoch": 50,
+    "loss": 0.0429,
+    "val_acc": 92.66
+   },
+   {
+    "epoch": 51,
+    "loss": 0.0328,
+    "val_acc": 91.86
+   },
+   {
+    "epoch": 52,
+    "loss": 0.0338,
+    "val_acc": 92.2
+   },
+   {
+    "epoch": 53,
+    "loss": 0.0296,
+    "val_acc": 92.06
+   },
+   {
+    "epoch": 54,
+    "loss": 0.0294,
+    "val_acc": 91.36
+   },
+   {
+    "epoch": 55,
+    "loss": 0.03,
+    "val_acc": 92.02
+   },
+   {
+    "epoch": 56,
+    "loss": 0.0281,
+    "val_acc": 92.64
+   },
+   {
+    "epoch": 57,
+    "loss": 0.0292,
+    "val_acc": 92.64
+   }
+  ]
+ },
+ "evaluation": {
+  "core": {
+   "protonet/5w1s": {
+    "acc": 79.37,
+    "ci95": 0.69,
+    "episodes": 1000
+   },
+   "protonet/5w5s": {
+    "acc": 90.34,
+    "ci95": 0.41,
+    "episodes": 1000
+   },
+   "protonet/20w1s": {
+    "acc": 56.38,
+    "ci95": 0.38,
+    "episodes": 1000
+   },
+   "protonet/20w5s": {
+    "acc": 74.43,
+    "ci95": 0.3,
+    "episodes": 1000
+   },
+   "simpleshot/5w1s": {
+    "acc": 77.79,
+    "ci95": 0.67,
+    "episodes": 1000
+   },
+   "simpleshot/5w5s": {
+    "acc": 88.92,
+    "ci95": 0.45,
+    "episodes": 1000
+   },
+   "simpleshot/20w1s": {
+    "acc": 54.75,
+    "ci95": 0.38,
+    "episodes": 1000
+   },
+   "simpleshot/20w5s": {
+    "acc": 72.03,
+    "ci95": 0.31,
+    "episodes": 1000
+   },
+   "laplacianshot/5w1s": {
+    "acc": 81.47,
+    "ci95": 0.72,
+    "episodes": 1000
+   },
+   "laplacianshot/5w5s": {
+    "acc": 89.07,
+    "ci95": 0.47,
+    "episodes": 1000
+   },
+   "laplacianshot/20w1s": {
+    "acc": 57.22,
+    "ci95": 0.43,
+    "episodes": 1000
+   },
+   "laplacianshot/20w5s": {
+    "acc": 72.24,
+    "ci95": 0.32,
+    "episodes": 1000
+   }
+  }
+ },
+ "environment": {
+  "who": "part_05",
+  "host": "DESKTOP-8091MTN",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "python": "3.12.8",
+  "torch": "2.13.0+cu126",
+  "easyfsl": "1.5.0",
+  "device": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "lipi": "1.0.0",
+  "git_commit": "76c8d83",
+  "started": "2026-11-15 15:13:37",
+  "finished": "2026-11-15 15:20:49"
+ }
+}

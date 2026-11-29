@@ -1,0 +1,32 @@
+[2026-11-15 14:54:41] === ancestry-conv6-56px-s1 on cuda (run by part_04) ===
+[2026-11-15 14:54:44] training on 81 classes, validating on 51
+[2026-11-15 14:54:47] epoch   1  loss 0.3897  val 89.52  (best 89.52 at 1)
+[2026-11-15 14:54:58] epoch   5  loss 0.0560  val 94.46  (best 94.46 at 5)
+[2026-11-15 14:55:13] epoch  10  loss 0.0400  val 94.98  (best 95.04 at 9)
+[2026-11-15 14:55:27] epoch  15  loss 0.0246  val 94.94  (best 95.98 at 14)
+[2026-11-15 14:55:41] epoch  20  loss 0.0208  val 96.44  (best 96.44 at 20)
+[2026-11-15 14:55:55] epoch  25  loss 0.0187  val 96.24  (best 96.48 at 23)
+[2026-11-15 14:56:09] epoch  30  loss 0.0199  val 96.02  (best 96.66 at 28)
+[2026-11-15 14:56:23] epoch  35  loss 0.0122  val 96.26  (best 96.66 at 28)
+[2026-11-15 14:56:37] epoch  40  loss 0.0111  val 96.28  (best 96.66 at 28)
+[2026-11-15 14:56:52] epoch  45  loss 0.0113  val 96.30  (best 96.76 at 44)
+[2026-11-15 14:57:06] epoch  50  loss 0.0100  val 96.76  (best 96.82 at 49)
+[2026-11-15 14:57:20] epoch  55  loss 0.0068  val 96.74  (best 96.82 at 49)
+[2026-11-15 14:57:34] epoch  60  loss 0.0062  val 96.82  (best 96.84 at 58)
+[2026-11-15 14:57:48] epoch  65  loss 0.0092  val 96.68  (best 96.92 at 63)
+[2026-11-15 14:58:02] epoch  70  loss 0.0076  val 96.76  (best 96.92 at 63)
+[2026-11-15 14:58:17] epoch  75  loss 0.0104  val 96.86  (best 96.96 at 72)
+[2026-11-15 14:58:31] epoch  80  loss 0.0065  val 96.80  (best 97.00 at 76)
+[2026-11-15 14:58:45] epoch  85  loss 0.0055  val 96.88  (best 97.00 at 76)
+[2026-11-15 14:58:59] epoch  90  loss 0.0089  val 96.76  (best 97.00 at 76)
+[2026-11-15 14:59:13] epoch  95  loss 0.0111  val 96.92  (best 97.00 at 76)
+[2026-11-15 14:59:16] no improvement for 20 epochs, stopping at epoch 96
+[2026-11-15 15:00:11] core: protonet/5w5s 97.39, simpleshot/5w5s 97.26, laplacianshot/5w5s 97.79
+[2026-11-15 15:02:56] scripts 5w5s: brahmi 99.84, lichhavi 99.84, bhujimol 97.26, nandinagari 97.34, maithili 94.69, tibetan 94.49, kirat 95.09
+[2026-11-15 15:03:41] omniglot protonet 5w5s: 98.16
+[2026-11-15 15:04:22] degradation erosion at 1.0: 90.78
+[2026-11-15 15:05:16] degradation ink_bleed at 1.0: 97.0
+[2026-11-15 15:06:06] degradation noise at 1.0: 96.26
+[2026-11-15 15:06:49] degradation illumination at 1.0: 96.16
+[2026-11-15 15:08:42] degradation combined at 1.0: 80.22
+[2026-11-15 15:08:42] done: /kaggle/working/lipi/runs/ancestry-conv6-56px-s1/result.json

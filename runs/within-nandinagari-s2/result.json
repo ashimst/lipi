@@ -1,0 +1,35 @@
+{
+ "job": {
+  "kind": "supervised",
+  "split": "nandinagari",
+  "encoder": "conv6",
+  "size": 56,
+  "seed": 2,
+  "suites": [],
+  "groups": [
+   "within"
+  ],
+  "id": "within-nandinagari-s2"
+ },
+ "parameters": 187200,
+ "supervised": {
+  "acc": 94.12,
+  "classes": 51,
+  "train_images": 2040,
+  "test_images": 510,
+  "epochs": 30
+ },
+ "environment": {
+  "who": "part_09",
+  "host": "2fa0334c4d1a",
+  "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+  "python": "3.13.16",
+  "torch": "2.11.0+cu130",
+  "easyfsl": "1.5.0",
+  "device": "Tesla T4",
+  "lipi": "1.0.0",
+  "git_commit": "76c8d83",
+  "started": "2026-11-15 16:35:06",
+  "finished": "2026-11-15 16:35:25"
+ }
+}

@@ -1,0 +1,23 @@
+[2026-11-15 16:19:31] === ancestry-resnet18_imagenet-56px-s0 on cuda (run by part_06) ===
+[2026-11-15 16:19:37] training on 81 classes, validating on 51
+[2026-11-15 16:19:41] epoch   1  loss 0.6100  val 70.04  (best 70.04 at 1)
+[2026-11-15 16:19:59] epoch   5  loss 0.0971  val 89.04  (best 89.04 at 5)
+[2026-11-15 16:20:20] epoch  10  loss 0.0331  val 91.88  (best 91.88 at 10)
+[2026-11-15 16:20:42] epoch  15  loss 0.0165  val 92.46  (best 93.48 at 13)
+[2026-11-15 16:21:05] epoch  20  loss 0.0103  val 93.38  (best 93.84 at 18)
+[2026-11-15 16:21:27] epoch  25  loss 0.0146  val 92.74  (best 93.86 at 24)
+[2026-11-15 16:21:50] epoch  30  loss 0.0148  val 93.86  (best 94.44 at 29)
+[2026-11-15 16:22:13] epoch  35  loss 0.0045  val 94.40  (best 94.76 at 34)
+[2026-11-15 16:22:36] epoch  40  loss 0.0119  val 92.88  (best 94.76 at 34)
+[2026-11-15 16:22:59] epoch  45  loss 0.0054  val 94.16  (best 94.76 at 34)
+[2026-11-15 16:23:22] epoch  50  loss 0.0078  val 92.70  (best 94.76 at 34)
+[2026-11-15 16:23:40] no improvement for 20 epochs, stopping at epoch 54
+[2026-11-15 16:25:19] core: protonet/5w5s 93.74, simpleshot/5w5s 93.35, laplacianshot/5w5s 93.56
+[2026-11-15 16:25:58] scripts 5w5s: brahmi 99.79, lichhavi 99.71, bhujimol 92.72, nandinagari 94.94, maithili 90.71, tibetan 91.37, kirat 91.17
+[2026-11-15 16:27:04] omniglot protonet 5w5s: 95.69
+[2026-11-15 16:27:48] degradation erosion at 1.0: 86.5
+[2026-11-15 16:28:35] degradation ink_bleed at 1.0: 93.14
+[2026-11-15 16:29:26] degradation noise at 1.0: 92.98
+[2026-11-15 16:30:09] degradation illumination at 1.0: 91.74
+[2026-11-15 16:31:23] degradation combined at 1.0: 71.69
+[2026-11-15 16:31:23] done: C:\Projects\lipi-dataset\runs\ancestry-resnet18_imagenet-56px-s0\result.json

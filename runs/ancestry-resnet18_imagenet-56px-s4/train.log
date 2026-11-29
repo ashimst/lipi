@@ -1,0 +1,19 @@
+[2026-11-15 09:16:12] === ancestry-resnet18_imagenet-56px-s4 on cuda (run by part_02) ===
+[2026-11-15 09:16:16] training on 81 classes, validating on 51
+[2026-11-15 09:16:20] epoch   1  loss 0.4453  val 78.66  (best 78.66 at 1)
+[2026-11-15 09:16:35] epoch   5  loss 0.0659  val 90.22  (best 90.22 at 5)
+[2026-11-15 09:16:54] epoch  10  loss 0.0282  val 92.60  (best 92.60 at 10)
+[2026-11-15 09:17:13] epoch  15  loss 0.0179  val 91.24  (best 93.50 at 14)
+[2026-11-15 09:17:32] epoch  20  loss 0.0164  val 91.72  (best 93.50 at 14)
+[2026-11-15 09:17:51] epoch  25  loss 0.0096  val 92.00  (best 93.50 at 14)
+[2026-11-15 09:18:10] epoch  30  loss 0.0186  val 93.34  (best 93.50 at 14)
+[2026-11-15 09:18:25] no improvement for 20 epochs, stopping at epoch 34
+[2026-11-15 09:19:20] core: protonet/5w5s 92.35, simpleshot/5w5s 92.12, laplacianshot/5w5s 92.4
+[2026-11-15 09:19:47] scripts 5w5s: brahmi 99.63, lichhavi 99.43, bhujimol 91.83, nandinagari 93.11, maithili 87.6, tibetan 90.99, kirat 87.51
+[2026-11-15 09:20:26] omniglot protonet 5w5s: 95.64
+[2026-11-15 09:21:08] degradation erosion at 1.0: 81.05
+[2026-11-15 09:22:05] degradation ink_bleed at 1.0: 91.15
+[2026-11-15 09:22:56] degradation noise at 1.0: 91.44
+[2026-11-15 09:23:40] degradation illumination at 1.0: 88.89
+[2026-11-15 09:25:33] degradation combined at 1.0: 63.09
+[2026-11-15 09:25:33] done: /kaggle/working/lipi/runs/ancestry-resnet18_imagenet-56px-s4/result.json

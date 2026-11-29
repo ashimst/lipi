@@ -1,0 +1,31 @@
+[2026-11-15 14:25:31] === ancestry-mobilenet_v2-56px-s0 on cuda (run by part_04) ===
+[2026-11-15 14:25:34] training on 81 classes, validating on 51
+[2026-11-15 14:25:43] epoch   1  loss 1.1836  val 55.78  (best 55.78 at 1)
+[2026-11-15 14:26:10] epoch   5  loss 0.2772  val 78.12  (best 78.12 at 5)
+[2026-11-15 14:26:42] epoch  10  loss 0.1311  val 82.24  (best 82.24 at 10)
+[2026-11-15 14:27:15] epoch  15  loss 0.0759  val 82.70  (best 83.86 at 12)
+[2026-11-15 14:27:48] epoch  20  loss 0.0570  val 83.98  (best 84.44 at 19)
+[2026-11-15 14:28:20] epoch  25  loss 0.0504  val 84.90  (best 85.60 at 22)
+[2026-11-15 14:28:52] epoch  30  loss 0.0448  val 86.74  (best 86.74 at 30)
+[2026-11-15 14:29:25] epoch  35  loss 0.0306  val 86.72  (best 87.02 at 34)
+[2026-11-15 14:29:57] epoch  40  loss 0.0376  val 87.66  (best 87.66 at 40)
+[2026-11-15 14:30:29] epoch  45  loss 0.0229  val 87.22  (best 88.16 at 44)
+[2026-11-15 14:31:00] epoch  50  loss 0.0278  val 86.82  (best 88.16 at 44)
+[2026-11-15 14:31:31] epoch  55  loss 0.0174  val 87.80  (best 88.16 at 44)
+[2026-11-15 14:32:02] epoch  60  loss 0.0168  val 88.50  (best 88.50 at 60)
+[2026-11-15 14:32:33] epoch  65  loss 0.0104  val 88.18  (best 89.02 at 62)
+[2026-11-15 14:33:04] epoch  70  loss 0.0122  val 88.34  (best 89.02 at 62)
+[2026-11-15 14:33:35] epoch  75  loss 0.0122  val 88.48  (best 89.18 at 72)
+[2026-11-15 14:34:06] epoch  80  loss 0.0109  val 88.86  (best 89.18 at 72)
+[2026-11-15 14:34:36] epoch  85  loss 0.0158  val 88.18  (best 89.18 at 72)
+[2026-11-15 14:35:07] epoch  90  loss 0.0094  val 88.50  (best 89.18 at 72)
+[2026-11-15 14:35:19] no improvement for 20 epochs, stopping at epoch 92
+[2026-11-15 14:36:14] core: protonet/5w5s 87.75, simpleshot/5w5s 87.28, laplacianshot/5w5s 87.52
+[2026-11-15 14:36:43] scripts 5w5s: brahmi 99.79, lichhavi 99.66, bhujimol 84.88, nandinagari 90.63, maithili 84.6, tibetan 86.66, kirat 83.23
+[2026-11-15 14:37:23] omniglot protonet 5w5s: 93.32
+[2026-11-15 14:38:06] degradation erosion at 1.0: 74.07
+[2026-11-15 14:39:03] degradation ink_bleed at 1.0: 87.59
+[2026-11-15 14:39:55] degradation noise at 1.0: 87.36
+[2026-11-15 14:40:40] degradation illumination at 1.0: 81.87
+[2026-11-15 14:42:38] degradation combined at 1.0: 56.55
+[2026-11-15 14:42:38] done: /kaggle/working/lipi/runs/ancestry-mobilenet_v2-56px-s0/result.json

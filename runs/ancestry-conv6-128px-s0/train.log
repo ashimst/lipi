@@ -1,0 +1,18 @@
+[2026-11-15 21:18:56] === ancestry-conv6-128px-s0 on cuda (run by part_12) ===
+[2026-11-15 21:19:02] training on 81 classes, validating on 51
+[2026-11-15 21:19:13] epoch   1  loss 0.8788  val 70.36  (best 70.36 at 1)
+[2026-11-15 21:19:51] epoch   5  loss 0.3554  val 85.86  (best 85.86 at 5)
+[2026-11-15 21:20:39] epoch  10  loss 0.2460  val 86.64  (best 87.48 at 9)
+[2026-11-15 21:21:27] epoch  15  loss 0.1737  val 90.38  (best 91.46 at 13)
+[2026-11-15 21:22:15] epoch  20  loss 0.1324  val 90.82  (best 91.46 at 13)
+[2026-11-15 21:23:03] epoch  25  loss 0.1243  val 90.64  (best 92.88 at 24)
+[2026-11-15 21:23:52] epoch  30  loss 0.1243  val 92.04  (best 92.88 at 24)
+[2026-11-15 21:24:40] epoch  35  loss 0.0887  val 92.02  (best 92.88 at 24)
+[2026-11-15 21:25:29] epoch  40  loss 0.0852  val 93.94  (best 93.94 at 40)
+[2026-11-15 21:26:19] epoch  45  loss 0.0664  val 92.34  (best 93.94 at 40)
+[2026-11-15 21:27:10] epoch  50  loss 0.0885  val 92.46  (best 93.94 at 40)
+[2026-11-15 21:28:00] epoch  55  loss 0.0606  val 93.26  (best 93.94 at 40)
+[2026-11-15 21:28:50] epoch  60  loss 0.0681  val 93.24  (best 93.94 at 40)
+[2026-11-15 21:28:50] no improvement for 20 epochs, stopping at epoch 60
+[2026-11-15 21:30:40] core: protonet/5w5s 94.15, simpleshot/5w5s 94.5, laplacianshot/5w5s 95.3
+[2026-11-15 21:30:40] done: C:\Projects\lipi-dataset\runs\ancestry-conv6-128px-s0\result.json

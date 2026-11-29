@@ -1,0 +1,318 @@
+{
+ "job": {
+  "kind": "fewshot",
+  "split": "single_bhujimol",
+  "encoder": "conv6",
+  "size": 56,
+  "seed": 1,
+  "suites": [
+   "scripts"
+  ],
+  "groups": [
+   "single"
+  ],
+  "id": "single_bhujimol-conv6-56px-s1"
+ },
+ "parameters": 187200,
+ "training": {
+  "recipe": {
+   "n_way": 5,
+   "n_shot": 5,
+   "n_query": 10,
+   "episodes_per_epoch": 100,
+   "max_epochs": 100,
+   "lr": 0.01,
+   "momentum": 0.9,
+   "weight_decay": 0.0005,
+   "lr_drops": [
+    50,
+    75
+   ],
+   "patience": 20,
+   "val_episodes": 100
+  },
+  "epochs_run": 38,
+  "best_epoch": 18,
+  "best_val_acc": 99.96,
+  "train_minutes": 1.6,
+  "history": [
+   {
+    "epoch": 1,
+    "loss": 0.3084,
+    "val_acc": 98.04
+   },
+   {
+    "epoch": 2,
+    "loss": 0.1096,
+    "val_acc": 99.26
+   },
+   {
+    "epoch": 3,
+    "loss": 0.057,
+    "val_acc": 99.32
+   },
+   {
+    "epoch": 4,
+    "loss": 0.0672,
+    "val_acc": 99.14
+   },
+   {
+    "epoch": 5,
+    "loss": 0.0432,
+    "val_acc": 99.36
+   },
+   {
+    "epoch": 6,
+    "loss": 0.0414,
+    "val_acc": 99.3
+   },
+   {
+    "epoch": 7,
+    "loss": 0.0473,
+    "val_acc": 99.54
+   },
+   {
+    "epoch": 8,
+    "loss": 0.0444,
+    "val_acc": 99.36
+   },
+   {
+    "epoch": 9,
+    "loss": 0.0201,
+    "val_acc": 99.84
+   },
+   {
+    "epoch": 10,
+    "loss": 0.0214,
+    "val_acc": 99.74
+   },
+   {
+    "epoch": 11,
+    "loss": 0.0296,
+    "val_acc": 99.78
+   },
+   {
+    "epoch": 12,
+    "loss": 0.0252,
+    "val_acc": 99.8
+   },
+   {
+    "epoch": 13,
+    "loss": 0.0288,
+    "val_acc": 99.76
+   },
+   {
+    "epoch": 14,
+    "loss": 0.023,
+    "val_acc": 99.74
+   },
+   {
+    "epoch": 15,
+    "loss": 0.0188,
+    "val_acc": 99.64
+   },
+   {
+    "epoch": 16,
+    "loss": 0.0163,
+    "val_acc": 99.76
+   },
+   {
+    "epoch": 17,
+    "loss": 0.009,
+    "val_acc": 99.84
+   },
+   {
+    "epoch": 18,
+    "loss": 0.0131,
+    "val_acc": 99.96
+   },
+   {
+    "epoch": 19,
+    "loss": 0.0144,
+    "val_acc": 99.7
+   },
+   {
+    "epoch": 20,
+    "loss": 0.0147,
+    "val_acc": 99.68
+   },
+   {
+    "epoch": 21,
+    "loss": 0.0114,
+    "val_acc": 99.76
+   },
+   {
+    "epoch": 22,
+    "loss": 0.016,
+    "val_acc": 99.74
+   },
+   {
+    "epoch": 23,
+    "loss": 0.0124,
+    "val_acc": 99.86
+   },
+   {
+    "epoch": 24,
+    "loss": 0.0106,
+    "val_acc": 99.9
+   },
+   {
+    "epoch": 25,
+    "loss": 0.0153,
+    "val_acc": 99.82
+   },
+   {
+    "epoch": 26,
+    "loss": 0.0082,
+    "val_acc": 99.84
+   },
+   {
+    "epoch": 27,
+    "loss": 0.0111,
+    "val_acc": 99.74
+   },
+   {
+    "epoch": 28,
+    "loss": 0.0128,
+    "val_acc": 99.88
+   },
+   {
+    "epoch": 29,
+    "loss": 0.0069,
+    "val_acc": 99.82
+   },
+   {
+    "epoch": 30,
+    "loss": 0.0089,
+    "val_acc": 99.9
+   },
+   {
+    "epoch": 31,
+    "loss": 0.0107,
+    "val_acc": 99.92
+   },
+   {
+    "epoch": 32,
+    "loss": 0.0151,
+    "val_acc": 99.76
+   },
+   {
+    "epoch": 33,
+    "loss": 0.0061,
+    "val_acc": 99.96
+   },
+   {
+    "epoch": 34,
+    "loss": 0.005,
+    "val_acc": 99.82
+   },
+   {
+    "epoch": 35,
+    "loss": 0.0076,
+    "val_acc": 99.86
+   },
+   {
+    "epoch": 36,
+    "loss": 0.0058,
+    "val_acc": 99.92
+   },
+   {
+    "epoch": 37,
+    "loss": 0.0065,
+    "val_acc": 99.96
+   },
+   {
+    "epoch": 38,
+    "loss": 0.0053,
+    "val_acc": 99.88
+   }
+  ]
+ },
+ "evaluation": {
+  "scripts": {
+   "brahmi/5w1s": {
+    "acc": 81.27,
+    "ci95": 0.62,
+    "episodes": 1000
+   },
+   "brahmi/5w5s": {
+    "acc": 95.3,
+    "ci95": 0.27,
+    "episodes": 1000
+   },
+   "lichhavi/5w1s": {
+    "acc": 83.07,
+    "ci95": 0.6,
+    "episodes": 1000
+   },
+   "lichhavi/5w5s": {
+    "acc": 95.59,
+    "ci95": 0.28,
+    "episodes": 1000
+   },
+   "bhujimol/5w1s": {
+    "acc": 98.23,
+    "ci95": 0.21,
+    "episodes": 1000
+   },
+   "bhujimol/5w5s": {
+    "acc": 99.77,
+    "ci95": 0.06,
+    "episodes": 1000
+   },
+   "nandinagari/5w1s": {
+    "acc": 88.91,
+    "ci95": 0.51,
+    "episodes": 1000
+   },
+   "nandinagari/5w5s": {
+    "acc": 97.43,
+    "ci95": 0.22,
+    "episodes": 1000
+   },
+   "maithili/5w1s": {
+    "acc": 78.01,
+    "ci95": 0.65,
+    "episodes": 1000
+   },
+   "maithili/5w5s": {
+    "acc": 93.36,
+    "ci95": 0.34,
+    "episodes": 1000
+   },
+   "tibetan/5w1s": {
+    "acc": 78.15,
+    "ci95": 0.64,
+    "episodes": 1000
+   },
+   "tibetan/5w5s": {
+    "acc": 93.1,
+    "ci95": 0.34,
+    "episodes": 1000
+   },
+   "kirat/5w1s": {
+    "acc": 77.33,
+    "ci95": 0.69,
+    "episodes": 1000
+   },
+   "kirat/5w5s": {
+    "acc": 93.14,
+    "ci95": 0.37,
+    "episodes": 1000
+   }
+  }
+ },
+ "environment": {
+  "who": "part_03",
+  "host": "69f5fe2391a3",
+  "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+  "python": "3.13.16",
+  "torch": "2.11.0+cu130",
+  "easyfsl": "1.5.0",
+  "device": "Tesla T4",
+  "lipi": "1.0.0",
+  "git_commit": "76c8d83",
+  "started": "2026-11-15 15:05:59",
+  "finished": "2026-11-15 15:08:08"
+ }
+}

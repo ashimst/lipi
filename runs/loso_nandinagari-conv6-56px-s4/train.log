@@ -1,0 +1,15 @@
+[2026-11-15 17:11:11] === loso_nandinagari-conv6-56px-s4 on cuda (run by part_11) ===
+[2026-11-15 17:11:17] training on 224 classes, validating on 52
+[2026-11-15 17:11:20] epoch   1  loss 0.3731  val 87.36  (best 87.36 at 1)
+[2026-11-15 17:11:31] epoch   5  loss 0.0888  val 93.08  (best 93.08 at 5)
+[2026-11-15 17:11:45] epoch  10  loss 0.0569  val 93.50  (best 93.62 at 7)
+[2026-11-15 17:11:59] epoch  15  loss 0.0330  val 94.86  (best 94.86 at 15)
+[2026-11-15 17:12:12] epoch  20  loss 0.0251  val 95.60  (best 95.60 at 20)
+[2026-11-15 17:12:26] epoch  25  loss 0.0221  val 95.52  (best 95.60 at 20)
+[2026-11-15 17:12:40] epoch  30  loss 0.0219  val 95.38  (best 95.96 at 26)
+[2026-11-15 17:12:54] epoch  35  loss 0.0173  val 95.52  (best 95.96 at 26)
+[2026-11-15 17:13:08] epoch  40  loss 0.0187  val 95.72  (best 95.96 at 26)
+[2026-11-15 17:13:21] epoch  45  loss 0.0199  val 95.70  (best 95.96 at 26)
+[2026-11-15 17:13:24] no improvement for 20 epochs, stopping at epoch 46
+[2026-11-15 17:13:58] scripts 5w5s: brahmi 98.69, lichhavi 98.83, bhujimol 98.94, nandinagari 98.18, maithili 98.49, tibetan 95.44, kirat 97.91
+[2026-11-15 17:13:58] done: /kaggle/working/lipi/runs/loso_nandinagari-conv6-56px-s4/result.json

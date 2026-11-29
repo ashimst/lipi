@@ -1,0 +1,3 @@
+[2026-11-15 22:03:20] === within-brahmi-s2 on cuda (run by part_12) ===
+[2026-11-15 22:03:39] supervised: 98.14% on 430 held-out images, 43 classes
+[2026-11-15 22:03:39] done: C:\Projects\lipi-dataset\runs\within-brahmi-s2\result.json

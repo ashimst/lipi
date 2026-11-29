@@ -1,0 +1,528 @@
+{
+ "job": {
+  "kind": "fewshot",
+  "split": "loso_brahmi",
+  "encoder": "conv6",
+  "size": 56,
+  "seed": 1,
+  "suites": [
+   "scripts"
+  ],
+  "groups": [
+   "loso"
+  ],
+  "id": "loso_brahmi-conv6-56px-s1"
+ },
+ "parameters": 187200,
+ "training": {
+  "recipe": {
+   "n_way": 5,
+   "n_shot": 5,
+   "n_query": 10,
+   "episodes_per_epoch": 100,
+   "max_epochs": 100,
+   "lr": 0.01,
+   "momentum": 0.9,
+   "weight_decay": 0.0005,
+   "lr_drops": [
+    50,
+    75
+   ],
+   "patience": 20,
+   "val_episodes": 100
+  },
+  "epochs_run": 80,
+  "best_epoch": 60,
+  "best_val_acc": 96.68,
+  "train_minutes": 3.7,
+  "history": [
+   {
+    "epoch": 1,
+    "loss": 0.3551,
+    "val_acc": 88.7
+   },
+   {
+    "epoch": 2,
+    "loss": 0.1506,
+    "val_acc": 89.7
+   },
+   {
+    "epoch": 3,
+    "loss": 0.1159,
+    "val_acc": 91.28
+   },
+   {
+    "epoch": 4,
+    "loss": 0.0875,
+    "val_acc": 90.94
+   },
+   {
+    "epoch": 5,
+    "loss": 0.0804,
+    "val_acc": 92.16
+   },
+   {
+    "epoch": 6,
+    "loss": 0.0604,
+    "val_acc": 92.5
+   },
+   {
+    "epoch": 7,
+    "loss": 0.0736,
+    "val_acc": 92.4
+   },
+   {
+    "epoch": 8,
+    "loss": 0.069,
+    "val_acc": 93.0
+   },
+   {
+    "epoch": 9,
+    "loss": 0.0549,
+    "val_acc": 93.12
+   },
+   {
+    "epoch": 10,
+    "loss": 0.056,
+    "val_acc": 93.7
+   },
+   {
+    "epoch": 11,
+    "loss": 0.0395,
+    "val_acc": 93.78
+   },
+   {
+    "epoch": 12,
+    "loss": 0.0408,
+    "val_acc": 93.6
+   },
+   {
+    "epoch": 13,
+    "loss": 0.0426,
+    "val_acc": 94.2
+   },
+   {
+    "epoch": 14,
+    "loss": 0.0439,
+    "val_acc": 94.3
+   },
+   {
+    "epoch": 15,
+    "loss": 0.028,
+    "val_acc": 94.94
+   },
+   {
+    "epoch": 16,
+    "loss": 0.0353,
+    "val_acc": 94.8
+   },
+   {
+    "epoch": 17,
+    "loss": 0.0358,
+    "val_acc": 94.74
+   },
+   {
+    "epoch": 18,
+    "loss": 0.0422,
+    "val_acc": 94.46
+   },
+   {
+    "epoch": 19,
+    "loss": 0.0418,
+    "val_acc": 94.56
+   },
+   {
+    "epoch": 20,
+    "loss": 0.0346,
+    "val_acc": 94.42
+   },
+   {
+    "epoch": 21,
+    "loss": 0.0212,
+    "val_acc": 94.94
+   },
+   {
+    "epoch": 22,
+    "loss": 0.038,
+    "val_acc": 94.66
+   },
+   {
+    "epoch": 23,
+    "loss": 0.026,
+    "val_acc": 94.94
+   },
+   {
+    "epoch": 24,
+    "loss": 0.0321,
+    "val_acc": 95.16
+   },
+   {
+    "epoch": 25,
+    "loss": 0.0383,
+    "val_acc": 95.16
+   },
+   {
+    "epoch": 26,
+    "loss": 0.0269,
+    "val_acc": 95.4
+   },
+   {
+    "epoch": 27,
+    "loss": 0.0215,
+    "val_acc": 95.62
+   },
+   {
+    "epoch": 28,
+    "loss": 0.0245,
+    "val_acc": 95.6
+   },
+   {
+    "epoch": 29,
+    "loss": 0.0239,
+    "val_acc": 95.3
+   },
+   {
+    "epoch": 30,
+    "loss": 0.0332,
+    "val_acc": 95.46
+   },
+   {
+    "epoch": 31,
+    "loss": 0.0234,
+    "val_acc": 95.74
+   },
+   {
+    "epoch": 32,
+    "loss": 0.0164,
+    "val_acc": 95.98
+   },
+   {
+    "epoch": 33,
+    "loss": 0.0177,
+    "val_acc": 95.38
+   },
+   {
+    "epoch": 34,
+    "loss": 0.0209,
+    "val_acc": 95.64
+   },
+   {
+    "epoch": 35,
+    "loss": 0.0231,
+    "val_acc": 95.48
+   },
+   {
+    "epoch": 36,
+    "loss": 0.0231,
+    "val_acc": 95.56
+   },
+   {
+    "epoch": 37,
+    "loss": 0.0343,
+    "val_acc": 95.92
+   },
+   {
+    "epoch": 38,
+    "loss": 0.0183,
+    "val_acc": 95.44
+   },
+   {
+    "epoch": 39,
+    "loss": 0.0187,
+    "val_acc": 95.14
+   },
+   {
+    "epoch": 40,
+    "loss": 0.0208,
+    "val_acc": 95.68
+   },
+   {
+    "epoch": 41,
+    "loss": 0.0163,
+    "val_acc": 95.5
+   },
+   {
+    "epoch": 42,
+    "loss": 0.0172,
+    "val_acc": 95.74
+   },
+   {
+    "epoch": 43,
+    "loss": 0.0183,
+    "val_acc": 95.82
+   },
+   {
+    "epoch": 44,
+    "loss": 0.0238,
+    "val_acc": 95.74
+   },
+   {
+    "epoch": 45,
+    "loss": 0.0163,
+    "val_acc": 95.8
+   },
+   {
+    "epoch": 46,
+    "loss": 0.0205,
+    "val_acc": 95.58
+   },
+   {
+    "epoch": 47,
+    "loss": 0.0151,
+    "val_acc": 96.12
+   },
+   {
+    "epoch": 48,
+    "loss": 0.0142,
+    "val_acc": 95.94
+   },
+   {
+    "epoch": 49,
+    "loss": 0.0168,
+    "val_acc": 96.18
+   },
+   {
+    "epoch": 50,
+    "loss": 0.0144,
+    "val_acc": 96.4
+   },
+   {
+    "epoch": 51,
+    "loss": 0.0101,
+    "val_acc": 96.5
+   },
+   {
+    "epoch": 52,
+    "loss": 0.014,
+    "val_acc": 96.52
+   },
+   {
+    "epoch": 53,
+    "loss": 0.0148,
+    "val_acc": 96.52
+   },
+   {
+    "epoch": 54,
+    "loss": 0.0103,
+    "val_acc": 96.44
+   },
+   {
+    "epoch": 55,
+    "loss": 0.0103,
+    "val_acc": 96.64
+   },
+   {
+    "epoch": 56,
+    "loss": 0.0187,
+    "val_acc": 96.54
+   },
+   {
+    "epoch": 57,
+    "loss": 0.0172,
+    "val_acc": 96.62
+   },
+   {
+    "epoch": 58,
+    "loss": 0.0114,
+    "val_acc": 96.44
+   },
+   {
+    "epoch": 59,
+    "loss": 0.0084,
+    "val_acc": 96.4
+   },
+   {
+    "epoch": 60,
+    "loss": 0.0095,
+    "val_acc": 96.68
+   },
+   {
+    "epoch": 61,
+    "loss": 0.0113,
+    "val_acc": 96.54
+   },
+   {
+    "epoch": 62,
+    "loss": 0.01,
+    "val_acc": 96.44
+   },
+   {
+    "epoch": 63,
+    "loss": 0.0079,
+    "val_acc": 96.6
+   },
+   {
+    "epoch": 64,
+    "loss": 0.0127,
+    "val_acc": 96.54
+   },
+   {
+    "epoch": 65,
+    "loss": 0.0096,
+    "val_acc": 96.54
+   },
+   {
+    "epoch": 66,
+    "loss": 0.0119,
+    "val_acc": 96.68
+   },
+   {
+    "epoch": 67,
+    "loss": 0.012,
+    "val_acc": 96.36
+   },
+   {
+    "epoch": 68,
+    "loss": 0.0086,
+    "val_acc": 96.56
+   },
+   {
+    "epoch": 69,
+    "loss": 0.0085,
+    "val_acc": 96.6
+   },
+   {
+    "epoch": 70,
+    "loss": 0.0098,
+    "val_acc": 96.48
+   },
+   {
+    "epoch": 71,
+    "loss": 0.0091,
+    "val_acc": 96.66
+   },
+   {
+    "epoch": 72,
+    "loss": 0.011,
+    "val_acc": 96.68
+   },
+   {
+    "epoch": 73,
+    "loss": 0.0067,
+    "val_acc": 96.5
+   },
+   {
+    "epoch": 74,
+    "loss": 0.0133,
+    "val_acc": 96.64
+   },
+   {
+    "epoch": 75,
+    "loss": 0.0059,
+    "val_acc": 96.5
+   },
+   {
+    "epoch": 76,
+    "loss": 0.0091,
+    "val_acc": 96.58
+   },
+   {
+    "epoch": 77,
+    "loss": 0.0073,
+    "val_acc": 96.5
+   },
+   {
+    "epoch": 78,
+    "loss": 0.0154,
+    "val_acc": 96.52
+   },
+   {
+    "epoch": 79,
+    "loss": 0.0097,
+    "val_acc": 96.48
+   },
+   {
+    "epoch": 80,
+    "loss": 0.0115,
+    "val_acc": 96.48
+   }
+  ]
+ },
+ "evaluation": {
+  "scripts": {
+   "brahmi/5w1s": {
+    "acc": 89.71,
+    "ci95": 0.5,
+    "episodes": 1000
+   },
+   "brahmi/5w5s": {
+    "acc": 97.95,
+    "ci95": 0.17,
+    "episodes": 1000
+   },
+   "lichhavi/5w1s": {
+    "acc": 94.76,
+    "ci95": 0.37,
+    "episodes": 1000
+   },
+   "lichhavi/5w5s": {
+    "acc": 98.99,
+    "ci95": 0.12,
+    "episodes": 1000
+   },
+   "bhujimol/5w1s": {
+    "acc": 96.5,
+    "ci95": 0.31,
+    "episodes": 1000
+   },
+   "bhujimol/5w5s": {
+    "acc": 99.31,
+    "ci95": 0.14,
+    "episodes": 1000
+   },
+   "nandinagari/5w1s": {
+    "acc": 96.5,
+    "ci95": 0.34,
+    "episodes": 1000
+   },
+   "nandinagari/5w5s": {
+    "acc": 99.39,
+    "ci95": 0.12,
+    "episodes": 1000
+   },
+   "maithili/5w1s": {
+    "acc": 95.01,
+    "ci95": 0.35,
+    "episodes": 1000
+   },
+   "maithili/5w5s": {
+    "acc": 99.09,
+    "ci95": 0.15,
+    "episodes": 1000
+   },
+   "tibetan/5w1s": {
+    "acc": 87.22,
+    "ci95": 0.57,
+    "episodes": 1000
+   },
+   "tibetan/5w5s": {
+    "acc": 96.27,
+    "ci95": 0.3,
+    "episodes": 1000
+   },
+   "kirat/5w1s": {
+    "acc": 94.51,
+    "ci95": 0.42,
+    "episodes": 1000
+   },
+   "kirat/5w5s": {
+    "acc": 98.91,
+    "ci95": 0.15,
+    "episodes": 1000
+   }
+  }
+ },
+ "environment": {
+  "who": "part_08",
+  "host": "184ca1cf0132",
+  "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+  "python": "3.13.16",
+  "torch": "2.11.0+cu130",
+  "easyfsl": "1.5.0",
+  "device": "Tesla T4",
+  "lipi": "1.0.0",
+  "git_commit": "76c8d83",
+  "started": "2026-11-15 09:53:44",
+  "finished": "2026-11-15 09:58:06"
+ }
+}

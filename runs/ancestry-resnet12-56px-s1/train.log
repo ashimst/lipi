@@ -1,0 +1,26 @@
+[2026-11-15 18:32:37] === ancestry-resnet12-56px-s1 on cuda (run by part_07) ===
+[2026-11-15 18:32:41] training on 81 classes, validating on 51
+[2026-11-15 18:32:54] epoch   1  loss 0.9084  val 62.18  (best 62.18 at 1)
+[2026-11-15 18:33:47] epoch   5  loss 0.1687  val 83.74  (best 84.62 at 4)
+[2026-11-15 18:34:55] epoch  10  loss 0.0752  val 88.70  (best 88.70 at 10)
+[2026-11-15 18:36:03] epoch  15  loss 0.0500  val 91.26  (best 91.26 at 15)
+[2026-11-15 18:37:12] epoch  20  loss 0.0331  val 91.66  (best 91.66 at 20)
+[2026-11-15 18:38:21] epoch  25  loss 0.0276  val 92.98  (best 93.14 at 22)
+[2026-11-15 18:39:29] epoch  30  loss 0.0520  val 90.68  (best 93.14 at 22)
+[2026-11-15 18:40:38] epoch  35  loss 0.0219  val 92.56  (best 93.90 at 31)
+[2026-11-15 18:41:46] epoch  40  loss 0.0184  val 92.90  (best 93.90 at 31)
+[2026-11-15 18:42:55] epoch  45  loss 0.0136  val 91.96  (best 93.90 at 31)
+[2026-11-15 18:44:03] epoch  50  loss 0.0161  val 92.78  (best 93.96 at 48)
+[2026-11-15 18:45:12] epoch  55  loss 0.0103  val 92.96  (best 93.96 at 48)
+[2026-11-15 18:46:21] epoch  60  loss 0.0117  val 93.64  (best 93.96 at 48)
+[2026-11-15 18:47:29] epoch  65  loss 0.0122  val 93.14  (best 93.96 at 48)
+[2026-11-15 18:48:11] no improvement for 20 epochs, stopping at epoch 68
+[2026-11-15 18:49:54] core: protonet/5w5s 93.33, simpleshot/5w5s 92.84, laplacianshot/5w5s 93.17
+[2026-11-15 18:50:42] scripts 5w5s: brahmi 99.68, lichhavi 99.71, bhujimol 91.99, nandinagari 93.88, maithili 90.09, tibetan 91.02, kirat 91.29
+[2026-11-15 18:51:55] omniglot protonet 5w5s: 96.76
+[2026-11-15 18:53:02] degradation erosion at 1.0: 82.88
+[2026-11-15 18:54:14] degradation ink_bleed at 1.0: 92.86
+[2026-11-15 18:55:30] degradation noise at 1.0: 89.72
+[2026-11-15 18:56:38] degradation illumination at 1.0: 89.67
+[2026-11-15 18:58:22] degradation combined at 1.0: 65.3
+[2026-11-15 18:58:22] done: C:\Projects\lipi-dataset\runs\ancestry-resnet12-56px-s1\result.json

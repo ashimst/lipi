@@ -1,0 +1,21 @@
+[2026-11-15 09:02:30] === single_brahmi-conv6-56px-s3 on cuda (run by part_01) ===
+[2026-11-15 09:02:31] training on 34 classes, validating on 9
+[2026-11-15 09:02:34] epoch   1  loss 0.3560  val 92.68  (best 92.68 at 1)
+[2026-11-15 09:02:45] epoch   5  loss 0.0496  val 97.08  (best 97.08 at 5)
+[2026-11-15 09:02:59] epoch  10  loss 0.0369  val 97.24  (best 97.56 at 7)
+[2026-11-15 09:03:13] epoch  15  loss 0.0196  val 97.52  (best 98.10 at 11)
+[2026-11-15 09:03:27] epoch  20  loss 0.0119  val 97.46  (best 98.10 at 11)
+[2026-11-15 09:03:41] epoch  25  loss 0.0084  val 97.42  (best 98.18 at 23)
+[2026-11-15 09:03:55] epoch  30  loss 0.0068  val 98.00  (best 98.44 at 27)
+[2026-11-15 09:04:09] epoch  35  loss 0.0034  val 97.30  (best 98.44 at 27)
+[2026-11-15 09:04:23] epoch  40  loss 0.0054  val 97.48  (best 98.44 at 27)
+[2026-11-15 09:04:36] epoch  45  loss 0.0024  val 97.84  (best 98.52 at 41)
+[2026-11-15 09:04:50] epoch  50  loss 0.0040  val 98.14  (best 98.64 at 47)
+[2026-11-15 09:05:04] epoch  55  loss 0.0031  val 98.48  (best 98.64 at 47)
+[2026-11-15 09:05:18] epoch  60  loss 0.0017  val 98.70  (best 98.70 at 57)
+[2026-11-15 09:05:31] epoch  65  loss 0.0023  val 98.60  (best 98.70 at 57)
+[2026-11-15 09:05:45] epoch  70  loss 0.0018  val 98.48  (best 98.70 at 57)
+[2026-11-15 09:05:59] epoch  75  loss 0.0023  val 98.58  (best 98.70 at 57)
+[2026-11-15 09:06:04] no improvement for 20 epochs, stopping at epoch 77
+[2026-11-15 09:06:33] scripts 5w5s: brahmi 99.72, lichhavi 96.4, bhujimol 95.68, nandinagari 95.61, maithili 90.07, tibetan 91.58, kirat 91.77
+[2026-11-15 09:06:33] done: /kaggle/working/lipi/runs/single_brahmi-conv6-56px-s3/result.json

@@ -1,0 +1,4 @@
+[2026-11-15 15:33:45] === untrained-conv6-56px-s4 on cuda (run by part_03) ===
+[2026-11-15 15:34:40] core: protonet/5w5s 52.48, simpleshot/5w5s 56.39, laplacianshot/5w5s 51.99
+[2026-11-15 15:35:14] omniglot protonet 5w5s: 80.83
+[2026-11-15 15:35:14] done: /kaggle/working/lipi/runs/untrained-conv6-56px-s4/result.json

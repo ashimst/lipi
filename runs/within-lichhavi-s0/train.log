@@ -1,0 +1,3 @@
+[2026-11-15 15:48:31] === within-lichhavi-s0 on cuda (run by part_11) ===
+[2026-11-15 15:48:46] supervised: 98.68% on 380 held-out images, 38 classes
+[2026-11-15 15:48:46] done: /kaggle/working/lipi/runs/within-lichhavi-s0/result.json

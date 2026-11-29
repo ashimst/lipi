@@ -1,0 +1,358 @@
+{
+ "job": {
+  "kind": "fewshot",
+  "split": "ancestry",
+  "encoder": "conv6_gap",
+  "size": 28,
+  "seed": 2,
+  "suites": [
+   "core"
+  ],
+  "groups": [
+   "resolution"
+  ],
+  "id": "ancestry-conv6_gap-28px-s2"
+ },
+ "parameters": 187200,
+ "training": {
+  "recipe": {
+   "n_way": 5,
+   "n_shot": 5,
+   "n_query": 10,
+   "episodes_per_epoch": 100,
+   "max_epochs": 100,
+   "lr": 0.01,
+   "momentum": 0.9,
+   "weight_decay": 0.0005,
+   "lr_drops": [
+    50,
+    75
+   ],
+   "patience": 20,
+   "val_episodes": 100
+  },
+  "epochs_run": 48,
+  "best_epoch": 28,
+  "best_val_acc": 93.98,
+  "train_minutes": 1.9,
+  "history": [
+   {
+    "epoch": 1,
+    "loss": 0.514,
+    "val_acc": 82.9
+   },
+   {
+    "epoch": 2,
+    "loss": 0.1771,
+    "val_acc": 87.16
+   },
+   {
+    "epoch": 3,
+    "loss": 0.1237,
+    "val_acc": 88.8
+   },
+   {
+    "epoch": 4,
+    "loss": 0.1054,
+    "val_acc": 89.0
+   },
+   {
+    "epoch": 5,
+    "loss": 0.0751,
+    "val_acc": 89.66
+   },
+   {
+    "epoch": 6,
+    "loss": 0.0654,
+    "val_acc": 89.26
+   },
+   {
+    "epoch": 7,
+    "loss": 0.0609,
+    "val_acc": 91.18
+   },
+   {
+    "epoch": 8,
+    "loss": 0.0528,
+    "val_acc": 92.16
+   },
+   {
+    "epoch": 9,
+    "loss": 0.049,
+    "val_acc": 92.02
+   },
+   {
+    "epoch": 10,
+    "loss": 0.0448,
+    "val_acc": 92.46
+   },
+   {
+    "epoch": 11,
+    "loss": 0.0345,
+    "val_acc": 91.42
+   },
+   {
+    "epoch": 12,
+    "loss": 0.0364,
+    "val_acc": 92.26
+   },
+   {
+    "epoch": 13,
+    "loss": 0.0287,
+    "val_acc": 92.56
+   },
+   {
+    "epoch": 14,
+    "loss": 0.0261,
+    "val_acc": 92.82
+   },
+   {
+    "epoch": 15,
+    "loss": 0.0221,
+    "val_acc": 92.22
+   },
+   {
+    "epoch": 16,
+    "loss": 0.0234,
+    "val_acc": 92.86
+   },
+   {
+    "epoch": 17,
+    "loss": 0.0239,
+    "val_acc": 93.26
+   },
+   {
+    "epoch": 18,
+    "loss": 0.0249,
+    "val_acc": 92.36
+   },
+   {
+    "epoch": 19,
+    "loss": 0.0223,
+    "val_acc": 92.72
+   },
+   {
+    "epoch": 20,
+    "loss": 0.0259,
+    "val_acc": 91.7
+   },
+   {
+    "epoch": 21,
+    "loss": 0.0241,
+    "val_acc": 92.4
+   },
+   {
+    "epoch": 22,
+    "loss": 0.0216,
+    "val_acc": 92.08
+   },
+   {
+    "epoch": 23,
+    "loss": 0.0246,
+    "val_acc": 93.38
+   },
+   {
+    "epoch": 24,
+    "loss": 0.0252,
+    "val_acc": 92.7
+   },
+   {
+    "epoch": 25,
+    "loss": 0.02,
+    "val_acc": 93.62
+   },
+   {
+    "epoch": 26,
+    "loss": 0.0161,
+    "val_acc": 93.82
+   },
+   {
+    "epoch": 27,
+    "loss": 0.0145,
+    "val_acc": 93.74
+   },
+   {
+    "epoch": 28,
+    "loss": 0.0165,
+    "val_acc": 93.98
+   },
+   {
+    "epoch": 29,
+    "loss": 0.0256,
+    "val_acc": 93.8
+   },
+   {
+    "epoch": 30,
+    "loss": 0.022,
+    "val_acc": 93.3
+   },
+   {
+    "epoch": 31,
+    "loss": 0.0185,
+    "val_acc": 93.56
+   },
+   {
+    "epoch": 32,
+    "loss": 0.0162,
+    "val_acc": 93.3
+   },
+   {
+    "epoch": 33,
+    "loss": 0.0171,
+    "val_acc": 93.36
+   },
+   {
+    "epoch": 34,
+    "loss": 0.0275,
+    "val_acc": 92.56
+   },
+   {
+    "epoch": 35,
+    "loss": 0.0187,
+    "val_acc": 93.36
+   },
+   {
+    "epoch": 36,
+    "loss": 0.014,
+    "val_acc": 93.24
+   },
+   {
+    "epoch": 37,
+    "loss": 0.0186,
+    "val_acc": 93.1
+   },
+   {
+    "epoch": 38,
+    "loss": 0.0184,
+    "val_acc": 93.22
+   },
+   {
+    "epoch": 39,
+    "loss": 0.0158,
+    "val_acc": 93.72
+   },
+   {
+    "epoch": 40,
+    "loss": 0.0128,
+    "val_acc": 93.64
+   },
+   {
+    "epoch": 41,
+    "loss": 0.0141,
+    "val_acc": 92.68
+   },
+   {
+    "epoch": 42,
+    "loss": 0.0123,
+    "val_acc": 93.48
+   },
+   {
+    "epoch": 43,
+    "loss": 0.0171,
+    "val_acc": 93.22
+   },
+   {
+    "epoch": 44,
+    "loss": 0.0109,
+    "val_acc": 93.28
+   },
+   {
+    "epoch": 45,
+    "loss": 0.0115,
+    "val_acc": 92.66
+   },
+   {
+    "epoch": 46,
+    "loss": 0.0158,
+    "val_acc": 93.34
+   },
+   {
+    "epoch": 47,
+    "loss": 0.0181,
+    "val_acc": 92.9
+   },
+   {
+    "epoch": 48,
+    "loss": 0.0127,
+    "val_acc": 93.26
+   }
+  ]
+ },
+ "evaluation": {
+  "core": {
+   "protonet/5w1s": {
+    "acc": 81.82,
+    "ci95": 0.62,
+    "episodes": 1000
+   },
+   "protonet/5w5s": {
+    "acc": 93.59,
+    "ci95": 0.33,
+    "episodes": 1000
+   },
+   "protonet/20w1s": {
+    "acc": 60.62,
+    "ci95": 0.36,
+    "episodes": 1000
+   },
+   "protonet/20w5s": {
+    "acc": 81.58,
+    "ci95": 0.27,
+    "episodes": 1000
+   },
+   "simpleshot/5w1s": {
+    "acc": 81.58,
+    "ci95": 0.64,
+    "episodes": 1000
+   },
+   "simpleshot/5w5s": {
+    "acc": 93.26,
+    "ci95": 0.34,
+    "episodes": 1000
+   },
+   "simpleshot/20w1s": {
+    "acc": 60.01,
+    "ci95": 0.37,
+    "episodes": 1000
+   },
+   "simpleshot/20w5s": {
+    "acc": 80.91,
+    "ci95": 0.27,
+    "episodes": 1000
+   },
+   "laplacianshot/5w1s": {
+    "acc": 87.18,
+    "ci95": 0.64,
+    "episodes": 1000
+   },
+   "laplacianshot/5w5s": {
+    "acc": 93.67,
+    "ci95": 0.36,
+    "episodes": 1000
+   },
+   "laplacianshot/20w1s": {
+    "acc": 65.15,
+    "ci95": 0.41,
+    "episodes": 1000
+   },
+   "laplacianshot/20w5s": {
+    "acc": 81.87,
+    "ci95": 0.28,
+    "episodes": 1000
+   }
+  }
+ },
+ "environment": {
+  "who": "part_05",
+  "host": "DESKTOP-8091MTN",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "python": "3.12.8",
+  "torch": "2.13.0+cu126",
+  "easyfsl": "1.5.0",
+  "device": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "lipi": "1.0.0",
+  "git_commit": "76c8d83",
+  "started": "2026-11-15 15:38:21",
+  "finished": "2026-11-15 15:41:54"
+ }
+}

@@ -1,0 +1,25 @@
+[2026-11-15 15:26:04] === loso_bhujimol-conv6-56px-s2 on cuda (run by part_04) ===
+[2026-11-15 15:26:10] training on 223 classes, validating on 52
+[2026-11-15 15:26:13] epoch   1  loss 0.3479  val 86.98  (best 86.98 at 1)
+[2026-11-15 15:26:25] epoch   5  loss 0.0838  val 91.16  (best 91.36 at 4)
+[2026-11-15 15:26:39] epoch  10  loss 0.0460  val 93.32  (best 94.04 at 9)
+[2026-11-15 15:26:54] epoch  15  loss 0.0431  val 94.80  (best 94.80 at 15)
+[2026-11-15 15:27:08] epoch  20  loss 0.0346  val 94.28  (best 95.16 at 18)
+[2026-11-15 15:27:23] epoch  25  loss 0.0406  val 94.72  (best 95.54 at 23)
+[2026-11-15 15:27:37] epoch  30  loss 0.0319  val 95.28  (best 95.82 at 26)
+[2026-11-15 15:27:52] epoch  35  loss 0.0155  val 96.18  (best 96.18 at 35)
+[2026-11-15 15:28:06] epoch  40  loss 0.0229  val 95.90  (best 96.18 at 35)
+[2026-11-15 15:28:21] epoch  45  loss 0.0122  val 95.90  (best 96.20 at 42)
+[2026-11-15 15:28:35] epoch  50  loss 0.0135  val 96.34  (best 96.42 at 49)
+[2026-11-15 15:28:50] epoch  55  loss 0.0119  val 96.76  (best 96.76 at 55)
+[2026-11-15 15:29:04] epoch  60  loss 0.0107  val 96.62  (best 96.78 at 56)
+[2026-11-15 15:29:18] epoch  65  loss 0.0100  val 96.72  (best 96.78 at 56)
+[2026-11-15 15:29:33] epoch  70  loss 0.0135  val 96.60  (best 96.82 at 69)
+[2026-11-15 15:29:47] epoch  75  loss 0.0108  val 96.70  (best 96.84 at 74)
+[2026-11-15 15:30:02] epoch  80  loss 0.0136  val 96.70  (best 96.94 at 77)
+[2026-11-15 15:30:16] epoch  85  loss 0.0118  val 96.74  (best 96.94 at 77)
+[2026-11-15 15:30:30] epoch  90  loss 0.0100  val 96.70  (best 96.94 at 77)
+[2026-11-15 15:30:45] epoch  95  loss 0.0120  val 96.70  (best 96.94 at 77)
+[2026-11-15 15:30:50] no improvement for 20 epochs, stopping at epoch 97
+[2026-11-15 15:31:26] scripts 5w5s: brahmi 99.13, lichhavi 99.21, bhujimol 98.59, nandinagari 99.41, maithili 99.25, tibetan 96.31, kirat 98.9
+[2026-11-15 15:31:26] done: /kaggle/working/lipi/runs/loso_bhujimol-conv6-56px-s2/result.json

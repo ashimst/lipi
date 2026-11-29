@@ -1,0 +1,393 @@
+{
+ "job": {
+  "kind": "fewshot",
+  "split": "ancestry",
+  "encoder": "conv6_gap",
+  "size": 56,
+  "seed": 0,
+  "suites": [
+   "core"
+  ],
+  "groups": [
+   "resolution"
+  ],
+  "id": "ancestry-conv6_gap-56px-s0"
+ },
+ "parameters": 187200,
+ "training": {
+  "recipe": {
+   "n_way": 5,
+   "n_shot": 5,
+   "n_query": 10,
+   "episodes_per_epoch": 100,
+   "max_epochs": 100,
+   "lr": 0.01,
+   "momentum": 0.9,
+   "weight_decay": 0.0005,
+   "lr_drops": [
+    50,
+    75
+   ],
+   "patience": 20,
+   "val_episodes": 100
+  },
+  "epochs_run": 55,
+  "best_epoch": 35,
+  "best_val_acc": 95.66,
+  "train_minutes": 2.5,
+  "history": [
+   {
+    "epoch": 1,
+    "loss": 0.7645,
+    "val_acc": 60.4
+   },
+   {
+    "epoch": 2,
+    "loss": 0.4148,
+    "val_acc": 77.8
+   },
+   {
+    "epoch": 3,
+    "loss": 0.2772,
+    "val_acc": 81.16
+   },
+   {
+    "epoch": 4,
+    "loss": 0.2087,
+    "val_acc": 86.7
+   },
+   {
+    "epoch": 5,
+    "loss": 0.1574,
+    "val_acc": 88.14
+   },
+   {
+    "epoch": 6,
+    "loss": 0.1241,
+    "val_acc": 90.16
+   },
+   {
+    "epoch": 7,
+    "loss": 0.1013,
+    "val_acc": 90.04
+   },
+   {
+    "epoch": 8,
+    "loss": 0.0926,
+    "val_acc": 90.2
+   },
+   {
+    "epoch": 9,
+    "loss": 0.089,
+    "val_acc": 91.8
+   },
+   {
+    "epoch": 10,
+    "loss": 0.0849,
+    "val_acc": 90.4
+   },
+   {
+    "epoch": 11,
+    "loss": 0.0623,
+    "val_acc": 93.56
+   },
+   {
+    "epoch": 12,
+    "loss": 0.0545,
+    "val_acc": 92.28
+   },
+   {
+    "epoch": 13,
+    "loss": 0.0419,
+    "val_acc": 92.48
+   },
+   {
+    "epoch": 14,
+    "loss": 0.048,
+    "val_acc": 92.54
+   },
+   {
+    "epoch": 15,
+    "loss": 0.0416,
+    "val_acc": 92.98
+   },
+   {
+    "epoch": 16,
+    "loss": 0.042,
+    "val_acc": 92.48
+   },
+   {
+    "epoch": 17,
+    "loss": 0.0397,
+    "val_acc": 93.18
+   },
+   {
+    "epoch": 18,
+    "loss": 0.0359,
+    "val_acc": 93.02
+   },
+   {
+    "epoch": 19,
+    "loss": 0.0343,
+    "val_acc": 92.84
+   },
+   {
+    "epoch": 20,
+    "loss": 0.031,
+    "val_acc": 93.44
+   },
+   {
+    "epoch": 21,
+    "loss": 0.0352,
+    "val_acc": 93.36
+   },
+   {
+    "epoch": 22,
+    "loss": 0.0314,
+    "val_acc": 93.78
+   },
+   {
+    "epoch": 23,
+    "loss": 0.039,
+    "val_acc": 93.44
+   },
+   {
+    "epoch": 24,
+    "loss": 0.0364,
+    "val_acc": 93.92
+   },
+   {
+    "epoch": 25,
+    "loss": 0.0303,
+    "val_acc": 93.74
+   },
+   {
+    "epoch": 26,
+    "loss": 0.0342,
+    "val_acc": 92.9
+   },
+   {
+    "epoch": 27,
+    "loss": 0.0232,
+    "val_acc": 93.98
+   },
+   {
+    "epoch": 28,
+    "loss": 0.0353,
+    "val_acc": 94.86
+   },
+   {
+    "epoch": 29,
+    "loss": 0.0275,
+    "val_acc": 94.04
+   },
+   {
+    "epoch": 30,
+    "loss": 0.0305,
+    "val_acc": 93.92
+   },
+   {
+    "epoch": 31,
+    "loss": 0.0232,
+    "val_acc": 94.96
+   },
+   {
+    "epoch": 32,
+    "loss": 0.0246,
+    "val_acc": 94.86
+   },
+   {
+    "epoch": 33,
+    "loss": 0.0224,
+    "val_acc": 93.66
+   },
+   {
+    "epoch": 34,
+    "loss": 0.0189,
+    "val_acc": 94.62
+   },
+   {
+    "epoch": 35,
+    "loss": 0.02,
+    "val_acc": 95.66
+   },
+   {
+    "epoch": 36,
+    "loss": 0.0237,
+    "val_acc": 94.38
+   },
+   {
+    "epoch": 37,
+    "loss": 0.0226,
+    "val_acc": 94.48
+   },
+   {
+    "epoch": 38,
+    "loss": 0.0227,
+    "val_acc": 94.34
+   },
+   {
+    "epoch": 39,
+    "loss": 0.0146,
+    "val_acc": 94.42
+   },
+   {
+    "epoch": 40,
+    "loss": 0.0192,
+    "val_acc": 94.22
+   },
+   {
+    "epoch": 41,
+    "loss": 0.015,
+    "val_acc": 94.64
+   },
+   {
+    "epoch": 42,
+    "loss": 0.0202,
+    "val_acc": 93.84
+   },
+   {
+    "epoch": 43,
+    "loss": 0.0219,
+    "val_acc": 93.46
+   },
+   {
+    "epoch": 44,
+    "loss": 0.0193,
+    "val_acc": 94.44
+   },
+   {
+    "epoch": 45,
+    "loss": 0.0137,
+    "val_acc": 94.5
+   },
+   {
+    "epoch": 46,
+    "loss": 0.0197,
+    "val_acc": 94.66
+   },
+   {
+    "epoch": 47,
+    "loss": 0.0192,
+    "val_acc": 94.26
+   },
+   {
+    "epoch": 48,
+    "loss": 0.0143,
+    "val_acc": 93.68
+   },
+   {
+    "epoch": 49,
+    "loss": 0.014,
+    "val_acc": 94.56
+   },
+   {
+    "epoch": 50,
+    "loss": 0.0185,
+    "val_acc": 94.02
+   },
+   {
+    "epoch": 51,
+    "loss": 0.016,
+    "val_acc": 94.62
+   },
+   {
+    "epoch": 52,
+    "loss": 0.0128,
+    "val_acc": 94.86
+   },
+   {
+    "epoch": 53,
+    "loss": 0.0129,
+    "val_acc": 94.62
+   },
+   {
+    "epoch": 54,
+    "loss": 0.0135,
+    "val_acc": 94.62
+   },
+   {
+    "epoch": 55,
+    "loss": 0.0123,
+    "val_acc": 94.6
+   }
+  ]
+ },
+ "evaluation": {
+  "core": {
+   "protonet/5w1s": {
+    "acc": 84.11,
+    "ci95": 0.58,
+    "episodes": 1000
+   },
+   "protonet/5w5s": {
+    "acc": 93.54,
+    "ci95": 0.35,
+    "episodes": 1000
+   },
+   "protonet/20w1s": {
+    "acc": 63.63,
+    "ci95": 0.38,
+    "episodes": 1000
+   },
+   "protonet/20w5s": {
+    "acc": 81.66,
+    "ci95": 0.27,
+    "episodes": 1000
+   },
+   "simpleshot/5w1s": {
+    "acc": 83.4,
+    "ci95": 0.59,
+    "episodes": 1000
+   },
+   "simpleshot/5w5s": {
+    "acc": 92.98,
+    "ci95": 0.36,
+    "episodes": 1000
+   },
+   "simpleshot/20w1s": {
+    "acc": 62.49,
+    "ci95": 0.39,
+    "episodes": 1000
+   },
+   "simpleshot/20w5s": {
+    "acc": 80.48,
+    "ci95": 0.27,
+    "episodes": 1000
+   },
+   "laplacianshot/5w1s": {
+    "acc": 87.79,
+    "ci95": 0.6,
+    "episodes": 1000
+   },
+   "laplacianshot/5w5s": {
+    "acc": 93.34,
+    "ci95": 0.37,
+    "episodes": 1000
+   },
+   "laplacianshot/20w1s": {
+    "acc": 66.73,
+    "ci95": 0.43,
+    "episodes": 1000
+   },
+   "laplacianshot/20w5s": {
+    "acc": 81.1,
+    "ci95": 0.29,
+    "episodes": 1000
+   }
+  }
+ },
+ "environment": {
+  "who": "part_02",
+  "host": "184ca1cf0132",
+  "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+  "python": "3.13.16",
+  "torch": "2.11.0+cu130",
+  "easyfsl": "1.5.0",
+  "device": "Tesla T4",
+  "lipi": "1.0.0",
+  "git_commit": "76c8d83",
+  "started": "2026-11-15 08:38:42",
+  "finished": "2026-11-15 08:42:11"
+ }
+}

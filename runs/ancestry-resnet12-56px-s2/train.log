@@ -1,0 +1,29 @@
+[2026-11-15 15:59:25] === ancestry-resnet12-56px-s2 on cuda (run by part_09) ===
+[2026-11-15 15:59:28] training on 81 classes, validating on 51
+[2026-11-15 15:59:39] epoch   1  loss 0.9758  val 59.82  (best 59.82 at 1)
+[2026-11-15 16:00:22] epoch   5  loss 0.1498  val 88.38  (best 88.38 at 5)
+[2026-11-15 16:01:14] epoch  10  loss 0.0787  val 90.02  (best 91.02 at 7)
+[2026-11-15 16:02:06] epoch  15  loss 0.0318  val 91.56  (best 91.56 at 15)
+[2026-11-15 16:02:58] epoch  20  loss 0.0589  val 92.46  (best 92.46 at 20)
+[2026-11-15 16:03:51] epoch  25  loss 0.0263  val 93.20  (best 93.74 at 24)
+[2026-11-15 16:04:43] epoch  30  loss 0.0289  val 94.02  (best 94.16 at 28)
+[2026-11-15 16:05:36] epoch  35  loss 0.0233  val 92.86  (best 94.16 at 28)
+[2026-11-15 16:06:28] epoch  40  loss 0.0162  val 94.04  (best 94.74 at 37)
+[2026-11-15 16:07:20] epoch  45  loss 0.0173  val 94.68  (best 95.10 at 44)
+[2026-11-15 16:08:13] epoch  50  loss 0.0148  val 94.16  (best 95.10 at 44)
+[2026-11-15 16:09:05] epoch  55  loss 0.0114  val 94.52  (best 95.10 at 44)
+[2026-11-15 16:09:57] epoch  60  loss 0.0150  val 95.08  (best 95.10 at 44)
+[2026-11-15 16:10:50] epoch  65  loss 0.0143  val 95.14  (best 95.32 at 63)
+[2026-11-15 16:11:42] epoch  70  loss 0.0127  val 94.72  (best 95.32 at 63)
+[2026-11-15 16:12:34] epoch  75  loss 0.0077  val 95.12  (best 95.32 at 63)
+[2026-11-15 16:13:27] epoch  80  loss 0.0106  val 94.92  (best 95.32 at 63)
+[2026-11-15 16:13:58] no improvement for 20 epochs, stopping at epoch 83
+[2026-11-15 16:15:00] core: protonet/5w5s 93.76, simpleshot/5w5s 93.33, laplacianshot/5w5s 93.74
+[2026-11-15 16:15:36] scripts 5w5s: brahmi 99.77, lichhavi 99.8, bhujimol 91.68, nandinagari 95.38, maithili 91.62, tibetan 92.3, kirat 92.01
+[2026-11-15 16:16:22] omniglot protonet 5w5s: 96.64
+[2026-11-15 16:17:25] degradation erosion at 1.0: 84.31
+[2026-11-15 16:18:41] degradation ink_bleed at 1.0: 93.51
+[2026-11-15 16:19:52] degradation noise at 1.0: 90.87
+[2026-11-15 16:20:57] degradation illumination at 1.0: 91.18
+[2026-11-15 16:23:12] degradation combined at 1.0: 77.01
+[2026-11-15 16:23:12] done: /kaggle/working/lipi/runs/ancestry-resnet12-56px-s2/result.json

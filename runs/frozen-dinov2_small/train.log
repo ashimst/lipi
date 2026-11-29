@@ -1,0 +1,3 @@
+[2026-11-15 23:00:50] === frozen-dinov2_small on cuda (run by part_12) ===
+[2026-11-15 23:03:32] core: protonet/5w5s 67.12, simpleshot/5w5s 67.99, laplacianshot/5w5s 65.37
+[2026-11-15 23:03:32] done: C:\Projects\lipi-dataset\runs\frozen-dinov2_small\result.json

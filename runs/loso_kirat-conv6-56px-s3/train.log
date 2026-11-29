@@ -1,0 +1,25 @@
+[2026-11-15 17:59:58] === loso_kirat-conv6-56px-s3 on cuda (run by part_06) ===
+[2026-11-15 18:00:08] training on 236 classes, validating on 52
+[2026-11-15 18:00:11] epoch   1  loss 0.3105  val 86.94  (best 86.94 at 1)
+[2026-11-15 18:00:24] epoch   5  loss 0.0682  val 92.04  (best 92.04 at 5)
+[2026-11-15 18:00:40] epoch  10  loss 0.0569  val 93.04  (best 93.04 at 10)
+[2026-11-15 18:00:56] epoch  15  loss 0.0343  val 93.94  (best 94.64 at 12)
+[2026-11-15 18:01:13] epoch  20  loss 0.0256  val 94.58  (best 94.80 at 16)
+[2026-11-15 18:01:29] epoch  25  loss 0.0260  val 94.76  (best 94.80 at 16)
+[2026-11-15 18:01:46] epoch  30  loss 0.0216  val 95.08  (best 95.66 at 29)
+[2026-11-15 18:02:02] epoch  35  loss 0.0205  val 95.90  (best 95.90 at 35)
+[2026-11-15 18:02:19] epoch  40  loss 0.0220  val 95.06  (best 95.90 at 35)
+[2026-11-15 18:02:36] epoch  45  loss 0.0123  val 95.94  (best 95.94 at 45)
+[2026-11-15 18:02:53] epoch  50  loss 0.0134  val 95.86  (best 96.26 at 46)
+[2026-11-15 18:03:09] epoch  55  loss 0.0134  val 96.36  (best 96.50 at 52)
+[2026-11-15 18:03:26] epoch  60  loss 0.0133  val 96.40  (best 96.50 at 52)
+[2026-11-15 18:03:43] epoch  65  loss 0.0101  val 96.64  (best 96.64 at 65)
+[2026-11-15 18:04:00] epoch  70  loss 0.0114  val 96.64  (best 96.72 at 68)
+[2026-11-15 18:04:17] epoch  75  loss 0.0088  val 96.64  (best 96.72 at 68)
+[2026-11-15 18:04:33] epoch  80  loss 0.0067  val 96.68  (best 96.72 at 68)
+[2026-11-15 18:04:50] epoch  85  loss 0.0100  val 96.68  (best 96.74 at 82)
+[2026-11-15 18:05:07] epoch  90  loss 0.0110  val 96.52  (best 96.74 at 82)
+[2026-11-15 18:05:24] epoch  95  loss 0.0114  val 96.74  (best 96.74 at 82)
+[2026-11-15 18:05:41] epoch 100  loss 0.0069  val 96.70  (best 96.74 at 82)
+[2026-11-15 18:06:31] scripts 5w5s: brahmi 99.23, lichhavi 99.26, bhujimol 99.31, nandinagari 99.39, maithili 99.15, tibetan 96.5, kirat 97.52
+[2026-11-15 18:06:31] done: C:\Projects\lipi-dataset\runs\loso_kirat-conv6-56px-s3\result.json

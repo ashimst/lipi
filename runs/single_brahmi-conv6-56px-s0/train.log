@@ -1,0 +1,16 @@
+[2026-11-15 18:25:49] === single_brahmi-conv6-56px-s0 on cuda (run by part_07) ===
+[2026-11-15 18:25:51] training on 34 classes, validating on 9
+[2026-11-15 18:25:54] epoch   1  loss 0.3067  val 91.56  (best 91.56 at 1)
+[2026-11-15 18:26:05] epoch   5  loss 0.0416  val 94.82  (best 95.08 at 4)
+[2026-11-15 18:26:19] epoch  10  loss 0.0222  val 97.00  (best 97.00 at 10)
+[2026-11-15 18:26:33] epoch  15  loss 0.0183  val 97.52  (best 97.52 at 15)
+[2026-11-15 18:26:47] epoch  20  loss 0.0159  val 96.32  (best 97.52 at 15)
+[2026-11-15 18:27:02] epoch  25  loss 0.0090  val 98.04  (best 98.44 at 22)
+[2026-11-15 18:27:16] epoch  30  loss 0.0066  val 98.00  (best 98.44 at 22)
+[2026-11-15 18:27:31] epoch  35  loss 0.0056  val 97.94  (best 98.64 at 33)
+[2026-11-15 18:27:45] epoch  40  loss 0.0044  val 98.44  (best 98.64 at 33)
+[2026-11-15 18:28:00] epoch  45  loss 0.0030  val 98.10  (best 98.64 at 33)
+[2026-11-15 18:28:14] epoch  50  loss 0.0025  val 98.18  (best 98.64 at 33)
+[2026-11-15 18:28:23] no improvement for 20 epochs, stopping at epoch 53
+[2026-11-15 18:29:04] scripts 5w5s: brahmi 99.7, lichhavi 96.17, bhujimol 95.19, nandinagari 95.02, maithili 89.28, tibetan 90.81, kirat 90.3
+[2026-11-15 18:29:04] done: C:\Projects\lipi-dataset\runs\single_brahmi-conv6-56px-s0\result.json

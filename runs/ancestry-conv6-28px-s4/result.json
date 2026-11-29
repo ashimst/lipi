@@ -1,0 +1,408 @@
+{
+ "job": {
+  "kind": "fewshot",
+  "split": "ancestry",
+  "encoder": "conv6",
+  "size": 28,
+  "seed": 4,
+  "suites": [
+   "core"
+  ],
+  "groups": [
+   "resolution"
+  ],
+  "id": "ancestry-conv6-28px-s4"
+ },
+ "parameters": 187200,
+ "training": {
+  "recipe": {
+   "n_way": 5,
+   "n_shot": 5,
+   "n_query": 10,
+   "episodes_per_epoch": 100,
+   "max_epochs": 100,
+   "lr": 0.01,
+   "momentum": 0.9,
+   "weight_decay": 0.0005,
+   "lr_drops": [
+    50,
+    75
+   ],
+   "patience": 20,
+   "val_episodes": 100
+  },
+  "epochs_run": 58,
+  "best_epoch": 38,
+  "best_val_acc": 94.3,
+  "train_minutes": 2.4,
+  "history": [
+   {
+    "epoch": 1,
+    "loss": 0.5009,
+    "val_acc": 81.88
+   },
+   {
+    "epoch": 2,
+    "loss": 0.1935,
+    "val_acc": 82.3
+   },
+   {
+    "epoch": 3,
+    "loss": 0.1327,
+    "val_acc": 86.66
+   },
+   {
+    "epoch": 4,
+    "loss": 0.0986,
+    "val_acc": 89.1
+   },
+   {
+    "epoch": 5,
+    "loss": 0.0822,
+    "val_acc": 90.02
+   },
+   {
+    "epoch": 6,
+    "loss": 0.0655,
+    "val_acc": 88.46
+   },
+   {
+    "epoch": 7,
+    "loss": 0.0493,
+    "val_acc": 91.58
+   },
+   {
+    "epoch": 8,
+    "loss": 0.0631,
+    "val_acc": 90.18
+   },
+   {
+    "epoch": 9,
+    "loss": 0.0543,
+    "val_acc": 91.54
+   },
+   {
+    "epoch": 10,
+    "loss": 0.0466,
+    "val_acc": 91.48
+   },
+   {
+    "epoch": 11,
+    "loss": 0.0449,
+    "val_acc": 91.36
+   },
+   {
+    "epoch": 12,
+    "loss": 0.0373,
+    "val_acc": 92.78
+   },
+   {
+    "epoch": 13,
+    "loss": 0.03,
+    "val_acc": 91.2
+   },
+   {
+    "epoch": 14,
+    "loss": 0.0336,
+    "val_acc": 92.48
+   },
+   {
+    "epoch": 15,
+    "loss": 0.032,
+    "val_acc": 91.94
+   },
+   {
+    "epoch": 16,
+    "loss": 0.032,
+    "val_acc": 91.68
+   },
+   {
+    "epoch": 17,
+    "loss": 0.0235,
+    "val_acc": 91.88
+   },
+   {
+    "epoch": 18,
+    "loss": 0.0214,
+    "val_acc": 91.84
+   },
+   {
+    "epoch": 19,
+    "loss": 0.0194,
+    "val_acc": 91.28
+   },
+   {
+    "epoch": 20,
+    "loss": 0.0249,
+    "val_acc": 92.1
+   },
+   {
+    "epoch": 21,
+    "loss": 0.0197,
+    "val_acc": 91.32
+   },
+   {
+    "epoch": 22,
+    "loss": 0.0236,
+    "val_acc": 91.54
+   },
+   {
+    "epoch": 23,
+    "loss": 0.0248,
+    "val_acc": 92.3
+   },
+   {
+    "epoch": 24,
+    "loss": 0.0161,
+    "val_acc": 92.44
+   },
+   {
+    "epoch": 25,
+    "loss": 0.0151,
+    "val_acc": 92.36
+   },
+   {
+    "epoch": 26,
+    "loss": 0.0181,
+    "val_acc": 91.84
+   },
+   {
+    "epoch": 27,
+    "loss": 0.0242,
+    "val_acc": 91.76
+   },
+   {
+    "epoch": 28,
+    "loss": 0.0203,
+    "val_acc": 92.42
+   },
+   {
+    "epoch": 29,
+    "loss": 0.0188,
+    "val_acc": 91.58
+   },
+   {
+    "epoch": 30,
+    "loss": 0.0195,
+    "val_acc": 92.82
+   },
+   {
+    "epoch": 31,
+    "loss": 0.0185,
+    "val_acc": 93.06
+   },
+   {
+    "epoch": 32,
+    "loss": 0.0156,
+    "val_acc": 93.14
+   },
+   {
+    "epoch": 33,
+    "loss": 0.0219,
+    "val_acc": 91.16
+   },
+   {
+    "epoch": 34,
+    "loss": 0.0172,
+    "val_acc": 93.92
+   },
+   {
+    "epoch": 35,
+    "loss": 0.0152,
+    "val_acc": 92.94
+   },
+   {
+    "epoch": 36,
+    "loss": 0.02,
+    "val_acc": 93.32
+   },
+   {
+    "epoch": 37,
+    "loss": 0.0167,
+    "val_acc": 93.8
+   },
+   {
+    "epoch": 38,
+    "loss": 0.0181,
+    "val_acc": 94.3
+   },
+   {
+    "epoch": 39,
+    "loss": 0.0106,
+    "val_acc": 93.46
+   },
+   {
+    "epoch": 40,
+    "loss": 0.0119,
+    "val_acc": 93.84
+   },
+   {
+    "epoch": 41,
+    "loss": 0.0149,
+    "val_acc": 92.24
+   },
+   {
+    "epoch": 42,
+    "loss": 0.0127,
+    "val_acc": 93.74
+   },
+   {
+    "epoch": 43,
+    "loss": 0.0115,
+    "val_acc": 92.78
+   },
+   {
+    "epoch": 44,
+    "loss": 0.0105,
+    "val_acc": 93.44
+   },
+   {
+    "epoch": 45,
+    "loss": 0.0171,
+    "val_acc": 93.22
+   },
+   {
+    "epoch": 46,
+    "loss": 0.0167,
+    "val_acc": 93.92
+   },
+   {
+    "epoch": 47,
+    "loss": 0.0145,
+    "val_acc": 93.42
+   },
+   {
+    "epoch": 48,
+    "loss": 0.0085,
+    "val_acc": 93.78
+   },
+   {
+    "epoch": 49,
+    "loss": 0.0102,
+    "val_acc": 93.58
+   },
+   {
+    "epoch": 50,
+    "loss": 0.0092,
+    "val_acc": 93.76
+   },
+   {
+    "epoch": 51,
+    "loss": 0.0131,
+    "val_acc": 94.02
+   },
+   {
+    "epoch": 52,
+    "loss": 0.0106,
+    "val_acc": 93.88
+   },
+   {
+    "epoch": 53,
+    "loss": 0.007,
+    "val_acc": 93.84
+   },
+   {
+    "epoch": 54,
+    "loss": 0.0101,
+    "val_acc": 94.0
+   },
+   {
+    "epoch": 55,
+    "loss": 0.0127,
+    "val_acc": 93.96
+   },
+   {
+    "epoch": 56,
+    "loss": 0.0106,
+    "val_acc": 93.92
+   },
+   {
+    "epoch": 57,
+    "loss": 0.009,
+    "val_acc": 93.9
+   },
+   {
+    "epoch": 58,
+    "loss": 0.013,
+    "val_acc": 93.72
+   }
+  ]
+ },
+ "evaluation": {
+  "core": {
+   "protonet/5w1s": {
+    "acc": 82.29,
+    "ci95": 0.6,
+    "episodes": 1000
+   },
+   "protonet/5w5s": {
+    "acc": 93.56,
+    "ci95": 0.33,
+    "episodes": 1000
+   },
+   "protonet/20w1s": {
+    "acc": 61.76,
+    "ci95": 0.38,
+    "episodes": 1000
+   },
+   "protonet/20w5s": {
+    "acc": 81.74,
+    "ci95": 0.26,
+    "episodes": 1000
+   },
+   "simpleshot/5w1s": {
+    "acc": 82.38,
+    "ci95": 0.61,
+    "episodes": 1000
+   },
+   "simpleshot/5w5s": {
+    "acc": 93.22,
+    "ci95": 0.34,
+    "episodes": 1000
+   },
+   "simpleshot/20w1s": {
+    "acc": 61.59,
+    "ci95": 0.37,
+    "episodes": 1000
+   },
+   "simpleshot/20w5s": {
+    "acc": 81.19,
+    "ci95": 0.27,
+    "episodes": 1000
+   },
+   "laplacianshot/5w1s": {
+    "acc": 87.78,
+    "ci95": 0.61,
+    "episodes": 1000
+   },
+   "laplacianshot/5w5s": {
+    "acc": 93.69,
+    "ci95": 0.35,
+    "episodes": 1000
+   },
+   "laplacianshot/20w1s": {
+    "acc": 66.72,
+    "ci95": 0.42,
+    "episodes": 1000
+   },
+   "laplacianshot/20w5s": {
+    "acc": 82.1,
+    "ci95": 0.28,
+    "episodes": 1000
+   }
+  }
+ },
+ "environment": {
+  "who": "part_05",
+  "host": "DESKTOP-8091MTN",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "python": "3.12.8",
+  "torch": "2.13.0+cu126",
+  "easyfsl": "1.5.0",
+  "device": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "lipi": "1.0.0",
+  "git_commit": "76c8d83",
+  "started": "2026-11-15 16:02:37",
+  "finished": "2026-11-15 16:06:36"
+ }
+}

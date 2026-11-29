@@ -1,0 +1,94 @@
+{
+ "job": {
+  "kind": "frozen",
+  "split": "ancestry",
+  "encoder": "resnet50_imagenet",
+  "size": 224,
+  "seed": 0,
+  "suites": [
+   "core"
+  ],
+  "groups": [
+   "baselines"
+  ],
+  "id": "frozen-resnet50_imagenet"
+ },
+ "parameters": 23508032,
+ "evaluation": {
+  "core": {
+   "protonet/5w1s": {
+    "acc": 51.57,
+    "ci95": 0.72,
+    "episodes": 1000
+   },
+   "protonet/5w5s": {
+    "acc": 72.8,
+    "ci95": 0.63,
+    "episodes": 1000
+   },
+   "protonet/20w1s": {
+    "acc": 30.29,
+    "ci95": 0.31,
+    "episodes": 1000
+   },
+   "protonet/20w5s": {
+    "acc": 51.11,
+    "ci95": 0.33,
+    "episodes": 1000
+   },
+   "simpleshot/5w1s": {
+    "acc": 53.15,
+    "ci95": 0.71,
+    "episodes": 1000
+   },
+   "simpleshot/5w5s": {
+    "acc": 72.74,
+    "ci95": 0.6,
+    "episodes": 1000
+   },
+   "simpleshot/20w1s": {
+    "acc": 30.96,
+    "ci95": 0.3,
+    "episodes": 1000
+   },
+   "simpleshot/20w5s": {
+    "acc": 50.82,
+    "ci95": 0.33,
+    "episodes": 1000
+   },
+   "laplacianshot/5w1s": {
+    "acc": 54.67,
+    "ci95": 0.82,
+    "episodes": 1000
+   },
+   "laplacianshot/5w5s": {
+    "acc": 70.75,
+    "ci95": 0.7,
+    "episodes": 1000
+   },
+   "laplacianshot/20w1s": {
+    "acc": 30.7,
+    "ci95": 0.32,
+    "episodes": 1000
+   },
+   "laplacianshot/20w5s": {
+    "acc": 47.92,
+    "ci95": 0.35,
+    "episodes": 1000
+   }
+  }
+ },
+ "environment": {
+  "who": "part_11",
+  "host": "11b554818b75",
+  "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+  "python": "3.13.16",
+  "torch": "2.11.0+cu130",
+  "easyfsl": "1.5.0",
+  "device": "Tesla T4",
+  "lipi": "1.0.0",
+  "git_commit": "76c8d83",
+  "started": "2026-11-15 17:13:58",
+  "finished": "2026-11-15 17:15:43"
+ }
+}

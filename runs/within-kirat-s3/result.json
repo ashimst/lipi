@@ -1,0 +1,35 @@
+{
+ "job": {
+  "kind": "supervised",
+  "split": "kirat",
+  "encoder": "conv6",
+  "size": 56,
+  "seed": 3,
+  "suites": [],
+  "groups": [
+   "within"
+  ],
+  "id": "within-kirat-s3"
+ },
+ "parameters": 187200,
+ "supervised": {
+  "acc": 97.69,
+  "classes": 39,
+  "train_images": 1560,
+  "test_images": 390,
+  "epochs": 30
+ },
+ "environment": {
+  "who": "part_08",
+  "host": "184ca1cf0132",
+  "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+  "python": "3.13.16",
+  "torch": "2.11.0+cu130",
+  "easyfsl": "1.5.0",
+  "device": "Tesla T4",
+  "lipi": "1.0.0",
+  "git_commit": "76c8d83",
+  "started": "2026-11-15 10:46:41",
+  "finished": "2026-11-15 10:46:55"
+ }
+}

@@ -1,0 +1,20 @@
+[2026-11-15 23:17:47] === single_tibetan-conv6-56px-s0 on cuda (run by part_10) ===
+[2026-11-15 23:17:48] training on 42 classes, validating on 10
+[2026-11-15 23:17:52] epoch   1  loss 0.4391  val 93.44  (best 93.44 at 1)
+[2026-11-15 23:18:04] epoch   5  loss 0.0967  val 96.44  (best 96.62 at 4)
+[2026-11-15 23:18:19] epoch  10  loss 0.0498  val 97.02  (best 97.66 at 9)
+[2026-11-15 23:18:34] epoch  15  loss 0.0374  val 97.54  (best 97.74 at 12)
+[2026-11-15 23:18:50] epoch  20  loss 0.0224  val 97.16  (best 97.74 at 12)
+[2026-11-15 23:19:05] epoch  25  loss 0.0159  val 97.24  (best 97.74 at 12)
+[2026-11-15 23:19:21] epoch  30  loss 0.0113  val 97.66  (best 97.74 at 12)
+[2026-11-15 23:19:37] epoch  35  loss 0.0107  val 97.50  (best 98.06 at 32)
+[2026-11-15 23:19:53] epoch  40  loss 0.0103  val 97.24  (best 98.06 at 32)
+[2026-11-15 23:20:08] epoch  45  loss 0.0099  val 97.72  (best 98.14 at 43)
+[2026-11-15 23:20:24] epoch  50  loss 0.0090  val 98.02  (best 98.14 at 43)
+[2026-11-15 23:20:40] epoch  55  loss 0.0057  val 98.14  (best 98.26 at 54)
+[2026-11-15 23:20:56] epoch  60  loss 0.0060  val 98.00  (best 98.26 at 54)
+[2026-11-15 23:21:11] epoch  65  loss 0.0081  val 97.88  (best 98.26 at 54)
+[2026-11-15 23:21:27] epoch  70  loss 0.0038  val 97.98  (best 98.26 at 54)
+[2026-11-15 23:21:40] no improvement for 20 epochs, stopping at epoch 74
+[2026-11-15 23:22:31] scripts 5w5s: brahmi 97.2, lichhavi 97.17, bhujimol 96.7, nandinagari 97.47, maithili 95.67, tibetan 99.66, kirat 93.97
+[2026-11-15 23:22:31] done: C:\Projects\lipi-dataset\runs\single_tibetan-conv6-56px-s0\result.json

@@ -1,0 +1,35 @@
+{
+ "job": {
+  "kind": "supervised",
+  "split": "lichhavi",
+  "encoder": "conv6",
+  "size": 56,
+  "seed": 3,
+  "suites": [],
+  "groups": [
+   "within"
+  ],
+  "id": "within-lichhavi-s3"
+ },
+ "parameters": 187200,
+ "supervised": {
+  "acc": 97.37,
+  "classes": 38,
+  "train_images": 1520,
+  "test_images": 380,
+  "epochs": 30
+ },
+ "environment": {
+  "who": "part_05",
+  "host": "DESKTOP-8091MTN",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "python": "3.12.8",
+  "torch": "2.13.0+cu126",
+  "easyfsl": "1.5.0",
+  "device": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "lipi": "1.0.0",
+  "git_commit": "76c8d83",
+  "started": "2026-11-15 16:01:59",
+  "finished": "2026-11-15 16:02:15"
+ }
+}

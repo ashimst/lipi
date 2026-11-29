@@ -1,0 +1,3 @@
+[2026-11-15 17:37:38] === within-bhujimol-s2 on cuda (run by part_06) ===
+[2026-11-15 17:38:00] supervised: 98.65% on 520 held-out images, 52 classes
+[2026-11-15 17:38:00] done: C:\Projects\lipi-dataset\runs\within-bhujimol-s2\result.json

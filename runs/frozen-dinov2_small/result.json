@@ -1,0 +1,94 @@
+{
+ "job": {
+  "kind": "frozen",
+  "split": "ancestry",
+  "encoder": "dinov2_small",
+  "size": 224,
+  "seed": 0,
+  "suites": [
+   "core"
+  ],
+  "groups": [
+   "baselines"
+  ],
+  "id": "frozen-dinov2_small"
+ },
+ "parameters": 22056576,
+ "evaluation": {
+  "core": {
+   "protonet/5w1s": {
+    "acc": 44.93,
+    "ci95": 0.64,
+    "episodes": 1000
+   },
+   "protonet/5w5s": {
+    "acc": 67.12,
+    "ci95": 0.6,
+    "episodes": 1000
+   },
+   "protonet/20w1s": {
+    "acc": 23.91,
+    "ci95": 0.26,
+    "episodes": 1000
+   },
+   "protonet/20w5s": {
+    "acc": 43.66,
+    "ci95": 0.31,
+    "episodes": 1000
+   },
+   "simpleshot/5w1s": {
+    "acc": 47.23,
+    "ci95": 0.64,
+    "episodes": 1000
+   },
+   "simpleshot/5w5s": {
+    "acc": 67.99,
+    "ci95": 0.6,
+    "episodes": 1000
+   },
+   "simpleshot/20w1s": {
+    "acc": 25.09,
+    "ci95": 0.26,
+    "episodes": 1000
+   },
+   "simpleshot/20w5s": {
+    "acc": 44.42,
+    "ci95": 0.32,
+    "episodes": 1000
+   },
+   "laplacianshot/5w1s": {
+    "acc": 47.2,
+    "ci95": 0.74,
+    "episodes": 1000
+   },
+   "laplacianshot/5w5s": {
+    "acc": 65.37,
+    "ci95": 0.68,
+    "episodes": 1000
+   },
+   "laplacianshot/20w1s": {
+    "acc": 24.29,
+    "ci95": 0.28,
+    "episodes": 1000
+   },
+   "laplacianshot/20w5s": {
+    "acc": 41.04,
+    "ci95": 0.33,
+    "episodes": 1000
+   }
+  }
+ },
+ "environment": {
+  "who": "part_12",
+  "host": "DESKTOP-8091MTN",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "python": "3.12.8",
+  "torch": "2.13.0+cu126",
+  "easyfsl": "1.5.0",
+  "device": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "lipi": "1.0.0",
+  "git_commit": "76c8d83",
+  "started": "2026-11-15 23:00:50",
+  "finished": "2026-11-15 23:03:32"
+ }
+}

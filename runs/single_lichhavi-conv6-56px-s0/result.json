@@ -1,0 +1,278 @@
+{
+ "job": {
+  "kind": "fewshot",
+  "split": "single_lichhavi",
+  "encoder": "conv6",
+  "size": 56,
+  "seed": 0,
+  "suites": [
+   "scripts"
+  ],
+  "groups": [
+   "single"
+  ],
+  "id": "single_lichhavi-conv6-56px-s0"
+ },
+ "parameters": 187200,
+ "training": {
+  "recipe": {
+   "n_way": 5,
+   "n_shot": 5,
+   "n_query": 10,
+   "episodes_per_epoch": 100,
+   "max_epochs": 100,
+   "lr": 0.01,
+   "momentum": 0.9,
+   "weight_decay": 0.0005,
+   "lr_drops": [
+    50,
+    75
+   ],
+   "patience": 20,
+   "val_episodes": 100
+  },
+  "epochs_run": 30,
+  "best_epoch": 10,
+  "best_val_acc": 99.38,
+  "train_minutes": 1.5,
+  "history": [
+   {
+    "epoch": 1,
+    "loss": 0.427,
+    "val_acc": 95.48
+   },
+   {
+    "epoch": 2,
+    "loss": 0.144,
+    "val_acc": 96.36
+   },
+   {
+    "epoch": 3,
+    "loss": 0.0925,
+    "val_acc": 97.34
+   },
+   {
+    "epoch": 4,
+    "loss": 0.0659,
+    "val_acc": 98.16
+   },
+   {
+    "epoch": 5,
+    "loss": 0.0579,
+    "val_acc": 98.52
+   },
+   {
+    "epoch": 6,
+    "loss": 0.0269,
+    "val_acc": 98.38
+   },
+   {
+    "epoch": 7,
+    "loss": 0.0317,
+    "val_acc": 98.6
+   },
+   {
+    "epoch": 8,
+    "loss": 0.0196,
+    "val_acc": 99.02
+   },
+   {
+    "epoch": 9,
+    "loss": 0.0191,
+    "val_acc": 99.08
+   },
+   {
+    "epoch": 10,
+    "loss": 0.0146,
+    "val_acc": 99.38
+   },
+   {
+    "epoch": 11,
+    "loss": 0.0231,
+    "val_acc": 99.08
+   },
+   {
+    "epoch": 12,
+    "loss": 0.0172,
+    "val_acc": 99.22
+   },
+   {
+    "epoch": 13,
+    "loss": 0.0134,
+    "val_acc": 99.1
+   },
+   {
+    "epoch": 14,
+    "loss": 0.0164,
+    "val_acc": 99.24
+   },
+   {
+    "epoch": 15,
+    "loss": 0.0159,
+    "val_acc": 98.94
+   },
+   {
+    "epoch": 16,
+    "loss": 0.013,
+    "val_acc": 99.18
+   },
+   {
+    "epoch": 17,
+    "loss": 0.0106,
+    "val_acc": 99.02
+   },
+   {
+    "epoch": 18,
+    "loss": 0.0097,
+    "val_acc": 99.24
+   },
+   {
+    "epoch": 19,
+    "loss": 0.0088,
+    "val_acc": 99.12
+   },
+   {
+    "epoch": 20,
+    "loss": 0.01,
+    "val_acc": 99.28
+   },
+   {
+    "epoch": 21,
+    "loss": 0.0107,
+    "val_acc": 99.28
+   },
+   {
+    "epoch": 22,
+    "loss": 0.0081,
+    "val_acc": 99.18
+   },
+   {
+    "epoch": 23,
+    "loss": 0.006,
+    "val_acc": 98.82
+   },
+   {
+    "epoch": 24,
+    "loss": 0.0071,
+    "val_acc": 99.22
+   },
+   {
+    "epoch": 25,
+    "loss": 0.0059,
+    "val_acc": 98.78
+   },
+   {
+    "epoch": 26,
+    "loss": 0.0073,
+    "val_acc": 99.22
+   },
+   {
+    "epoch": 27,
+    "loss": 0.0075,
+    "val_acc": 99.08
+   },
+   {
+    "epoch": 28,
+    "loss": 0.0063,
+    "val_acc": 99.04
+   },
+   {
+    "epoch": 29,
+    "loss": 0.0058,
+    "val_acc": 99.12
+   },
+   {
+    "epoch": 30,
+    "loss": 0.0035,
+    "val_acc": 99.28
+   }
+  ]
+ },
+ "evaluation": {
+  "scripts": {
+   "brahmi/5w1s": {
+    "acc": 85.46,
+    "ci95": 0.56,
+    "episodes": 1000
+   },
+   "brahmi/5w5s": {
+    "acc": 96.86,
+    "ci95": 0.23,
+    "episodes": 1000
+   },
+   "lichhavi/5w1s": {
+    "acc": 96.64,
+    "ci95": 0.31,
+    "episodes": 1000
+   },
+   "lichhavi/5w5s": {
+    "acc": 99.58,
+    "ci95": 0.09,
+    "episodes": 1000
+   },
+   "bhujimol/5w1s": {
+    "acc": 82.09,
+    "ci95": 0.62,
+    "episodes": 1000
+   },
+   "bhujimol/5w5s": {
+    "acc": 95.97,
+    "ci95": 0.26,
+    "episodes": 1000
+   },
+   "nandinagari/5w1s": {
+    "acc": 84.58,
+    "ci95": 0.58,
+    "episodes": 1000
+   },
+   "nandinagari/5w5s": {
+    "acc": 95.86,
+    "ci95": 0.28,
+    "episodes": 1000
+   },
+   "maithili/5w1s": {
+    "acc": 73.4,
+    "ci95": 0.69,
+    "episodes": 1000
+   },
+   "maithili/5w5s": {
+    "acc": 92.37,
+    "ci95": 0.36,
+    "episodes": 1000
+   },
+   "tibetan/5w1s": {
+    "acc": 76.05,
+    "ci95": 0.68,
+    "episodes": 1000
+   },
+   "tibetan/5w5s": {
+    "acc": 91.07,
+    "ci95": 0.44,
+    "episodes": 1000
+   },
+   "kirat/5w1s": {
+    "acc": 76.34,
+    "ci95": 0.69,
+    "episodes": 1000
+   },
+   "kirat/5w5s": {
+    "acc": 92.13,
+    "ci95": 0.4,
+    "episodes": 1000
+   }
+  }
+ },
+ "environment": {
+  "who": "part_10",
+  "host": "DESKTOP-8091MTN",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "python": "3.12.8",
+  "torch": "2.13.0+cu126",
+  "easyfsl": "1.5.0",
+  "device": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "lipi": "1.0.0",
+  "git_commit": "76c8d83",
+  "started": "2026-11-15 23:15:25",
+  "finished": "2026-11-15 23:17:47"
+ }
+}

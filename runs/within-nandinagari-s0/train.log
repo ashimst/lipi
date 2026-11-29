@@ -1,0 +1,3 @@
+[2026-11-15 14:54:24] === within-nandinagari-s0 on cuda (run by part_05) ===
+[2026-11-15 14:54:50] supervised: 94.12% on 510 held-out images, 51 classes
+[2026-11-15 14:54:50] done: C:\Projects\lipi-dataset\runs\within-nandinagari-s0\result.json
